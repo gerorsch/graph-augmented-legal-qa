@@ -1,0 +1,204 @@
+# primary_law_manifest.yaml
+#
+# Manifesto SEPARADO do corpus_manifest.yaml (que cobre treatises e
+# casebooks). Aqui ficam apenas fontes de DIREITO PRIMÁRIO:
+# constituições, estatutos, tratados, regulamentos, casos individuais.
+#
+# Fluxo de uso:
+#   1. Rode `extract_referenced_entities.py` sobre seu triples.jsonl
+#   2. Veja `external_refs_report.md` — top-50 estatutos e casos
+#   3. Para cada item do top-N que você quer cobrir, preencha uma entrada
+#      aqui (ou ative uma já existente trocando skip: false)
+#   4. Rode `download_corpus.py --manifest primary_law_manifest.yaml`
+#
+# Diferente do corpus_manifest.yaml, aqui cada entrada é tipicamente um
+# documento individual (uma diretiva, um caso, um título do US Code) em
+# vez de um livro inteiro. Esperado: dezenas a centenas de entradas
+# pequenas, em vez de poucas dezenas de PDFs grandes.
+
+books:
+
+# ============================================================
+# UNIÃO EUROPEIA — EUR-Lex
+# ============================================================
+# EUR-Lex publica TODOS os tratados, regulamentos, diretivas, decisões e
+# acórdãos da CJEU em formatos abertos via "Cellar" (repositório SPARQL +
+# REST). Domínio público para fins de reutilização (Notice 4/2014).
+#
+# Padrão de URL para baixar PDF de um documento por CELEX:
+#   https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:{celex_id}
+#
+# CELEX exemplos:
+#   12012E/TXT       — Tratado sobre o Funcionamento da UE (TFEU)
+#   12012M/TXT       — Tratado da União Europeia (TEU)
+#   62007CJ0402      — Caso C-402/07 do Tribunal de Justiça
+#   32016R0679       — GDPR (Regulamento 2016/679)
+#
+# Para descobrir o CELEX de um documento, busque em
+# https://eur-lex.europa.eu/ ou use o endpoint SPARQL
+# https://publications.europa.eu/webapi/rdf/sparql
+
+  - id: eurlex_tfeu_consolidated
+    title: "Treaty on the Functioning of the European Union (consolidated)"
+    authors: ["European Union"]
+    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:12012E/TXT"
+    fmt: pdf
+    license: "EU-document-reuse-2011"
+    tier: B
+    area: [eu, treaty, primary-law]
+    source: eurlex
+    notes: "Confirmar CELEX da consolidação mais recente — preferir versão consolidada."
+
+  - id: eurlex_teu_consolidated
+    title: "Treaty on European Union (consolidated)"
+    authors: ["European Union"]
+    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:12012M/TXT"
+    fmt: pdf
+    license: "EU-document-reuse-2011"
+    tier: B
+    area: [eu, treaty, primary-law]
+    source: eurlex
+
+  - id: eurlex_charter_fundamental_rights
+    title: "Charter of Fundamental Rights of the European Union"
+    authors: ["European Union"]
+    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:12012P/TXT"
+    fmt: pdf
+    license: "EU-document-reuse-2011"
+    tier: B
+    area: [eu, fundamental-rights, primary-law]
+    source: eurlex
+
+# Adicione aqui os CELEX dos demais tratados/regulamentos/diretivas que
+# aparecerem no top do referenced_statutes.csv.
+
+# ============================================================
+# CONSELHO DA EUROPA — ECHR
+# ============================================================
+
+  - id: coe_echr_consolidated
+    title: "European Convention on Human Rights (consolidated)"
+    authors: ["Council of Europe"]
+    url: "https://edoc.coe.int/en/module/ec_addformat/download?cle=36f4d832825380f102846560a5104c90&k=5004f45bea8dc1a3b6276d3b08cafe2a"
+    fmt: pdf
+    license: "Council-of-Europe-public"
+    tier: B
+    area: [echr, fundamental-rights, treaty]
+    source: coe
+    notes: "URL oficial alternativa via edoc.coe.int, testada em 2026-05-04. A rota echr.coe.int/d/convention_eng respondeu 403/Cloudflare no CLI."
+
+# Para casos específicos da ECHR referenciados no seu KG:
+# Use HUDOC (https://hudoc.echr.coe.int/) — cada caso tem ID Application
+# (ex: 12345/67) e tem PDF/HTML público. Não há padrão de URL estável
+# por Application no, então o jeito é busca + cópia manual.
+
+# ============================================================
+# ESTADOS UNIDOS — Constituição, Bill of Rights, US Code
+# ============================================================
+# A Constituição americana e suas emendas são domínio público trivial.
+# Várias fontes confiáveis.
+
+  - id: archive_us_constitution_annotated
+    title: "The Constitution of the United States of America: Analysis and Interpretation (CONAN)"
+    authors: ["Congressional Research Service"]
+    url: "https://www.govinfo.gov/content/pkg/GPO-CONAN-2022/pdf/GPO-CONAN-2022.pdf"
+    fmt: pdf
+    license: "us-government-work"
+    tier: B
+    area: [us, constitutional, primary-law]
+    source: govinfo
+    notes: "CONAN é um tijolaço (5000+ páginas) — documento federal completo de análise da Constituição. Confirme o ano da edição mais recente."
+
+  - id: gutenberg_constitution_us
+    title: "The United States Constitution"
+    authors: ["United States"]
+    url: "https://www.gutenberg.org/cache/epub/5/pg5.txt"
+    fmt: txt
+    license: "public-domain"
+    tier: B
+    area: [us, constitutional, primary-law]
+    source: gutenberg
+    notes: "Gutenberg ID 5 — texto puro, ideal para extração."
+
+# US Code (Título por Título): https://uscode.house.gov/download/download.shtml
+# Disponível em XML (USLM), XHTML, PDF. Cada Título é um arquivo
+# independente. Para o seu corpus, baixe apenas os Títulos referenciados
+# pelo seu KG (provavelmente Title 17 - Copyright, Title 18 - Crimes,
+# Title 28 - Judiciary, Title 42 - Public Health & Welfare, dependendo
+# do que aparecer).
+#
+# Padrão de URL (releases periódicos):
+#   https://uscode.house.gov/download/releasepoints/us/pl/118/178/xml_uscAll@118-178.zip
+# (este é o bulk; para um Título isolado, baixe da página individual)
+
+# ============================================================
+# CASOS — US (Caselaw Access Project)
+# ============================================================
+# CAP foi liberado em 2024 com ~6.9M opiniões em domínio público.
+# API pública sem autenticação (rate limit razoável).
+#
+# Endpoint principal: https://api.case.law/v1/
+# Para um caso específico (ex: Marbury v. Madison):
+#   1. Busque: https://api.case.law/v1/cases/?cite=5+U.S.+137
+#   2. Pegue o ID retornado
+#   3. Baixe o texto: https://api.case.law/v1/cases/{id}/?full_case=true
+#
+# Exemplos de citações que provavelmente vão aparecer no seu KG:
+#   Marbury v. Madison       5 U.S. 137 (1803)
+#   Brown v. Board of Educ.  347 U.S. 483 (1954)
+#   Griswold v. Connecticut  381 U.S. 479 (1965)
+#   Roe v. Wade              410 U.S. 113 (1973)
+#   Korematsu v. U.S.        323 U.S. 214 (1944)
+#
+# Recomendação: em vez de cadastrar caso a caso aqui, escreva um script
+# `download_cap_cases.py` que itera sobre `referenced_cases.csv` filtrando
+# por jurisdiction=US e detected_citation != "", e baixa via API.
+# Eu posso gerar esse script numa próxima iteração se você quiser.
+
+# ============================================================
+# REINO UNIDO — legislation.gov.uk + BAILII
+# ============================================================
+# legislation.gov.uk: estatutos UK em Open Government Licence v3.
+#   Padrão de URL: https://www.legislation.gov.uk/ukpga/{year}/{chapter}/data.pdf
+#   Ex: Human Rights Act 1998 → ukpga/1998/42/data.pdf
+#
+# BAILII: jurisprudência UK e Commonwealth, gratuita.
+#   Padrão: https://www.bailii.org/uk/cases/UKHL/{year}/{n}.html
+#   Sem PDF estável — para incluir no corpus, salve o HTML.
+
+  - id: legislation_uk_human_rights_act_1998
+    title: "Human Rights Act 1998"
+    authors: ["United Kingdom"]
+    url: "https://www.legislation.gov.uk/ukpga/1998/42/data.pdf"
+    fmt: pdf
+    license: "OGL-v3"
+    tier: B
+    area: [uk, human-rights, primary-law]
+    source: legislation_uk
+    skip: true
+    notes: "Ative se aparecer em referenced_statutes.csv. URL provável; confirme no portal."
+
+# ============================================================
+# Como adicionar novas entradas a partir do extractor
+# ============================================================
+# Workflow recomendado:
+#
+# 1. Após rodar extract_referenced_entities.py, abra
+#    external_refs_report.md e olhe os top-30 de cada categoria.
+#
+# 2. Para cada item, decida:
+#    a) Está cobertível? (ex: "Article 6 ECHR" sim; "judicial review"
+#       não, é doutrina, descartar)
+#    b) Qual é a fonte canônica? (use a coluna suggested_source da CSV
+#       como dica)
+#    c) Vale a pena pelo volume de menções? (cap de menções baixo = ROI
+#       baixo de adicionar)
+#
+# 3. Para itens com 5+ menções, cadastre uma entrada aqui. Para itens
+#    com 1-2 menções, considere agregar em um único PDF maior (ex:
+#    "EUR-Lex Casebook of CJEU rulings on subsidiarity") em vez de
+#    dezenas de entradas individuais.
+#
+# 4. Casos individuais (especialmente CAP) são melhor automatizados via
+#    script dedicado em vez de centenas de entradas no manifesto. Marque
+#    eles como `tier: B-script` ou similar e processe à parte.

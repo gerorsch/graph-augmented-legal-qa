@@ -1,0 +1,2701 @@
+{
+  "A1_global__vs__D_global": {
+    "label1": "A1_global",
+    "label2": "D_global",
+    "n_queries": 25,
+    "n_reps_per_judgment": 3,
+    "criteria": [
+      "comprehensiveness",
+      "diversity",
+      "empowerment",
+      "directness"
+    ],
+    "judge_model": "gpt-4o-mini",
+    "summary": {
+      "comprehensiveness": {
+        "n_queries": 25,
+        "wins_1": 0,
+        "wins_2": 25,
+        "ties": 0,
+        "win_rate_1": 0.0,
+        "win_rate_2": 1.0
+      },
+      "diversity": {
+        "n_queries": 25,
+        "wins_1": 0,
+        "wins_2": 25,
+        "ties": 0,
+        "win_rate_1": 0.0,
+        "win_rate_2": 1.0
+      },
+      "empowerment": {
+        "n_queries": 25,
+        "wins_1": 0,
+        "wins_2": 25,
+        "ties": 0,
+        "win_rate_1": 0.0,
+        "win_rate_2": 1.0
+      },
+      "directness": {
+        "n_queries": 25,
+        "wins_1": 1,
+        "wins_2": 24,
+        "ties": 0,
+        "win_rate_1": 0.04,
+        "win_rate_2": 0.96
+      }
+    },
+    "per_query": [
+      {
+        "query_id": "glq_0017",
+        "query": "How do various legal doctrines related to due process evolve across different jurisdictions, particularly in criminal versus civil cases?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of due process in both criminal and civil cases, including specific legal frameworks, landmark cases, and international perspectives. It covers various jurisdictions comprehensively, highlighting the differences in how due pro",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of due process in both criminal and civil cases, including specific legal frameworks, landmark cases, and international perspectives. It covers various jurisdictions comprehensively, highlighting the differences in how due pro",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of due process in both criminal and civil cases, including specific legal frameworks, landmark cases, and international perspectives. It covers various jurisdictions comprehensively, highlighting the differences in how due pro",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of due process in both criminal and civil cases, incorporating multiple jurisdictions and legal frameworks. It discusses specific legal protections, landmark cases, and international perspectives, offering a rich variety of insights and",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and multi-faceted exploration of due process across different jurisdictions, detailing specific legal frameworks, landmark cases, and international perspectives. It contrasts the treatment of due process in criminal versus civil cases, citi",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of due process in both criminal and civil cases, incorporating multiple jurisdictions and legal frameworks. It discusses specific legal protections, landmark cases, and international conventions, offering a rich variety of perspectives ",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of due process in both criminal and civil cases, including specific legal frameworks, landmark cases, and international perspectives. It cites relevant sources and legal principles, which enhances the reader's understanding an",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of due process in both criminal and civil cases, including specific legal frameworks, landmark cases, and international perspectives. It cites relevant sources and legal principles, which enhances the reader's understanding an",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of due process in both criminal and civil cases, including specific legal frameworks, landmark cases, and international perspectives. It cites relevant sources and legal principles, which enhances the reader's understanding an",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of how due process doctrines evolve across different jurisdictions, specifically contrasting criminal and civil cases. It includes relevant legal frameworks, landmark cases, and international perspectives, making it more compr",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of how due process doctrines evolve across different jurisdictions, specifically contrasting criminal and civil cases. It includes relevant legal frameworks, landmark cases, and international perspectives, making it more compr",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of how due process doctrines evolve across different jurisdictions, specifically contrasting criminal and civil cases. It includes relevant legal frameworks, landmark cases, and international perspectives, making it more compr",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0013",
+        "query": "How has the interpretation of fundamental rights evolved in relation to the application of different levels of scrutiny over time?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive overview of the evolution of fundamental rights in both the European and U.S. contexts, detailing specific legal frameworks, principles, and landmark cases that illustrate the application of different levels of scrutiny. In contrast, Answer 1 of",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive overview of the evolution of fundamental rights in both the European and U.S. contexts, detailing specific legal frameworks, principles, and landmark cases that illustrate the application of different levels of scrutiny. In contrast, Answer 1 of",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive overview of the evolution of fundamental rights in both the European and U.S. contexts, detailing specific legal frameworks, principles, and landmark cases that illustrate the application of different levels of scrutiny. In contrast, Answer 1 of",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted exploration of the evolution of fundamental rights, incorporating perspectives from both the European Union and U.S. contexts. It discusses specific legal frameworks, articles, and landmark cases, offering a rich variety of insights and evidence",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted exploration of the evolution of fundamental rights, incorporating perspectives from both the European Union and U.S. contexts. It discusses specific legal frameworks, articles, and landmark cases, offering a rich variety of insights and evidence",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted exploration of the evolution of fundamental rights, incorporating perspectives from both the European Union and U.S. contexts. It discusses specific legal frameworks, articles, and landmark cases, offering a rich variety of insights and evidence",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive overview of the evolution of fundamental rights in both the European and U.S. contexts, clearly explaining the application of different levels of scrutiny with specific references to legal frameworks and landmark cases. It includes detailed reas",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive overview of the evolution of fundamental rights in both the European and U.S. contexts, detailing specific legal frameworks, articles, and landmark cases. It clearly explains the application of different levels of scrutiny and includes reference",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive overview of the evolution of fundamental rights in both the European and U.S. contexts, clearly explaining the application of different levels of scrutiny with specific references to legal frameworks and landmark cases. It includes detailed reas",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 1,
+            "vote_distribution": {
+              "1": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 1,
+                "reasoning": "Answer 1 is better because it provides a clear and concise overview of how the interpretation of fundamental rights has evolved in relation to different levels of scrutiny, specifically mentioning the Supreme Court's approach over time. It stays focused on the U.S. context and avoids unnecessary det",
+                "rep": 0
+              },
+              {
+                "winner": 1,
+                "reasoning": "Answer 1 is better because it directly addresses the evolution of fundamental rights in relation to different levels of scrutiny, focusing specifically on the U.S. Supreme Court's application of scrutiny over time. It provides a clear and concise overview without unnecessary details, while Answer 2,",
+                "rep": 1
+              },
+              {
+                "winner": 1,
+                "reasoning": "Answer 1 is better because it provides a clear and concise overview of how the interpretation of fundamental rights has evolved in relation to different levels of scrutiny, specifically mentioning the Supreme Court's approach over time. It stays focused on the U.S. context and avoids unnecessary det",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0010",
+        "query": "How do the varying interpretations of equal protection principles reflect broader themes of justice and equality in constitutional law?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more detailed and comprehensive exploration of the varying interpretations of equal protection principles, including specific legal frameworks, historical context, and judicial interpretations. It discusses the principle of non-discrimination in both European",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more detailed and comprehensive exploration of the varying interpretations of equal protection principles, including specific legal frameworks, historical contexts, and judicial interpretations. It discusses both European and national legal systems, highlight",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more detailed and comprehensive exploration of the varying interpretations of equal protection principles, including specific legal frameworks, historical contexts, and judicial interpretations. It discusses the principle of non-discrimination in both Europea",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and multi-faceted exploration of equal protection principles, discussing various legal frameworks, historical contexts, and specific legal cases. It incorporates perspectives from both European and U.S. legal systems, highlights the role of",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and multi-faceted exploration of equal protection principles, discussing various legal frameworks, historical contexts, and specific legal cases. It incorporates perspectives from both European and U.S. legal systems, highlights the role of",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and multi-faceted exploration of equal protection principles, discussing various legal frameworks, historical contexts, and specific legal cases. It incorporates multiple perspectives, including European and national interpretations, and re",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive analysis of the varying interpretations of equal protection principles, incorporating specific legal frameworks, historical context, and judicial interpretations. It clearly articulates the significance of non-discrimination and equality, s",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive analysis of the varying interpretations of equal protection principles, incorporating specific legal frameworks, historical context, and judicial interpretations. It clearly articulates the significance of non-discrimination and equality, s",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive analysis of the varying interpretations of equal protection principles, incorporating specific legal frameworks, historical context, and judicial interpretations. It clearly articulates the significance of non-discrimination and equality, s",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more detailed and structured analysis of how varying interpretations of equal protection principles reflect broader themes of justice and equality in constitutional law. It discusses specific legal frameworks, such as the European Community and U.S. legislati",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more detailed and structured analysis of how varying interpretations of equal protection principles reflect broader themes of justice and equality in constitutional law. It discusses specific legal frameworks, such as the European Community and U.S. legislati",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more detailed and structured analysis of how varying interpretations of equal protection principles reflect broader themes of justice and equality in constitutional law. It discusses specific legal frameworks, such as the European Community and U.S. legislati",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0020",
+        "query": "How does the corpus illustrate the relationship between due process and other constitutional principles in both criminal and civil contexts?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the relationship between due process and other constitutional principles in both criminal and civil contexts. It includes specific examples, such as landmark cases and relevant legislation, which illustrate the complexities",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the relationship between due process and other constitutional principles in both criminal and civil contexts. It includes specific examples, such as landmark cases and relevant legislation, which illustrate the complexities",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the relationship between due process and other constitutional principles in both criminal and civil contexts. It includes specific examples, such as landmark cases and relevant legislation, which illustrate the complexities",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and multi-faceted exploration of the relationship between due process and other constitutional principles in both criminal and civil contexts. It includes specific landmark cases, legal frameworks, and references to significant legislation, illu",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and multi-faceted exploration of the relationship between due process and other constitutional principles in both criminal and civil contexts. It includes specific landmark cases, legal frameworks, and references to significant legislation, illu",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted exploration of the relationship between due process and other constitutional principles, detailing specific cases and legal frameworks in both criminal and civil contexts. It includes various perspectives, such as the right to counsel, double je",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured explanation of the relationship between due process and other constitutional principles in both criminal and civil contexts. It includes specific landmark cases and legal frameworks, which help illustrate the concepts clearly and provi",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured explanation of the relationship between due process and other constitutional principles in both criminal and civil contexts. It includes specific landmark cases and legal frameworks, which help illustrate the concepts clearly and provi",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured explanation of the relationship between due process and other constitutional principles in both criminal and civil contexts. It includes specific landmark cases and legal frameworks, which help illustrate the concepts clearly and provi",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of how the corpus illustrates the relationship between due process and other constitutional principles in both criminal and civil contexts. It includes specific examples and landmark cases that clarify the connections, making ",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of how the corpus illustrates the relationship between due process and other constitutional principles in both criminal and civil contexts. It includes specific examples and landmark cases that clarify the connections, making ",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of how the corpus illustrates the relationship between due process and other constitutional principles in both criminal and civil contexts. It includes specific examples and landmark cases that clarify the connections, making ",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0019",
+        "query": "What patterns emerge in the judicial interpretation of due process rights in criminal cases compared to civil cases across the US and EU?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and comprehensive analysis of the judicial interpretation of due process rights in both criminal and civil cases in the US and EU. It discusses specific legal frameworks, key protections, landmark cases, and the differences in procedural safeguards, ",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and comprehensive analysis of the judicial interpretation of due process rights in both criminal and civil cases in the US and EU. It discusses specific legal frameworks, key protections, landmark cases, and the differences in procedural safeguards, ",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and comprehensive analysis of the judicial interpretation of due process rights in both criminal and civil cases in the US and EU. It discusses specific legal frameworks, key protections, landmark cases, and the differences in procedural safeguards, ",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and multi-faceted analysis of due process rights in both criminal and civil cases across the US and EU. It includes specific legal references, landmark cases, and a comparative analysis that highlights the differences in procedural protections. ",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and multi-faceted analysis of due process rights in both criminal and civil cases across the US and EU. It includes specific legal references, landmark cases, and a comparative analysis that highlights the differences in procedural protections. ",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and multi-faceted analysis of due process rights in both criminal and civil cases across the US and EU. It includes specific legal references, landmark cases, and a comparative analysis that highlights the differences in procedural protections. ",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of due process rights in both the US and EU, including specific legal references, landmark cases, and a clear distinction between criminal and civil cases. It explains the implications of these interpretations and includes sou",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of due process rights in both the US and EU, including specific legal references, landmark cases, and a clear distinction between criminal and civil cases. It explains the implications of these interpretations and includes sou",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of due process rights in both the US and EU, including specific legal references, landmark cases, and a comparative analysis between criminal and civil cases. This depth of information helps the reader understand the complexit",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the patterns in judicial interpretation of due process rights in both criminal and civil cases across the US and EU. It clearly distinguishes between the two jurisdictions and elaborates on the specific rights and protectio",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the patterns in judicial interpretation of due process rights in both criminal and civil cases across the US and EU. It clearly distinguishes between the two jurisdictions and elaborates on the specific rights and protectio",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the patterns in judicial interpretation of due process rights in both criminal and civil cases across the US and EU. It clearly distinguishes between the two jurisdictions and elaborates on the specific rights and protectio",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0028",
+        "query": "What patterns emerge in the arguments presented by litigants challenging suspect classifications in the cases reviewed?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the patterns in arguments challenging suspect classifications, covering multiple aspects such as non-discrimination principles, reliance on judicial precedents, interplay between national and EU law, and emphasis on individ",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the patterns in arguments challenging suspect classifications, covering multiple aspects such as non-discrimination principles, reliance on judicial precedents, interplay between national and EU law, and emphasis on individ",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the patterns in arguments challenging suspect classifications, covering multiple aspects such as non-discrimination principles, reliance on judicial precedents, interplay between national and EU law, and emphasis on individ",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted analysis of the arguments challenging suspect classifications, discussing various themes such as non-discrimination principles, reliance on judicial precedents, the interplay between national and EU law, and the emphasis on individual rights. It",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted analysis of the arguments challenging suspect classifications, highlighting various themes such as non-discrimination principles, reliance on judicial precedents, the interplay between national and EU law, and the emphasis on individual rights. ",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted analysis of the arguments challenging suspect classifications, discussing various themes such as non-discrimination principles, reliance on judicial precedents, the interplay between national and EU law, and the emphasis on individual rights. It",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed analysis of the patterns in arguments challenging suspect classifications, including specific legal principles, judicial precedents, and the interplay between national and EU law. It clearly explains the reasoning behind these arguments and supports ",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed analysis of the patterns in arguments challenging suspect classifications, including specific legal principles, judicial precedents, and the interplay between national and EU law. It clearly explains the reasoning behind these arguments and supports ",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed analysis of the patterns in arguments challenging suspect classifications, including specific legal principles, judicial precedents, and the interplay between national and EU law. It clearly explains the reasoning behind these arguments and supports ",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it clearly outlines specific patterns in the arguments presented by litigants challenging suspect classifications, providing detailed themes such as non-discrimination principles, reliance on judicial precedents, interplay between national and EU law, and emphasis on indiv",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it clearly identifies and elaborates on specific patterns in the arguments presented by litigants challenging suspect classifications, providing detailed themes and legal principles. In contrast, Answer 1 is more vague and does not offer the same level of specificity or cl",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it clearly identifies and elaborates on specific patterns in the arguments presented by litigants challenging suspect classifications, providing detailed themes and legal principles. In contrast, Answer 1 is vague and lacks the depth and specificity needed to fully address",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0038",
+        "query": "In what ways do the cases analyzed in the corpus illustrate conflicts in the application of criminal law principles among different circuits?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the conflicts in the application of criminal law principles among different circuits. It covers multiple aspects such as constitutional protections, judicial interpretation, and procedural frameworks, offering specific exam",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the conflicts in the application of criminal law principles among different circuits. It covers multiple aspects such as constitutional protections, judicial interpretation, and procedural frameworks, offering specific exam",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the conflicts in the application of criminal law principles among different circuits. It covers multiple aspects such as constitutional protections, judicial interpretation, and procedural frameworks, offering specific exam",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted analysis of the conflicts in the application of criminal law principles among different circuits. It discusses various aspects such as constitutional protections, judicial interpretation, and procedural frameworks, offering specific examples and",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted analysis of the conflicts in the application of criminal law principles among different circuits. It discusses various aspects such as constitutional protections, judicial interpretation, and procedural frameworks, offering specific examples and",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted analysis of the conflicts in the application of criminal law principles among different circuits. It discusses various aspects such as constitutional protections, judicial interpretation, and procedural frameworks, offering specific examples and",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of the conflicts in the application of criminal law principles among different circuits, clearly explaining the various factors contributing to these conflicts, such as constitutional protections, judicial interpretation, and procedural",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of the conflicts in criminal law principles among different circuits, clearly explaining specific areas of conflict such as constitutional protections, judicial interpretation, and procedural frameworks. It includes relevant examples an",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed analysis of the conflicts in criminal law principles among different circuits, including specific examples and references to constitutional protections, judicial interpretations, and procedural frameworks. It clearly explains the complexities involve",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the conflicts in the application of criminal law principles among different circuits. It clearly identifies specific areas of conflict, such as constitutional protections and procedural frameworks, and supports these points",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the conflicts in the application of criminal law principles among different circuits, addressing specific areas such as constitutional protections, judicial interpretation, and procedural frameworks. It clearly outlines the",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the conflicts in the application of criminal law principles among different circuits, addressing specific areas such as constitutional protections, judicial interpretation, and procedural frameworks. It clearly outlines the",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0037",
+        "query": "How do the various legal doctrines presented in the corpus reflect differing judicial approaches to balancing individual rights and state interests?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of various legal doctrines and principles, such as subsidiarity, proportionality, and specific legal frameworks like the ECHR and the Fifth Amendment. It covers multiple aspects of the question, including the balance between i",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of various legal doctrines and principles, such as subsidiarity, proportionality, and specific legal frameworks like the ECHR and the Fifth Amendment. It covers multiple aspects of the question, including the balance between i",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of various legal doctrines and principles, such as subsidiarity, proportionality, and specific legal frameworks like the ECHR and competition law. It covers multiple aspects of the question, including the balance between indiv",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted exploration of the topic, discussing various legal principles such as subsidiarity and proportionality, and referencing specific legal frameworks like the ECHR and competition law. It also highlights the role of the judiciary in balancing indivi",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted exploration of the topic, discussing various legal principles such as subsidiarity and proportionality, and referencing specific legal frameworks like the ECHR and competition law. It also highlights the role of the judiciary in balancing indivi",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted exploration of the topic, discussing various legal principles such as subsidiarity and proportionality, and referencing specific legal frameworks like the ECHR and competition law. It also highlights the role of the judiciary in balancing indivi",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a structured and detailed analysis of the principles of subsidiarity and proportionality, as well as specific legal frameworks like the ECHR and the Fifth Amendment. It clearly explains how these principles and laws interact to balance individual rights and sta",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a structured and detailed analysis of the principles of subsidiarity and proportionality, as well as specific legal frameworks like the European Convention on Human Rights and the Fifth Amendment. It clearly explains how these principles and laws interact to ba",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a structured and detailed analysis of the principles of subsidiarity and proportionality, as well as specific legal frameworks like the ECHR and the Fifth Amendment. It clearly explains how these principles and laws interact to balance individual rights and sta",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a clear and structured analysis of the various legal doctrines and their implications for balancing individual rights and state interests. It directly addresses the question by discussing specific principles such as subsidiarity and proportionality, as well as ",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a clear and structured analysis of the various legal doctrines and their implications for balancing individual rights and state interests. It directly addresses the question by discussing specific principles such as subsidiarity and proportionality, as well as ",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a clear and structured analysis of the various legal doctrines and their implications for balancing individual rights and state interests. It discusses specific principles such as subsidiarity and proportionality, and references relevant legal frameworks like t",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0033",
+        "query": "How do the relationships between various legal principles and statutes inform the understanding of exceptions to constitutional rules in the cases reviewed?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and comprehensive exploration of the relationships between legal principles and statutes in the context of exceptions to constitutional rules. It covers multiple key legal principles, judicial interpretations, and relevant case law, ensuring a thorou",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and comprehensive analysis of how various legal principles and statutes inform the understanding of exceptions to constitutional rules. It covers multiple key legal principles, judicial interpretations, and relevant case law, ensuring a thorough expl",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and comprehensive analysis of how various legal principles and statutes inform the understanding of exceptions to constitutional rules. It covers multiple key legal principles, judicial interpretations, and relevant case law, ensuring a thorough expl",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of various legal principles and statutes, illustrating how they inform exceptions to constitutional rules. It discusses multiple perspectives, including subsidiarity, parliamentary sovereignty, non-discrimination, and judicial interpret",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of various legal principles and statutes, illustrating how they inform exceptions to constitutional rules. It discusses multiple perspectives, including subsidiarity, parliamentary sovereignty, non-discrimination, and judicial interpret",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of various legal principles and statutes, illustrating how they inform exceptions to constitutional rules. It discusses multiple perspectives, including subsidiarity, parliamentary sovereignty, non-discrimination, and judicial interpret",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured explanation of how various legal principles and statutes inform the understanding of exceptions to constitutional rules. It includes specific legal principles, relevant case law, and references to statutes, which enhance the reader's c",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured explanation of how various legal principles and statutes inform the understanding of exceptions to constitutional rules. It includes specific legal principles, relevant case law, and references to legal documents, which enhance the rea",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured explanation of how various legal principles and statutes inform the understanding of exceptions to constitutional rules. It includes specific legal principles, relevant case law, and references to legal documents, which enhance the rea",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured explanation of how legal principles and statutes inform the understanding of exceptions to constitutional rules, directly addressing the question. It includes specific legal principles, relevant case law, and their implications, making",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of how legal principles and statutes inform the understanding of exceptions to constitutional rules, directly addressing the question. It includes specific legal principles, case law, and their implications, making it clear an",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured explanation of how legal principles and statutes inform the understanding of exceptions to constitutional rules, directly addressing the question. It includes specific legal principles, relevant case law, and their implications, making",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0050",
+        "query": "How does the concept of strict scrutiny interact with other legal doctrines and principles as illustrated in the corpus?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and comprehensive exploration of how strict scrutiny interacts with other legal doctrines and principles. It discusses fundamental rights, civil liberties, proportionality, and subsidiarity, along with relevant case law and legal frameworks, ensuring",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and comprehensive exploration of how strict scrutiny interacts with other legal doctrines and principles. It discusses fundamental rights, civil liberties, proportionality, and subsidiarity, along with relevant case law and legal frameworks, ensuring",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and comprehensive exploration of how strict scrutiny interacts with other legal doctrines and principles. It discusses fundamental rights, civil liberties, proportionality, and subsidiarity, along with relevant case law and legal frameworks, ensuring",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted exploration of strict scrutiny, discussing its application in various legal contexts, such as civil rights and liberties, and its interaction with principles like proportionality and subsidiarity. It cites landmark cases and legal principles, of",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted exploration of strict scrutiny, discussing its application in various legal contexts, such as civil rights and liberties, and its interaction with principles like proportionality and subsidiarity. It cites landmark cases and legal principles, of",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted exploration of strict scrutiny, discussing its application in various legal contexts, such as civil rights and liberties, and its interaction with principles like proportionality and subsidiarity. It cites landmark cases and legal principles, of",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive explanation of strict scrutiny, detailing its application in constitutional law and its interaction with other legal doctrines such as proportionality and subsidiarity. It references landmark cases and includes citations, which enhance the credi",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive explanation of strict scrutiny, detailing its application in constitutional law and its interaction with other legal doctrines such as proportionality and subsidiarity. It references landmark cases and includes citations, which enhance the credi",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive explanation of strict scrutiny, detailing its application in constitutional law and its interaction with other legal doctrines such as proportionality and subsidiarity. It references landmark cases and legal principles, enhancing the reader's un",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and specific explanation of how strict scrutiny interacts with other legal doctrines and principles, including examples and relevant legal frameworks. It directly addresses the question with clarity and depth, while Answer 1 is more general and lacks",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and specific explanation of how strict scrutiny interacts with other legal doctrines and principles, including examples and relevant legal frameworks. It directly addresses the question with clarity and depth, while Answer 1 is more general and lacks",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and specific explanation of how strict scrutiny interacts with other legal doctrines and principles, including examples and relevant legal frameworks. It directly addresses the question with clarity and depth, while Answer 1 is more general and lacks",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0073",
+        "query": "In what ways do the statutory interpretations related to suspect classifications reflect broader societal values and tensions within constitutional law?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive analysis of how statutory interpretations related to suspect classifications reflect broader societal values and tensions within constitutional law. It covers multiple aspects, including equality, non-discrimination, individual rights, and ",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive analysis of how statutory interpretations related to suspect classifications reflect broader societal values and tensions within constitutional law. It covers multiple aspects, including equality, non-discrimination, individual rights, and ",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more detailed and comprehensive exploration of how statutory interpretations related to suspect classifications reflect broader societal values and tensions within constitutional law. It discusses multiple aspects, including equality, non-discrimination, indi",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and multi-faceted exploration of statutory interpretations related to suspect classifications. It discusses various aspects such as equality, non-discrimination, individual rights, and state interests, while also referencing specific legal ",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and multi-faceted exploration of statutory interpretations related to suspect classifications. It discusses various aspects such as equality, non-discrimination, individual rights, and state interests, supported by specific legal cases and ",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and multi-faceted exploration of statutory interpretations related to suspect classifications. It discusses various aspects such as equality, non-discrimination, individual rights, and state interests, while also referencing specific legal ",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive analysis of the topic, incorporating specific legal principles, landmark cases, and references to broader societal values and tensions. It clearly explains the relationship between statutory interpretations and societal norms, while also ci",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive analysis of the topic, incorporating specific legal principles, landmark cases, and references to broader societal values and tensions. It clearly explains the relationship between statutory interpretations and societal norms, while also ci",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive analysis of the topic, incorporating specific legal principles, landmark cases, and references to broader societal values and tensions. It clearly explains the relationship between statutory interpretations and societal norms, while also ci",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and structured analysis of how statutory interpretations related to suspect classifications reflect broader societal values and tensions within constitutional law. It includes specific examples, such as references to landmark cases and prin",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and structured analysis of how statutory interpretations related to suspect classifications reflect broader societal values and tensions within constitutional law. It includes specific examples, such as references to landmark cases and prin",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and structured analysis of how statutory interpretations related to suspect classifications reflect societal values and tensions within constitutional law. It includes specific examples, such as landmark cases and principles, which directly",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0051",
+        "query": "In what ways do the various interpretations of due process across the corpus reflect broader societal values and legal principles over time?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed exploration of various interpretations of due process, discussing fundamental rights, judicial independence, the balance between individual freedoms and state authority, economic rights, and non-discrimination. It covers multiple aspects of the quest",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed exploration of various interpretations of due process, discussing fundamental rights, judicial independence, the balance between individual freedoms and state authority, economic rights, and non-discrimination. It covers multiple aspects of the quest",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed exploration of various interpretations of due process, discussing fundamental rights, judicial independence, the balance between individual freedoms and state authority, economic rights, and non-discrimination. It covers multiple aspects of the quest",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted exploration of due process, discussing various aspects such as fundamental rights, judicial independence, the balance between individual freedoms and state authority, economic rights, and non-discrimination. It incorporates specific examples, re",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted exploration of due process, discussing various aspects such as fundamental rights, judicial independence, the balance between individual freedoms and state authority, economic rights, and non-discrimination. It incorporates specific legal princi",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted exploration of due process, discussing various aspects such as fundamental rights, judicial independence, the balance between individual freedoms and state authority, economic rights, and non-discrimination. It incorporates specific legal princi",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of the interpretations of due process, linking them to broader societal values and legal principles. It includes specific examples, such as the role of the European Court of Human Rights and landmark cases related to individual rights, ",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of the interpretations of due process, linking them to broader societal values and legal principles. It includes specific examples, such as the role of the European Court of Human Rights and landmark cases related to individual rights, ",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of the interpretations of due process, linking them to broader societal values and legal principles. It includes specific examples, such as the role of the European Court of Human Rights and landmark cases related to individual rights, ",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of how various interpretations of due process reflect broader societal values and legal principles over time. It addresses multiple aspects, such as individual rights, judicial independence, and the balance between state autho",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of how various interpretations of due process reflect broader societal values and legal principles over time. It addresses multiple aspects such as individual rights, judicial independence, and the balance between state author",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of how various interpretations of due process reflect broader societal values and legal principles over time. It addresses multiple aspects, such as individual rights, judicial independence, and the balance between state autho",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0059",
+        "query": "What conceptual frameworks can be identified in the treatment of judicial review across different areas of law within the corpus?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of multiple conceptual frameworks related to judicial review, including principles of subsidiarity, individual rights, judicial independence, and regulatory frameworks. It covers various aspects of the question comprehensively",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of multiple conceptual frameworks related to judicial review, including principles of subsidiarity, individual rights, judicial independence, and regulatory frameworks. It covers various aspects of the question comprehensively",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of multiple conceptual frameworks related to judicial review, including principles of subsidiarity, individual rights, judicial independence, and regulatory frameworks. It covers various aspects of the question comprehensively",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it presents a multi-faceted analysis of judicial review by discussing various conceptual frameworks such as subsidiarity, individual rights, judicial independence, and regulatory frameworks. Each framework is supported by specific legal principles and examples, providing a",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it presents a multi-faceted analysis of judicial review by discussing various conceptual frameworks such as subsidiarity, individual rights, judicial independence, and regulatory frameworks. Each framework is supported by specific principles and examples, showcasing a rich",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it presents a multi-faceted analysis of judicial review by discussing various conceptual frameworks such as subsidiarity, individual rights, judicial independence, and regulatory frameworks. Each framework is supported by specific principles and examples, showcasing a rich",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of various conceptual frameworks related to judicial review, including principles of subsidiarity, individual rights, judicial independence, and regulatory frameworks. It clearly explains how these frameworks interact and infl",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of various conceptual frameworks in judicial review, including principles like subsidiarity, non-discrimination, and judicial independence. It clearly explains how these frameworks interact with legal doctrines and individual ",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of various conceptual frameworks related to judicial review, including principles of subsidiarity, individual rights, judicial independence, and regulatory frameworks. It clearly explains how these frameworks interact and infl",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a structured and detailed analysis of specific conceptual frameworks related to judicial review, clearly addressing the question. It identifies multiple frameworks and explains their significance in the context of judicial review, whereas Answer 1, while mentio",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a structured and detailed analysis of specific conceptual frameworks related to judicial review, clearly addressing the question. It identifies multiple frameworks and explains their significance in the context of judicial review, whereas Answer 1, while mentio",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a structured and detailed analysis of specific conceptual frameworks related to judicial review, clearly addressing the question. It identifies multiple frameworks and explains their significance in the context of judicial review, whereas Answer 1, while mentio",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0074",
+        "query": "How have judicial review processes influenced the development and application of standards for suspect classifications over time?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive overview of how judicial review processes have influenced standards for suspect classifications in both the European and American contexts. It discusses specific landmark cases, the role of the Court of Justice of the European Union, and the app",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive overview of how judicial review processes have influenced standards for suspect classifications in both the European and American contexts. It discusses key cases, legal frameworks, and principles, ensuring a thorough understanding of the topic.",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive overview of how judicial review processes have influenced standards for suspect classifications in both the European and American contexts. It discusses key cases, legal frameworks, and principles, ensuring a thorough understanding of the topic.",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted perspective on the influence of judicial review on standards for suspect classifications by discussing both the European and American contexts. It includes specific landmark cases from both jurisdictions, highlights the role of international law",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted perspective on the influence of judicial review on standards for suspect classifications by discussing both the European and American contexts. It includes specific landmark cases from both jurisdictions, highlights the role of international law",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted perspective on the influence of judicial review on standards for suspect classifications by discussing both the European and American contexts. It includes specific landmark cases from both jurisdictions, highlights the role of international law",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of the influence of judicial review on standards for suspect classifications in both the European and American contexts. It includes specific landmark cases, discusses the implications of judicial review on legal standards, and referenc",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of the influence of judicial review on standards for suspect classifications in both the European and American contexts. It cites specific landmark cases and explains the implications of judicial review in a broader legal framework, whi",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of the influence of judicial review on standards for suspect classifications in both the European and American contexts. It includes specific landmark cases, discusses the implications of judicial review on legal standards, and referenc",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and detailed analysis of how judicial review processes have influenced standards for suspect classifications, addressing both European and American contexts. It cites specific landmark cases and legal principles, demonstrating a clear understand",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and detailed analysis of how judicial review processes have influenced standards for suspect classifications, addressing both European and American contexts. It includes specific landmark cases and legal principles, demonstrating a clear underst",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and detailed examination of how judicial review processes have influenced standards for suspect classifications, addressing both European and American contexts. It includes specific landmark cases and legal principles, demonstrating a clear unde",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0061",
+        "query": "In what ways do the US and EU frameworks for fundamental rights reflect differing philosophical underpinnings regarding individual liberties?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed comparative analysis of the US and EU frameworks for fundamental rights, covering key aspects such as individualism vs. collectivism, the role of the state, and the balance between individual and collective interests. It includes specific examples, l",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed comparative analysis of the US and EU frameworks for fundamental rights, covering various aspects such as individualism vs. collectivism, the role of the state, and the balance between individual and collective interests. It includes specific example",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed comparative analysis of the US and EU frameworks for fundamental rights, covering key aspects such as individualism vs. collectivism, the role of the state, and the balance between individual and collective interests. It includes specific examples, l",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and nuanced analysis of the US and EU frameworks for fundamental rights. It explores multiple dimensions, including individualism versus collectivism, the role of the state, and the balance between individual and collective interests. Addit",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and nuanced analysis of the US and EU frameworks for fundamental rights. It explores multiple dimensions, including individualism versus collectivism, the role of the state, and the balance between individual and collective interests. Addit",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and nuanced analysis of the US and EU frameworks for fundamental rights. It explores multiple dimensions, including individualism versus collectivism, the role of the state, and the balance between individual and collective interests. Addit",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and structured analysis of the differences between the US and EU frameworks for fundamental rights, clearly explaining the philosophical underpinnings and including specific examples and references to legal cases and documents. This depth of det",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and structured analysis of the differences between the US and EU frameworks for fundamental rights, clearly explaining the philosophical underpinnings and including specific examples and references to legal cases and documents. This depth of det",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and structured analysis of the differences between the US and EU frameworks for fundamental rights, clearly explaining the philosophical underpinnings and including specific examples and references to legal documents and cases. This depth of det",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the philosophical underpinnings of the US and EU frameworks for fundamental rights, clearly addressing the question. It discusses individualism versus collectivism, the role of the state, and the balance between individual ",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the philosophical underpinnings of the US and EU frameworks for fundamental rights, clearly addressing the question. It discusses individualism versus collectivism, the role of the state, and the balance between individual ",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the philosophical underpinnings of the US and EU frameworks for fundamental rights, clearly addressing the question. It discusses individualism versus collectivism, the role of the state, and the balance between individual ",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0088",
+        "query": "How do the themes of judicial review and the application of different standards of review interact within the broader framework of constitutional interpretation?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive overview of the interaction between judicial review and standards of review within constitutional interpretation, including specific examples from the EU context, the role of the CJEU, and the implications of different standards of review. It co",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive overview of the interaction between judicial review and standards of review within constitutional interpretation, including specific examples from the European Union context, the role of the Court of Justice, and the implications of different st",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive overview of the interaction between judicial review and standards of review within constitutional interpretation. It discusses the role of judicial review in ensuring compliance with constitutional principles, the significance of the Court of Ju",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and multi-faceted exploration of the themes of judicial review and standards of review. It discusses the role of judicial review in both the U.S. and EU contexts, highlights significant cases, and explains the implications of different stan",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted exploration of the themes of judicial review and standards of review within the context of constitutional interpretation, particularly highlighting the role of the European Union and the Court of Justice of the European Union. It discusses the i",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and multi-faceted exploration of the themes of judicial review and standards of review. It discusses the role of judicial review in the context of the European Union, highlights significant cases, and explains the implications of different ",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive explanation of the interaction between judicial review and standards of review within the context of constitutional interpretation, particularly in the EU framework. It includes specific examples, such as the role of the CJEU and the principle o",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive explanation of the interaction between judicial review and standards of review within the context of constitutional interpretation, particularly in the EU framework. It includes specific examples, such as the role of the CJEU and the principle o",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive explanation of the interaction between judicial review and standards of review within the context of constitutional interpretation, particularly in the EU framework. It includes specific examples, such as the role of the CJEU and the principle o",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a clear and detailed explanation of how judicial review and different standards of review interact within the framework of constitutional interpretation. It discusses the role of judicial review in ensuring compliance with constitutional principles and the impa",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a clear and detailed explanation of how judicial review and different standards of review interact within the framework of constitutional interpretation. It discusses the role of judicial review in ensuring compliance with constitutional principles and the impa",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a clear and detailed explanation of how judicial review and different standards of review interact within the framework of constitutional interpretation. It discusses the role of judicial review in ensuring compliance with constitutional principles and the impa",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0087",
+        "query": "In what contexts do courts typically apply rational basis review, and what implications does this have for the protection of individual rights?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of both the contexts in which rational basis review is applied and the implications for individual rights. It covers specific areas such as economic regulations and social welfare legislation, and discusses the limited protect",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of both the contexts in which rational basis review is applied and the implications for individual rights. It covers specific areas such as economic regulations and social welfare legislation, and discusses the limited protect",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of both the contexts in which rational basis review is applied and the implications for individual rights. It covers specific areas such as economic regulations and social welfare legislation, and discusses the limited protect",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and multi-faceted exploration of rational basis review, detailing specific contexts of application such as economic regulations and social welfare legislation. It also discusses the implications for individual rights in a nuanced manner, hi",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and multi-faceted exploration of rational basis review, detailing specific contexts of application such as economic regulations and social welfare legislation. It also discusses the implications for individual rights in a nuanced manner, hi",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and multi-faceted exploration of rational basis review, detailing specific contexts of application such as economic regulations and social welfare legislation. It also discusses the implications for individual rights in a nuanced manner, hi",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and structured explanation of rational basis review, detailing its contexts of application and implications for individual rights. It clearly outlines the types of cases where this standard is applied, such as economic regulations and social wel",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and structured explanation of rational basis review, detailing its contexts of application and implications for individual rights. It clearly outlines the types of cases where this standard is applied, such as economic regulations and socia",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and structured explanation of rational basis review, detailing its contexts of application and implications for individual rights. It clearly outlines the types of cases where this standard is applied, such as economic regulations and social wel",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a clear and structured response to the question, detailing the contexts in which rational basis review is applied and the implications for individual rights. It directly addresses both parts of the question with specific examples and explanations, whereas Answe",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a clear and structured response to the question, detailing the contexts in which rational basis review is applied and the implications for individual rights. It directly addresses both parts of the question with specific examples and explanations, whereas Answe",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a clear and structured response to the question, detailing the contexts in which rational basis review is applied and the implications for individual rights. It directly addresses both parts of the question with specific examples and explanations, whereas Answe",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0089",
+        "query": "What patterns emerge in the application of intermediate scrutiny across different legal doctrines, and how do these patterns inform the understanding of gender discrimination cases?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed analysis of the application of intermediate scrutiny in gender discrimination cases, discussing various legal frameworks, evolving interpretations, the necessity of proving intent, and the balance between governmental interests and individual rights.",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed analysis of the application of intermediate scrutiny in gender discrimination cases, discussing various legal frameworks, evolving interpretations, the necessity of proving intent, and the balance between governmental interests and individual rights.",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed analysis of the application of intermediate scrutiny in gender discrimination cases, discussing various legal frameworks, evolving interpretations of equality, the necessity of proving intent, and the balance between governmental interests and indivi",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted analysis of intermediate scrutiny in gender discrimination cases, discussing evolving interpretations of equality, the necessity of proving intent, and the balance between governmental interests and individual rights. It incorporates various leg",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted analysis of intermediate scrutiny in gender discrimination cases, discussing evolving interpretations of equality, the necessity of proving intent, and the balance between governmental interests and individual rights. It incorporates various leg",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted analysis of intermediate scrutiny in gender discrimination cases, discussing evolving interpretations of equality, the necessity of proving intent, and the balance between governmental interests and individual rights. It incorporates various leg",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of intermediate scrutiny in gender discrimination cases, clearly explaining the standard and its implications. It discusses evolving interpretations of equality, the necessity of proving intent, and the balance between governmental inte",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of intermediate scrutiny in gender discrimination cases, clearly explaining the standard, its implications, and relevant legal frameworks. It includes specific examples, such as the Equal Pay Act and references to landmark cases, which ",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of intermediate scrutiny in gender discrimination cases, clearly explaining the standard, its implications, and relevant legal frameworks. It includes specific examples, such as the Equal Pay Act and references to landmark cases, which ",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the patterns in the application of intermediate scrutiny specifically in the context of gender discrimination cases. It clearly outlines the legal standards, evolving interpretations, and the balance between governmental in",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the patterns in the application of intermediate scrutiny specifically in the context of gender discrimination cases. It clearly outlines the legal standards, evolving interpretations, and the balance between governmental in",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the patterns in the application of intermediate scrutiny specifically in the context of gender discrimination cases. It clearly outlines the legal standards, evolving interpretations, and the balance between governmental in",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0085",
+        "query": "How do various legal doctrines outlined in the corpus illustrate exceptions to the general principles of judicial review?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of various legal doctrines that illustrate exceptions to the general principles of judicial review. It covers multiple aspects, including the balancing of individual rights and public interests, the supremacy of EU law, and constitution",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of various legal doctrines that illustrate exceptions to the general principles of judicial review. It covers multiple aspects, including the balancing of individual rights and public interests, the supremacy of EU law, and constitution",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of various legal doctrines that illustrate exceptions to the general principles of judicial review. It covers multiple aspects, including the balancing of individual rights and public interests, the supremacy of EU law, and constitution",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted exploration of exceptions to judicial review principles, discussing various legal doctrines, the balance between individual rights and public interests, the supremacy of EU law, and constitutional protections. It incorporates multiple perspectiv",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted exploration of exceptions to judicial review principles, discussing various legal doctrines, the balance between individual rights and public interests, the supremacy of EU law, and constitutional protections. It incorporates multiple perspectiv",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted exploration of exceptions to judicial review principles, discussing various legal doctrines, the balance between individual rights and public interests, the supremacy of EU law, and constitutional protections. It incorporates multiple perspectiv",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of various legal doctrines and their implications for judicial review, clearly explaining the balance between individual rights and public interests, the supremacy of EU law, and constitutional protections. It includes specific examples",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of various legal doctrines and their implications for judicial review, clearly explaining the balance between individual rights and public interests, the supremacy of EU law, and constitutional protections. It includes specific examples",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of various legal doctrines and their implications for judicial review, clearly explaining the balance between individual rights and public interests, the supremacy of EU law, and constitutional protections. It uses specific examples and",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a clear and structured analysis of various legal doctrines that illustrate exceptions to the general principles of judicial review. It directly addresses the question by discussing specific areas such as balancing individual rights with public interests, the su",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a clear and structured analysis of various legal doctrines that illustrate exceptions to the general principles of judicial review. It directly addresses the question by discussing specific areas such as balancing individual rights with public interests, the su",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a clear and structured analysis of various legal doctrines that illustrate exceptions to the general principles of judicial review. It directly addresses the question by discussing specific areas such as balancing individual rights with public interests, the su",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0095",
+        "query": "How do the concepts of judicial activism and judicial restraint manifest in the corpus, and what implications do they have for the interpretation of constitutional law?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive overview of both judicial activism and judicial restraint, including specific landmark cases and their implications for constitutional law interpretation. It discusses the proactive nature of judicial activism and the cautious approach of judici",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive overview of both judicial activism and judicial restraint, including specific landmark cases and their implications for constitutional law interpretation. It discusses the proactive nature of judicial activism and the cautious approach of judici",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive overview of both judicial activism and judicial restraint, including specific landmark cases and their implications for constitutional law interpretation. It discusses the proactive nature of judicial activism and the cautious approach of judici",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and multi-faceted exploration of judicial activism and judicial restraint, including specific landmark cases, implications for constitutional law interpretation, and examples from both the U.S. and the European Union. This diversity in pers",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and multi-faceted exploration of judicial activism and judicial restraint, including specific landmark cases, implications for constitutional law interpretation, and examples from both the U.S. and the European Union. This diversity in pers",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and multi-faceted exploration of judicial activism and judicial restraint, including specific landmark cases, implications for constitutional law interpretation, and examples from both the U.S. and the European Union. It presents a balanced",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a clear and structured explanation of both judicial activism and judicial restraint, including specific examples and implications for constitutional law interpretation. It also references relevant cases and principles, enhancing the reader's understanding witho",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a clear and structured explanation of both judicial activism and judicial restraint, including specific examples and implications for constitutional law interpretation. It also references relevant cases and principles, enhancing the reader's understanding witho",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a clear and structured explanation of both judicial activism and judicial restraint, including specific examples and implications for constitutional law interpretation. It also references relevant cases and principles, enhancing the reader's understanding witho",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a clear and structured explanation of both judicial activism and judicial restraint, along with specific examples and implications for constitutional law interpretation. It directly addresses the question in a concise manner, while Answer 1 is more convoluted a",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a clear and structured explanation of both judicial activism and judicial restraint, along with specific examples and implications for constitutional law interpretation. It directly addresses the question by discussing how these concepts manifest and their sign",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a clear and structured explanation of both judicial activism and judicial restraint, along with specific examples and implications for constitutional law interpretation. It directly addresses the question in a concise manner, while Answer 1 is more convoluted a",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0110",
+        "query": "How does the corpus illustrate the role of precedent in shaping constitutional interpretation in both US and EU legal systems?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the role of precedent in both the US and EU legal systems, including specific landmark cases and legal principles that illustrate how precedents shape constitutional interpretation. It covers multiple aspects of the questio",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the role of precedent in both the US and EU legal systems, including specific landmark cases and legal principles that illustrate how precedents shape constitutional interpretation. It covers multiple aspects of the questio",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the role of precedent in both the US and EU legal systems, including specific landmark cases and legal principles that illustrate how precedents shape constitutional interpretation. It covers multiple aspects of the questio",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and detailed exploration of the role of precedent in both the US and EU legal systems. It includes specific landmark cases and legal principles, illustrating how precedents shape constitutional interpretation in a multi-faceted manner. Addi",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and detailed exploration of the role of precedent in both the US and EU legal systems. It includes specific landmark cases, discusses various legal principles, and illustrates how these precedents influence constitutional interpretation. Ad",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and detailed exploration of the role of precedent in both the US and EU legal systems. It includes specific landmark cases and legal principles, illustrating how precedents shape constitutional interpretation in a multi-faceted manner. Addi",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the role of precedent in both the US and EU legal systems, citing specific landmark cases and legal principles that illustrate its significance. It also includes references to sources, enhancing its credibility and allowing",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the role of precedent in both the US and EU legal systems, citing specific landmark cases and legal principles that illustrate its significance. It also includes references to sources, enhancing its credibility and allowing",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of the role of precedent in both the US and EU legal systems, citing specific landmark cases and legal principles that illustrate its significance. It also includes references to sources, enhancing its credibility and allowing",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of how precedent shapes constitutional interpretation in both the US and EU legal systems, citing specific landmark cases and legal principles. It clearly addresses the question with relevant examples, while Answer 1, although",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of how precedent shapes constitutional interpretation in both the US and EU legal systems, citing specific landmark cases and legal principles. It clearly addresses the question with relevant examples, while Answer 1, although",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured analysis of how precedent shapes constitutional interpretation in both the US and EU legal systems, citing specific landmark cases and legal principles. It clearly addresses the question with relevant examples, while Answer 1, although",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0108",
+        "query": "How do the interpretations of separation of powers in US and EU cases highlight systemic differences or similarities in constitutional frameworks?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more detailed and structured analysis of the separation of powers in both the U.S. and EU frameworks. It discusses the clear division of powers in the U.S. and includes specific landmark cases to illustrate its points, while also explaining the collaborative ",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more detailed and structured analysis of the separation of powers in both the U.S. and EU frameworks. It discusses the clear division of powers in the U.S., including specific landmark cases and the implications for individual rights, while also explaining th",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more detailed and structured analysis of the separation of powers in both the U.S. and EU frameworks. It discusses the clear division of powers in the U.S., including specific landmark cases and their implications for individual rights, while also explaining ",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and nuanced analysis of the separation of powers in both the U.S. and EU frameworks. It discusses specific landmark cases, principles like subsidiarity and proportionality, and the roles of different institutions, offering a multi-faceted v",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and nuanced analysis of the separation of powers in both the U.S. and EU constitutional frameworks. It discusses specific landmark cases, principles like subsidiarity and proportionality, and the roles of different institutions, offering a ",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and nuanced analysis of the separation of powers in both the U.S. and EU frameworks. It discusses specific landmark cases, principles like subsidiarity and proportionality, and the roles of different institutions, offering a multi-faceted v",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and structured analysis of the separation of powers in both the U.S. and EU frameworks. It clearly outlines the principles underlying each system, includes specific examples and landmark cases to support its claims, and discusses the implic",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and structured analysis of the separation of powers in both the U.S. and EU frameworks. It clearly outlines the principles underlying each system, includes specific examples and landmark cases to support its claims, and discusses the implic",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more comprehensive and structured analysis of the separation of powers in both the U.S. and EU frameworks. It clearly outlines the principles underlying each system, includes specific examples and landmark cases to support its claims, and discusses the implic",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more detailed and structured analysis of the systemic differences and similarities in the constitutional frameworks of the US and EU. It clearly outlines the principles underlying each system, includes relevant examples, and discusses the implications for gov",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more detailed and structured analysis of the systemic differences and similarities in the constitutional frameworks of the US and EU. It clearly outlines the principles underlying each system, includes relevant examples, and discusses the implications for gov",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a more detailed and structured analysis of the systemic differences and similarities in the constitutional frameworks of the US and EU. It clearly outlines the principles underlying each system, includes relevant examples, and discusses the implications for gov",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0101",
+        "query": "In what ways do the US and EU constitutional review processes differ in their approach to balancing individual rights against state interests?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and comprehensive comparison of the US and EU constitutional review processes, covering various aspects such as legal frameworks, judicial interpretations, and specific principles like strict scrutiny and proportionality. It includes examples and exp",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and comprehensive comparison of the US and EU constitutional review processes, covering various aspects such as legal frameworks, judicial interpretations, and specific principles like strict scrutiny and proportionality. It includes examples and lan",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and comprehensive comparison of the US and EU constitutional review processes, covering various aspects such as legal frameworks, judicial interpretations, and specific principles like strict scrutiny and proportionality. It includes examples and lan",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and multi-faceted analysis of the differences between the US and EU constitutional review processes. It discusses the unique legal frameworks, judicial interpretations, and underlying philosophies of both systems, offering specific examples and ",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and multi-faceted analysis of the differences between the US and EU constitutional review processes. It discusses specific legal frameworks, judicial interpretations, and landmark cases in the US, while also detailing the EU's principles of subs",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and multi-faceted analysis of the differences between the US and EU constitutional review processes. It discusses the unique legal frameworks, judicial interpretations, and underlying philosophies of both systems, offering specific examples and ",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured comparison of the US and EU constitutional review processes, clearly explaining the legal frameworks, judicial interpretations, and principles involved. It includes specific examples and references to landmark cases, which enhance unde",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured comparison of the US and EU constitutional review processes, clearly explaining the legal frameworks, judicial interpretations, and principles involved. It includes specific examples and references to landmark cases, which enhance unde",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured comparison of the US and EU constitutional review processes, clearly explaining the legal frameworks, judicial interpretations, and principles involved. It includes specific examples and references to landmark cases, which enhance unde",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured comparison of the US and EU constitutional review processes, clearly outlining the differences in their approaches to balancing individual rights against state interests. It includes specific legal principles and examples, making it mo",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured comparison of the US and EU constitutional review processes, clearly outlining the differences in their approaches to balancing individual rights against state interests. It includes specific legal principles, examples, and a thorough ",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and structured comparison of the US and EU constitutional review processes, clearly outlining the differences in their approaches to balancing individual rights against state interests. It includes specific legal principles and examples, making it mo",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0114",
+        "query": "What patterns of convergence can be identified in the constitutional jurisprudence of the US and the EU, particularly regarding the influence of the European Court of Justice?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of the patterns of convergence in constitutional jurisprudence between the US and EU, covering multiple key themes such as the supremacy of law, individual rights, judicial interpretation, and legal certainty. It elaborates on each them",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of the patterns of convergence in constitutional jurisprudence between the US and the EU, covering multiple key themes such as the supremacy of law, individual rights, judicial interpretation, and legal certainty. It elaborates on each ",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of the patterns of convergence in constitutional jurisprudence between the US and the EU, covering multiple key themes such as the supremacy of law, individual rights, judicial interpretation, and legal certainty. It elaborates on each ",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted analysis of the convergence in constitutional jurisprudence between the US and EU, discussing various themes such as the supremacy of law, individual rights, judicial interpretation, and legal certainty. It incorporates multiple perspectives and",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted analysis of the convergence in constitutional jurisprudence between the US and EU, discussing various themes such as the supremacy of law, individual rights, judicial interpretation, and legal certainty. It incorporates multiple perspectives and",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a multi-faceted analysis of the convergence in constitutional jurisprudence between the US and EU, discussing various themes such as the supremacy of law, individual rights, judicial interpretation, and legal certainty. It incorporates multiple perspectives and",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of the convergence patterns in constitutional jurisprudence between the US and EU, clearly outlining key themes such as the supremacy of law, individual rights, and judicial interpretation. It uses specific examples and references to le",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of the patterns of convergence in constitutional jurisprudence between the US and EU, clearly outlining key themes such as the supremacy of law, individual rights, and judicial interpretation. It uses specific examples and references to",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive analysis of the convergence patterns in constitutional jurisprudence between the US and EU, clearly outlining key themes such as the supremacy of law, individual rights, and judicial interpretation. It includes specific references to legal princ",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and structured analysis of the patterns of convergence in constitutional jurisprudence between the US and EU, specifically addressing the influence of the European Court of Justice. It clearly outlines key themes such as the supremacy of law, in",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and structured analysis of the patterns of convergence in constitutional jurisprudence between the US and EU, specifically addressing the influence of the European Court of Justice. It clearly outlines key themes such as the supremacy of law, in",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and structured analysis of the patterns of convergence in constitutional jurisprudence between the US and EU, specifically addressing the influence of the European Court of Justice. It clearly outlines key themes such as the supremacy of law, in",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "query_id": "glq_0106",
+        "query": "What are the key differences in the principles of judicial review between US and EU constitutional law as reflected in the corpus?",
+        "criteria": {
+          "comprehensiveness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and comprehensive comparison of the principles of judicial review between the US and EU, covering foundational differences, scope, mechanisms, and the legal culture surrounding individual rights. In contrast, Answer 1 fails to address the question an",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and comprehensive comparison of the principles of judicial review between the US and EU, covering foundational differences, scope, mechanisms, and the legal culture surrounding individual rights. In contrast, Answer 1 fails to address the question an",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a detailed and comprehensive comparison of the principles of judicial review between the US and EU, covering foundational differences, scope, mechanisms, and the legal culture surrounding individual rights. In contrast, Answer 1 fails to address the question an",
+                "rep": 2
+              }
+            ]
+          },
+          "diversity": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and multi-faceted analysis of the principles of judicial review in both the US and EU contexts. It discusses foundational differences, scope, mechanisms, and legal culture, offering various perspectives and insights supported by specific cases a",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and multi-faceted analysis of the principles of judicial review in both the US and EU contexts. It discusses foundational differences, scope, mechanisms, and the legal culture surrounding judicial review, offering various perspectives and insigh",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a comprehensive and multi-faceted analysis of the principles of judicial review in both the US and EU contexts. It discusses foundational differences, scope, mechanisms, and the legal culture surrounding judicial review, offering various perspectives and insigh",
+                "rep": 2
+              }
+            ]
+          },
+          "empowerment": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a clear and detailed comparison of the principles of judicial review in the US and EU, explaining the foundational differences, scope, and mechanisms involved. It cites relevant legal cases and principles, such as Marbury v. Madison and the principles of primac",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a clear and detailed comparison of the principles of judicial review in the US and EU, explaining the foundational differences, scope, and mechanisms involved. It cites relevant legal cases and principles, such as Marbury v. Madison and the principles of primac",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it provides a clear and detailed comparison of the principles of judicial review in the US and EU, explaining the foundational differences, scope, and mechanisms involved. It cites relevant legal cases and principles, such as Marbury v. Madison and the principles of primac",
+                "rep": 2
+              }
+            ]
+          },
+          "directness": {
+            "winner": 2,
+            "vote_distribution": {
+              "2": 3
+            },
+            "n_reps": 3,
+            "agreement_ratio": 1.0,
+            "judgments": [
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it directly addresses the key differences in the principles of judicial review between US and EU constitutional law, providing a clear and structured comparison. It outlines the foundational principles, scope, mechanisms, and legal culture of both systems, making it specif",
+                "rep": 0
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it directly addresses the key differences in the principles of judicial review between US and EU constitutional law, providing a clear and structured comparison. It outlines the foundational principles, scope, mechanisms, and legal culture of both systems, making it specif",
+                "rep": 1
+              },
+              {
+                "winner": 2,
+                "reasoning": "Answer 2 is better because it directly addresses the key differences in the principles of judicial review between US and EU constitutional law, providing a clear and structured comparison. It outlines the foundational differences, scope, mechanisms, and legal culture, making it specific and relevant",
+                "rep": 2
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "files": [
+    {
+      "file": "local_test_v1.json",
+      "systems": {
+        "A1_bm25_vector": {
+          "n_rows": 170,
+          "n_text_changed": 28,
+          "avg_v3_inherited": {
+            "AR": 0.764706,
+            "CR": 0.647059,
+            "G": 0.650519
+          }
+        },
+        "B_plus_kg_v1": {
+          "n_rows": 168,
+          "n_text_changed": 31,
+          "avg_v3_inherited": {
+            "AR": 0.777778,
+            "CR": 0.665344,
+            "G": 0.671254
+          }
+        },
+        "C_plus_kg_prose_facts_v1": {
+          "n_rows": 170,
+          "n_text_changed": 28,
+          "avg_v3_inherited": {
+            "AR": 0.786275,
+            "CR": 0.720261,
+            "G": 0.734112
+          }
+        }
+      }
+    },
+    {
+      "file": "local_dev_v1.json",
+      "systems": {
+        "A1_bm25_vector": {
+          "n_rows": 30,
+          "n_text_changed": 4,
+          "avg_v3_inherited": {
+            "AR": 0.722222,
+            "CR": 0.62963,
+            "G": 0.675741
+          }
+        },
+        "B_plus_kg_v1": {
+          "n_rows": 30,
+          "n_text_changed": 4,
+          "avg_v3_inherited": {
+            "AR": 0.688889,
+            "CR": 0.644444,
+            "G": 0.648519
+          }
+        },
+        "C_plus_kg_prose_facts_v1": {
+          "n_rows": 30,
+          "n_text_changed": 5,
+          "avg_v3_inherited": {
+            "AR": 0.8,
+            "CR": 0.718519,
+            "G": 0.756296
+          }
+        }
+      }
+    },
+    {
+      "file": "multihop_test_v1.json",
+      "systems": {
+        "A1_bm25_vector": {
+          "n_rows": 41,
+          "n_text_changed": 6,
+          "avg_v3_inherited": {
+            "AR": 0.560976,
+            "CR": 0.563686,
+            "G": 0.644696
+          }
+        },
+        "B_plus_kg_v1": {
+          "n_rows": 41,
+          "n_text_changed": 10,
+          "avg_v3_inherited": {
+            "AR": 0.699187,
+            "CR": 0.590786,
+            "G": 0.573562
+          }
+        },
+        "C_plus_kg_prose_facts_v1": {
+          "n_rows": 41,
+          "n_text_changed": 10,
+          "avg_v3_inherited": {
+            "AR": 0.626016,
+            "CR": 0.620596,
+            "G": 0.650813
+          }
+        }
+      }
+    },
+    {
+      "file": "multihop_dev_v1.json",
+      "systems": {
+        "A1_bm25_vector": {
+          "n_rows": 9,
+          "n_text_changed": 9,
+          "avg_v3_inherited": {
+            "AR": 0.777778,
+            "CR": 0.444444,
+            "G": 0.724471
+          }
+        },
+        "B_plus_kg_v1": {
+          "n_rows": 9,
+          "n_text_changed": 9,
+          "avg_v3_inherited": {
+            "AR": 0.740741,
+            "CR": 0.481481,
+            "G": 0.65144
+          }
+        },
+        "C_plus_kg_prose_facts_v1": {
+          "n_rows": 9,
+          "n_text_changed": 9,
+          "avg_v3_inherited": {
+            "AR": 0.740741,
+            "CR": 0.493827,
+            "G": 0.63739
+          }
+        }
+      }
+    },
+    {
+      "file": "global_test_v1.json",
+      "systems": {
+        "A1_global": {
+          "n_rows": 100,
+          "n_text_changed": 20,
+          "avg_v3_inherited": {
+            "AR": 0.0,
+            "CR": 0.0,
+            "G": 0.0
+          }
+        },
+        "D_global": {
+          "n_rows": 100,
+          "n_text_changed": 0,
+          "avg_v3_inherited": {
+            "AR": 0.0,
+            "CR": 0.0,
+            "G": 0.0
+          }
+        }
+      }
+    }
+  ]
+}

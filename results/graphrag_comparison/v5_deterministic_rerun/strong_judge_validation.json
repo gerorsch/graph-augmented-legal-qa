@@ -1,0 +1,32 @@
+{
+  "n_items_total": 40,
+  "n_local": 30,
+  "n_multihop": 10,
+  "n_global": 0,
+  "n_failures": 0,
+  "judge_model": "claude-sonnet-4-6",
+  "by_bench": {
+    "local": {
+      "pref_a": 3,
+      "pref_c": 3,
+      "pref_tie": 24,
+      "halluc_a": 19,
+      "halluc_c": 16,
+      "mean_correct_a": 2.7333333333333334,
+      "mean_correct_c": 2.966666666666667,
+      "mean_ground_a": 2.433333333333333,
+      "mean_ground_c": 2.7
+    },
+    "multihop": {
+      "pref_a": 1,
+      "pref_c": 0,
+      "pref_tie": 9,
+      "halluc_a": 6,
+      "halluc_c": 7,
+      "mean_correct_a": 2.2,
+      "mean_correct_c": 2.2,
+      "mean_ground_a": 1.9,
+      "mean_ground_c": 1.8
+    }
+  }
+}

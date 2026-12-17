@@ -1,0 +1,208 @@
+{
+  "full_answer": {
+    "label": "Full answer",
+    "label_a": "A1_global",
+    "label_b": "D_global",
+    "judge_model": "gpt-4o-mini",
+    "n_reps_per_judgment": 5,
+    "randomize_order": true,
+    "length_control_chars": null,
+    "rows": [
+      {
+        "criterion": "comprehensiveness",
+        "n": 100,
+        "wins_a": 0,
+        "wins_b": 100,
+        "ties": 0,
+        "win_rate_a": 0.0,
+        "win_rate_b": 1.0,
+        "wilson_ci95_b": [
+          0.963,
+          1.0
+        ]
+      },
+      {
+        "criterion": "diversity",
+        "n": 100,
+        "wins_a": 0,
+        "wins_b": 100,
+        "ties": 0,
+        "win_rate_a": 0.0,
+        "win_rate_b": 1.0,
+        "wilson_ci95_b": [
+          0.963,
+          1.0
+        ]
+      },
+      {
+        "criterion": "empowerment",
+        "n": 100,
+        "wins_a": 0,
+        "wins_b": 100,
+        "ties": 0,
+        "win_rate_a": 0.0,
+        "win_rate_b": 1.0,
+        "wilson_ci95_b": [
+          0.963,
+          1.0
+        ]
+      },
+      {
+        "criterion": "directness",
+        "n": 100,
+        "wins_a": 9,
+        "wins_b": 91,
+        "ties": 0,
+        "win_rate_a": 0.09,
+        "win_rate_b": 0.91,
+        "wilson_ci95_b": [
+          0.8377,
+          0.9519
+        ]
+      }
+    ]
+  },
+  "length_controlled": {
+    "label": "Length-controlled (≤1500 chars)",
+    "label_a": "A1_global",
+    "label_b": "D_global",
+    "judge_model": "gpt-4o-mini",
+    "n_reps_per_judgment": 5,
+    "randomize_order": true,
+    "length_control_chars": 1500,
+    "rows": [
+      {
+        "criterion": "comprehensiveness",
+        "n": 100,
+        "wins_a": 9,
+        "wins_b": 90,
+        "ties": 1,
+        "win_rate_a": 0.09,
+        "win_rate_b": 0.9,
+        "wilson_ci95_b": [
+          0.8256,
+          0.9448
+        ]
+      },
+      {
+        "criterion": "diversity",
+        "n": 100,
+        "wins_a": 8,
+        "wins_b": 91,
+        "ties": 1,
+        "win_rate_a": 0.08,
+        "win_rate_b": 0.91,
+        "wilson_ci95_b": [
+          0.8377,
+          0.9519
+        ]
+      },
+      {
+        "criterion": "empowerment",
+        "n": 100,
+        "wins_a": 9,
+        "wins_b": 90,
+        "ties": 1,
+        "win_rate_a": 0.09,
+        "win_rate_b": 0.9,
+        "wilson_ci95_b": [
+          0.8256,
+          0.9448
+        ]
+      },
+      {
+        "criterion": "directness",
+        "n": 100,
+        "wins_a": 53,
+        "wins_b": 46,
+        "ties": 1,
+        "win_rate_a": 0.53,
+        "win_rate_b": 0.46,
+        "wilson_ci95_b": [
+          0.3656,
+          0.5574
+        ]
+      }
+    ]
+  },
+  "examples": {
+    "D wins comprehensiveness — full setting": [
+      {
+        "query_id": "glq_0007",
+        "query": "How have historical interpretations of equal protection evolved in response to societal changes and legal precedents?",
+        "len_a_chars": 2586,
+        "len_b_chars": 3781,
+        "agreement_ratio": 1.0,
+        "reasoning_sample": "Answer 1 is better because it provides a more comprehensive overview of the evolution of equal protection, detailing early interpretations, landmark cases, and the expansion of the scope to include various forms of discrimination. It discusses significant legal precedents and soc"
+      },
+      {
+        "query_id": "glq_0006",
+        "query": "What are the key doctrinal tensions identified in equal protection jurisprudence across different jurisdictions?",
+        "len_a_chars": 2569,
+        "len_b_chars": 4317,
+        "agreement_ratio": 1.0,
+        "reasoning_sample": "Answer 2 is better because it provides a more comprehensive overview of the key doctrinal tensions in equal protection jurisprudence, covering multiple aspects such as the balance between individual rights and state interests, the distinction between neutral laws and religious fr"
+      },
+      {
+        "query_id": "glq_0011",
+        "query": "What overarching themes emerge regarding the relationship between fundamental rights and the varying levels of judicial scrutiny in constitutional law?",
+        "len_a_chars": 914,
+        "len_b_chars": 4013,
+        "agreement_ratio": 1.0,
+        "reasoning_sample": "Answer 1 is better because it provides a comprehensive exploration of multiple themes related to the relationship between fundamental rights and judicial scrutiny, including non-discrimination, the balance between individual rights and state interests, evolving interpretations of"
+      }
+    ],
+    "D wins comprehensiveness — length-controlled": [
+      {
+        "query_id": "glq_0007",
+        "query": "How have historical interpretations of equal protection evolved in response to societal changes and legal precedents?",
+        "len_a_chars": 2586,
+        "len_b_chars": 3781,
+        "agreement_ratio": 1.0,
+        "reasoning_sample": "Answer 1 is better because it provides a more detailed exploration of the evolution of equal protection, including specific landmark cases and their implications for broader civil rights. It discusses the initial narrow interpretation and how it expanded over time, addressing var"
+      },
+      {
+        "query_id": "glq_0006",
+        "query": "What are the key doctrinal tensions identified in equal protection jurisprudence across different jurisdictions?",
+        "len_a_chars": 2569,
+        "len_b_chars": 4317,
+        "agreement_ratio": 0.6,
+        "reasoning_sample": "Answer 2 is better because it provides a more structured and detailed exploration of the key doctrinal tensions in equal protection jurisprudence, specifically addressing the balance between individual rights and state interests, and the complexities introduced by legal framework"
+      },
+      {
+        "query_id": "glq_0011",
+        "query": "What overarching themes emerge regarding the relationship between fundamental rights and the varying levels of judicial scrutiny in constitutional law?",
+        "len_a_chars": 914,
+        "len_b_chars": 4013,
+        "agreement_ratio": 1.0,
+        "reasoning_sample": "Answer 1 is better because it introduces overarching themes related to fundamental rights and judicial scrutiny, specifically mentioning the principle of non-discrimination and its relevance in the context of European law. It sets a broader framework for understanding the complex"
+      }
+    ],
+    "A1 wins directness — length-controlled": [
+      {
+        "query_id": "glq_0011",
+        "query": "What overarching themes emerge regarding the relationship between fundamental rights and the varying levels of judicial scrutiny in constitutional law?",
+        "len_a_chars": 914,
+        "len_b_chars": 4013,
+        "agreement_ratio": 0.8,
+        "reasoning_sample": "Answer 2 is better because it directly addresses the relationship between fundamental rights and judicial scrutiny by outlining specific concepts such as indirect applicability and the influence of fundamental rights on private law. It provides a clear and structured explanation "
+      },
+      {
+        "query_id": "glq_0016",
+        "query": "What are the key differences in the application of due process standards between criminal and civil law contexts as reflected in the corpus?",
+        "len_a_chars": 736,
+        "len_b_chars": 3398,
+        "agreement_ratio": 1.0,
+        "reasoning_sample": "Answer 1 is better because it provides a clear and concise comparison of the key differences in due process standards between criminal and civil law contexts without unnecessary elaboration. It directly addresses the question by highlighting the differences in the standard of pro"
+      },
+      {
+        "query_id": "glq_0022",
+        "query": "In what ways do the legal doctrines established in overruled cases continue to influence contemporary judicial review practices?",
+        "len_a_chars": 560,
+        "len_b_chars": 3697,
+        "agreement_ratio": 0.6,
+        "reasoning_sample": "Answer 2 is better because it provides a specific example of a legal doctrine (coming to the nuisance) and explains how its underlying principle continues to influence contemporary judicial review practices. This directly addresses the question with clarity and relevance, while A"
+      }
+    ]
+  }
+}

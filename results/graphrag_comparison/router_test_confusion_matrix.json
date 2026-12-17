@@ -1,0 +1,541 @@
+{
+  "split": "test",
+  "n_total": 311,
+  "n_correct": 227,
+  "accuracy_macro": 0.729903536977492,
+  "per_class": {
+    "local": {
+      "n": 170,
+      "correct": 163,
+      "accuracy": 0.9588235294117647
+    },
+    "multi_hop": {
+      "n": 41,
+      "correct": 3,
+      "accuracy": 0.07317073170731707
+    },
+    "global": {
+      "n": 100,
+      "correct": 61,
+      "accuracy": 0.61
+    }
+  },
+  "confusion_matrix": {
+    "local__local": 163,
+    "local__multi_hop": 3,
+    "local__global": 4,
+    "multi_hop__local": 38,
+    "multi_hop__multi_hop": 3,
+    "global__global": 61,
+    "global__local": 36,
+    "global__multi_hop": 3
+  },
+  "misclassifications": [
+    {
+      "query_id": "gq_ee05d02f41",
+      "query": "What concept is modified by the proportionality test in relation to the ECHR?",
+      "true": "local",
+      "pred": "multi_hop"
+    },
+    {
+      "query_id": "gq_db5d6f67eb",
+      "query": "What significant legal principle is established in cases C–266/03?",
+      "true": "local",
+      "pred": "multi_hop"
+    },
+    {
+      "query_id": "gq_e533e0fa29",
+      "query": "In what scenarios does the Bayesian approach apply to analyze transfer traces?",
+      "true": "local",
+      "pred": "global"
+    },
+    {
+      "query_id": "gq_62b35b1425",
+      "query": "What is the minimum imprisonment term established for certain crimes under § 12 (1) StGB?",
+      "true": "local",
+      "pred": "multi_hop"
+    },
+    {
+      "query_id": "gq_3f6e858968",
+      "query": "How does Article 300 EC contrast with the possible interpretations of Article 216 TFEU?",
+      "true": "local",
+      "pred": "global"
+    },
+    {
+      "query_id": "gq_ac4351e848",
+      "query": "How do advertising limits contrast with the right to free expression in legal discussions?",
+      "true": "local",
+      "pred": "global"
+    },
+    {
+      "query_id": "gq_437c7e568a",
+      "query": "How does the court of justice of the European Union compare to the European Court of Human Rights in terms of binding au",
+      "true": "local",
+      "pred": "global"
+    },
+    {
+      "query_id": "mhq_0021",
+      "query": "How does the definition provided by the legal doctrine influence the specific elements that comprise the legal concept?",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0027",
+      "query": "How does the identification of a matter of national concern lead to the necessity for a unified national law?",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0030",
+      "query": "How does the definition provided in the relevant article influence the necessity for close cooperation in legal contexts",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0013",
+      "query": "How does the principle of general equality influence the appropriate treatment of different situations in legal contexts",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0001",
+      "query": "How does the definition of the right to privacy under the fourth amendment relate to the concept of the sanctity of the ",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0008",
+      "query": "How does the definition of community interest influence the scope of community law?",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0033",
+      "query": "How does the decision made by the relevant authority influence the interpretation of the specific article in the governi",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0043",
+      "query": "How did the ruling in the case involving Gebhard influence the interpretation of Article 22(3) of the Dispute Settlement",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0037",
+      "query": "How does the ruling made by the court of justice of the european union influence the interpretation of art 81(3) ec in r",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0022",
+      "query": "How did the ruling in Rapanos v. United States reflect the Supreme Court's interpretation of the Fourteenth Amendment?",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0039",
+      "query": "How does the ruling made by the court of justice of the european union influence the interpretation of art 68 ec in case",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0045",
+      "query": "How does the ruling in the case of Casati influence the interpretation of Article 375 of the Treaty on the Functioning o",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0049",
+      "query": "How does the decision made by the relevant judicial authority influence the interpretation of the specific article in th",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0009",
+      "query": "How does the ruling from the court of justice of the european union influence the interpretation of art 35 teu?",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0041",
+      "query": "How does the ruling involving franzén relate to the interpretation of art 12 ec by the court of justice of the european ",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0002",
+      "query": "How did the decision in the case involving Jones and Alfred H. Mayer Co. influence the interpretation of the First Amend",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0028",
+      "query": "How does the ruling in Pfeiffer influence the interpretation of the British Human Rights Act by the court of justice of ",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0035",
+      "query": "How does the interpretation of a specific article influence the decisions made by a particular judicial body?",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0014",
+      "query": "How does the ruling involving ebony influence the interpretation of Article 365(4) of the Treaty on European Union?",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0019",
+      "query": "How does the ruling made by the court of justice of the european union influence the interpretation of the transparency ",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0003",
+      "query": "How does the ruling in one case influence the responsibilities of judges in evaluating expert testimony?",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0050",
+      "query": "How does the interpretation of a specific article by a European court influence the understanding of a fundamental princ",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0048",
+      "query": "How does the interpretation of the EC Treaty by the Court of Justice of the European Union influence the definition of t",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0010",
+      "query": "How does the interpretation of art 235 eec by the court of justice of the european union influence the definition of ind",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0044",
+      "query": "How does the interpretation of a specific court case influence the definition of a particular category of speech protect",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0023",
+      "query": "How does the interpretation of established legal principles by a certain judicial body influence the definition of funda",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0026",
+      "query": "How does the interpretation of a specific article influence the definition of border authorities within the European leg",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0029",
+      "query": "How does the interpretation provided in art 12(1) influence the way treaty interpretation is defined by the court of jus",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0040",
+      "query": "How does the authority to dismiss a government under presidential rule relate to the concept of sovereignty as outlined ",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0015",
+      "query": "How does the interpretation provided by a specific article influence the definition of the extent of community law?",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0046",
+      "query": "How does the interpretation of a specific article influence the definition of a fundamental principle within the Europea",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0042",
+      "query": "How does the interpretation of the fourteenth amendment by the supreme court influence the definition of protections und",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0004",
+      "query": "How does the interpretation of indirect effects influence the establishment of general principles within community law?",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0034",
+      "query": "How does the interpretation of the first amendment by the supreme court influence the understanding of the speech clause",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0016",
+      "query": "How does the authority of a certain judicial body influence the evaluation of basic rights within the legal framework?",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0011",
+      "query": "How does the requirement for fair legal procedures influence the level of evidence needed in challenges to election resu",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0012",
+      "query": "How does the tension between economic freedom and equality influence the assurance of equal economic rights for individu",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0007",
+      "query": "How does the potential for an immediate violent response relate to the lack of protection afforded to certain types of s",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0016",
+      "query": "What are the key differences in the application of due process standards between criminal and civil law contexts as refl",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0022",
+      "query": "In what ways do the legal doctrines established in overruled cases continue to influence contemporary judicial review pr",
+      "true": "global",
+      "pred": "multi_hop"
+    },
+    {
+      "query_id": "glq_0012",
+      "query": "In what ways do different jurisdictions approach the balance between fundamental rights and the standards of review appl",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0018",
+      "query": "In what ways do the principles of due process in criminal law influence civil law standards, and vice versa, according t",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0015",
+      "query": "How do the legal doctrines surrounding fundamental rights inform the thresholds for judicial scrutiny in both constituti",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0003",
+      "query": "How do various legal doctrines within the corpus inform the current understanding and application of strict scrutiny sta",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0008",
+      "query": "In what ways do the principles of equal protection intersect with other constitutional doctrines within the corpus?",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0048",
+      "query": "In what ways do the legal principles surrounding strict scrutiny reflect broader constitutional doctrines found in the c",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0043",
+      "query": "How do the relationships between cases and statutes in the corpus illustrate the interplay between legislative intent an",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0047",
+      "query": "How do different courts interpret the application of strict scrutiny in varying contexts within the corpus?",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0042",
+      "query": "In what ways do conflicting interpretations of constitutional doctrines manifest in the case law, and how do these diffe",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0027",
+      "query": "How do various courts interpret the standard of review applied to suspect classifications in constitutional law?",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0045",
+      "query": "How do the citation practices among landmark cases reveal underlying legal philosophies or doctrines that shape contempo",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0032",
+      "query": "In what ways do different courts interpret and apply exceptions to constitutional rights, and how do these interpretatio",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0049",
+      "query": "What distinctions can be drawn between the reasoning employed in cases that uphold versus those that strike down laws un",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0026",
+      "query": "What overarching principles can be identified in the treatment of suspect classifications across different jurisdictions",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0075",
+      "query": "What implications do the various legal precedents related to suspect classifications have for future constitutional inte",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0072",
+      "query": "How do different legal doctrines and principles interact to shape the understanding of suspect classifications in the co",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0055",
+      "query": "What role do landmark cases play in shaping the contemporary understanding of due process, as evidenced by the relations",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0058",
+      "query": "In what ways do the documents reflect tensions between federal and state authority in constitutional jurisprudence?",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0052",
+      "query": "How do the tensions between procedural and substantive due process manifest in the cases and statutes included in the co",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0057",
+      "query": "How do the various legal doctrines presented in the corpus interact with one another to shape contemporary constitutiona",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0070",
+      "query": "In what manner do the legal principles identified in the corpus influence the interpretation of statutes by different co",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0068",
+      "query": "What tensions arise between contractual obligations and constitutional principles as reflected in the legal tests discus",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0077",
+      "query": "How do different courts interpret the standard of review for equal protection claims in various contexts?",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0076",
+      "query": "What are the primary legal doctrines associated with equal protection as discussed in the corpus?",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0091",
+      "query": "What overarching principles of judicial review can be identified across the constitutional law cases in the corpus?",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0079",
+      "query": "What exceptions to the general equal protection doctrine are highlighted in the corpus, and how are they justified?",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0080",
+      "query": "How do the principles of equal protection intersect with other constitutional rights and doctrines within the corpus?",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0082",
+      "query": "How do the principles of due process and equal protection intersect with common law exceptions in the context of constit",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0083",
+      "query": "In what ways do judicial interpretations of common law doctrines create exceptions that influence statutory applications",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0093",
+      "query": "In what ways do different legal doctrines influence the standards applied in judicial review across various jurisdiction",
+      "true": "global",
+      "pred": "multi_hop"
+    },
+    {
+      "query_id": "glq_0081",
+      "query": "What are the key exceptions to the common law rule of contract enforceability as discussed in the corpus?",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0100",
+      "query": "How do the relationships between different legal principles and doctrines in the corpus inform our understanding of the ",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0098",
+      "query": "How do the various statutes discussed in the corpus interact with judicial interpretations to shape the understanding of",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0097",
+      "query": "In what ways do landmark cases in the area of equal protection illustrate the development of key legal doctrines and the",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0112",
+      "query": "In what ways does the European Court of Justice influence the development of constitutional principles within EU member ",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0113",
+      "query": "How do the legal doctrines established by the European Court of Justice compare to those of the US Supreme Court in term",
+      "true": "global",
+      "pred": "multi_hop"
+    },
+    {
+      "query_id": "glq_0111",
+      "query": "What are the key differences in the role of constitutional review between the US Supreme Court and the European Court of",
+      "true": "global",
+      "pred": "local"
+    }
+  ],
+  "build_timestamp_utc": "2026-04-27T17:53:09.264056+00:00",
+  "frozen_after_dev": true
+}

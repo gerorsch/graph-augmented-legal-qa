@@ -1,0 +1,55 @@
+{
+  "n_items_total": 60,
+  "n_local": 30,
+  "n_multihop": 10,
+  "n_global": 20,
+  "n_failures": 0,
+  "judge_model": "claude-sonnet-4-6",
+  "by_bench": {
+    "local": {
+      "pref_a": 9,
+      "pref_c": 13,
+      "pref_tie": 8,
+      "halluc_a": 18,
+      "halluc_c": 11,
+      "mean_correct_a": 2.6,
+      "mean_correct_c": 2.9,
+      "mean_ground_a": 2.2666666666666666,
+      "mean_ground_c": 2.8333333333333335
+    },
+    "multihop": {
+      "pref_a": 4,
+      "pref_c": 3,
+      "pref_tie": 3,
+      "halluc_a": 8,
+      "halluc_c": 6,
+      "mean_correct_a": 2.1,
+      "mean_correct_c": 2.1,
+      "mean_ground_a": 1.8,
+      "mean_ground_c": 1.9
+    }
+  },
+  "global": {
+    "comprehensiveness": {
+      "a": 0,
+      "b": 20,
+      "tie": 0
+    },
+    "diversity": {
+      "a": 0,
+      "b": 20,
+      "tie": 0
+    },
+    "empowerment": {
+      "a": 0,
+      "b": 20,
+      "tie": 0
+    },
+    "directness": {
+      "a": 5,
+      "b": 15,
+      "tie": 0
+    },
+    "agreement_majority_count": 20
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "release_dir": "/home/gerorsch/Documents/projetos/mestrado/KG-LQ-GNN/legal-graph-rag/data/releases/legal_kg_v2_phase1",
+  "smoke_only": true,
+  "queries": [
+    {
+      "query_id": "v2_smoke_001",
+      "query": "What does the source material say about administrative procedure act?",
+      "gold_chunk_id": "66d1cc8fde6b",
+      "gold_answer_entity": "administrative procedure act",
+      "gold_answer_type": "Statute",
+      "relation_type": "REFERENCES_STATUTE",
+      "source_triple": {
+        "subject": "chunk:66d1cc8fde6b",
+        "subject_type": "DocChunk",
+        "relation": "REFERENCES_STATUTE",
+        "object": "administrative procedure act",
+        "object_type": "Statute",
+        "source_chunk_ids": [
+          "66d1cc8fde6b"
+        ]
+      },
+      "query_type": "local_smoke",
+      "kg_version": "legal_kg_v2_phase1"
+    },
+    {
+      "query_id": "v2_smoke_002",
+      "query": "What does the source material say about first amendment?",
+      "gold_chunk_id": "f02a0eb39f56",
+      "gold_answer_entity": "first amendment",
+      "gold_answer_type": "Statute",
+      "relation_type": "REFERENCES_STATUTE",
+      "source_triple": {
+        "subject": "chunk:f02a0eb39f56",
+        "subject_type": "DocChunk",
+        "relation": "REFERENCES_STATUTE",
+        "object": "first amendment",
+        "object_type": "Statute",
+        "source_chunk_ids": [
+          "f02a0eb39f56"
+        ]
+      },
+      "query_type": "local_smoke",
+      "kg_version": "legal_kg_v2_phase1"
+    },
+    {
+      "query_id": "v2_smoke_003",
+      "query": "What does the source material say about the securities act of 1933?",
+      "gold_chunk_id": "41084ae0230b",
+      "gold_answer_entity": "the securities act of 1933",
+      "gold_answer_type": "Statute",
+      "relation_type": "REFERENCES_STATUTE",
+      "source_triple": {
+        "subject": "chunk:41084ae0230b",
+        "subject_type": "DocChunk",
+        "relation": "REFERENCES_STATUTE",
+        "object": "the securities act of 1933",
+        "object_type": "Statute",
+        "source_chunk_ids": [
+          "41084ae0230b"
+        ]
+      },
+      "query_type": "local_smoke",
+      "kg_version": "legal_kg_v2_phase1"
+    }
+  ],
+  "config": {
+    "candidate_chunks": 1500,
+    "embed_model": "wahid028/GIST-Law-Embed",
+    "reranker_model": "BAAI/bge-reranker-large",
+    "judge_model": "gpt-4o-mini",
+    "generator_model": "gpt-4o-mini",
+    "max_new_tokens": 128,
+    "retriever_top_k": 15,
+    "fusion_top_n": 20,
+    "seed": 42,
+    "vector_cache": "/home/gerorsch/Documents/projetos/mestrado/KG-LQ-GNN/legal-graph-rag/data/processed/vector_index_legal_kg_v2_phase1_smoke_1500_3_42"
+  },
+  "variants": {
+    "A1_bm25_vector": {
+      "name": "A1_bm25_vector",
+      "n": 3,
+      "n_ok": 3,
+      "n_failures": 0,
+      "elapsed_s": 94.64458751678467,
+      "avg": {
+        "AR": 1.0,
+        "CR": 0.9259259259259259,
+        "G": 0.7777777777777777
+      },
+      "hit_gold_top3": 0.0,
+      "rows": [
+        {
+          "query": "What does the source material say about administrative procedure act?",
+          "response": "The Administrative Procedure Act (APA), enacted in 1946, governs the procedures of federal administrative agencies in both hearings and rulemaking. It establishes the framework for how agencies must operate when deciding cases or issuing regulations, ensuring transparency and fairness in the administrative process. The APA also allows for public participation in rulemaking, requiring agencies to invite comments on proposed regulations. Thanks for asking!",
+          "raw_response": "The Administrative Procedure Act (APA), enacted in 1946, governs the procedures of federal administrative agencies in both hearings and rulemaking. It establishes the framework for how agencies must operate when deciding cases or issuing regulations, ensuring transparency and fairness in the administrative process. The APA also allows for public participation in rulemaking, requiring agencies to invite comments on proposed regulations. Thanks for asking!",
+          "was_cleaned": false,
+          "generator_model": "gpt-4o-mini",
+          "judge_model": "gpt-4o-mini",
+          "context_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "08f5419875e3",
+              "doc_name": "saylor_advanced_business_law_legal_environment.txt",
+              "source": "chunk",
+              "score": 0.7051204442977905,
+              "text": "The courts have jurisdiction to hear claims that the agencies have overstepped their legal authority or have acted in some unlawful manner.\n\nCourts are unlikely to overturn administrative actions, believing in general that the agencies are better situated to judge their own jurisdiction and are experts in rulemaking for those matters delegated to them by Congress. Some agency activities are not reviewable, for a number of reasons. However, after a business (or some other interested party) has exhausted all administrative remedies, it may seek judicial review of a final agency decision. The reviewing court is often asked to strike down or modify agency actions on several possible bases (see Section 5.5.2 \"Strategies for Obtaining Judicial Review\" on “Strategies for Obtaining Judicial Review”).\n\n### Key Takeaway\n\nAdministrative agencies are given unusual powers: to legislate, investigate, and adjudicate. But these powers are limited by executive and legislative controls and by judicial review.\n\n### Exercises\n\n    1. Find the website of the Consumer Product Safety Commission (CPSC). Identify from that site a product that has been banned by the CPSC for sale in the United States. What reasons were given for its exclusion from the US market?\n    2. What has Congress told the CPSC to do in its enabling act? Is this a clear enough mandate to guide the agency? What could Congress do if the CPSC does something that may be outside of the scope of its powers? What can an affected business do?\n\n##  5.3 The Administrative Procedure Act\n\n### Learning Objectives\n\n    1. Understand why the Administrative Procedure Act was needed.\n    2. Understand how hearings are conducted under the act.\n    3. Understand how the act affects rulemaking by agencies.\n\nIn 1946, Congress enacted the Administrative Procedure Act (APA)The federal act that governs all agency procedures in both hearings and rulemaking.. This fundamental statute detailed for all federal administrative agencies how they must function when they are deciding cases or issuing regulations, the two basic tasks of administration. At the state level, the Model State Administrative Procedure Act, issued in 1946 and revised in 1961, has been adopted in twenty-eight states and the District of Columbia; three states have adopted the 1981 revision."
+            },
+            {
+              "rank": 2,
+              "chunk_id": "96ccc61425c7",
+              "doc_name": "saylor_advanced_business_law_legal_environment.txt",
+              "source": "chunk",
+              "score": 0.663358747959137,
+              "text": "### Key Takeaway\n\nAgencies make rules that have the same effect as laws passed by Congress and the president. But such rules (regulations) must allow for full participation by interested parties. The Administrative Procedure Act (APA) governs both rulemaking and the agency enforcement of regulations, and it provides a process for fair hearings.\n\n### Exercises\n\n    1. Go to http://www.regulations.gov/search/Regs/home.html#home. Browse the site. Find a topic that interests you, and then find a proposed regulation. Notice how comments on the proposed rule are invited.\n    2. Why would there be a trial by an administrative agency? Describe the process.\n\n##  5.4 Administrative Burdens on Business Operations\n\n### Learning Objectives\n\n    1. Describe the paperwork burden imposed by administrative agencies.\n    2. Explain why agencies have the power of investigation, and what limits there are to that power.\n    3. Explain the need for the Freedom of Information Act and how it works in the US legal system.\n\n## The Paperwork Burden\n\nThe administrative process is not frictionless. The interplay between government agency and private enterprise can burden business operations in a number of ways. Several of these are noted in this section.\n\nDeciding whether and how to act are not decisions that government agencies reach out of the blue. They rely heavily on information garnered from business itself. Dozens of federal agencies require corporations to keep hundreds of types of records and to file numerous periodic reports. The Commission on Federal Paperwork, established during the Ford administration to consider ways of reducing the paperwork burden, estimated in its final report in 1977 that the total annual cost of federal paperwork amounted to $50 billion and that the 10,000 largest business enterprises spent $10 billion annually on paperwork alone. The paperwork involved in licensing a single nuclear power plant, the commission said, costs upward of $15 million.\n\nNot surprisingly, therefore, businesses have sought ways of avoiding requests for data. Since the 1940s, the Federal Trade Commission (FTC) has collected economic data on corporate performance from individual companies for statistical purposes. As long as each company engages in a single line of business, data are comparable."
+            },
+            {
+              "rank": 3,
+              "chunk_id": "6a28682c7fa3",
+              "doc_name": "saylor_business_law_legal_environment.txt",
+              "source": "chunk",
+              "score": 0.5875073075294495,
+              "text": "### Key Takeaway\n\nAdministrative agencies are given unusual powers: to legislate, investigate, and adjudicate. But these powers are limited by executive and legislative controls and by judicial review.\n\n### Exercises\n\n    1. Find the website of the Consumer Product Safety Commission (CPSC). Identify from that site a product that has been banned by the CPSC for sale in the United States. What reasons were given for its exclusion from the US market?\n    2. What has Congress told the CPSC to do in its enabling act? Is this a clear enough mandate to guide the agency? What could Congress do if the CPSC does something that may be outside of the scope of its powers? What can an affected business do?\n\n##  5.3 The Administrative Procedure Act\n\n### Learning Objectives\n\n    1. Understand why the Administrative Procedure Act was needed.\n    2. Understand how hearings are conducted under the act.\n    3. Understand how the act affects rulemaking by agencies.\n\nIn 1946, Congress enacted the Administrative Procedure Act (APA)The federal act that governs all agency procedures in both hearings and rulemaking.. This fundamental statute detailed for all federal administrative agencies how they must function when they are deciding cases or issuing regulations, the two basic tasks of administration. At the state level, the Model State Administrative Procedure Act, issued in 1946 and revised in 1961, has been adopted in twenty-eight states and the District of Columbia; three states have adopted the 1981 revision. The other states have statutes that resemble the model state act to some degree.\n\n## Trial-Type Hearings\n\nDeciding cases is a major task of many agencies. For example, the Federal Trade Commission (FTC) is empowered to charge a company with having violated the Federal Trade Commission Act. Perhaps a seller is accused of making deceptive claims in its advertising. Proceeding in a manner similar to a court, staff counsel will prepare a case against the company, which can defend itself through its lawyers. The case is tried before an administrative law judgeThe primary hearing officer in an administrative agency, who provides the initial ruling of the agency (often called an order) in any contested proceeding. (ALJ), formerly known as an administrative hearing examiner."
+            }
+          ],
+          "n_chunks": 3,
+          "AR": 1.0,
+          "CR": 1.0,
+          "G": 0.7777777777777777,
+          "gen_time_s": 8.616618394851685,
+          "judge_time_s": 29.140708923339844,
+          "query_id": "v2_smoke_001",
+          "relation_type": "REFERENCES_STATUTE",
+          "gold_chunk_id": "66d1cc8fde6b",
+          "hit_gold_top3": false
+        },
+        {
+          "query": "What does the source material say about first amendment?",
+          "response": "The source material emphasizes that the First Amendment protects freedom of speech and press, asserting that governmental interference should be minimal. It highlights that political speech receives the highest level of protection, even if it is false or malicious, and that restrictions based on the identity of the speaker are unconstitutional. Additionally, the material notes that corporations also enjoy First Amendment protections regarding political speech. Thanks for asking!",
+          "raw_response": "The source material emphasizes that the First Amendment protects freedom of speech and press, asserting that governmental interference should be minimal. It highlights that political speech receives the highest level of protection, even if it is false or malicious, and that restrictions based on the identity of the speaker are unconstitutional. Additionally, the material notes that corporations also enjoy First Amendment protections regarding political speech. Thanks for asking!",
+          "was_cleaned": false,
+          "generator_model": "gpt-4o-mini",
+          "judge_model": "gpt-4o-mini",
+          "context_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "0df9a2c55cf9",
+              "doc_name": "saylor_business_law_legal_environment.txt",
+              "source": "chunk",
+              "score": 0.3100622296333313,
+              "text": "It has even been argued that public regulation of private activity is sufficient to convert the private into public activity, thus subjecting it to the requirements of due process. But the Supreme Court rejected this extreme view in 1974 when it refused to require private power companies, regulated by the state, to give customers a hearing before cutting off electricity for failure to pay the bill._Jackson v. Metropolitan Edison Co._ , 419 US 345 (1974).\n    3. States have rights, too. While “states rights” was a battle cry of Southern states before the Civil War, the question of what balance to strike between state sovereignty and federal union has never been simple. In _Kimel v. Florida_ , for example, the Supreme Court found in the words of the Eleventh Amendment a basis for declaring that states may not have to obey certain federal statutes.\n\n## First Amendment\n\nIn part, the First Amendment states that “Congress shall make no law…abridging the freedom of speech, or of the press.” The Founding Fathers believed that democracy would work best if people (and the press) could talk or write freely, without governmental interference. But the First Amendment was also not intended to be as absolute as it sounded. Oliver Wendell Holmes’s famous dictum that the law does not permit you to shout “Fire!” in a crowded theater has seldom been answered, “But why not?” And no one in 1789 thought that defamation laws (torts for slander and libel) had been made unconstitutional. Moreover, because the apparent purpose of the First Amendment was to make sure that the nation had a continuing, vigorous debate over matters political, political speech has been given the highest level of protection over such other forms of speech as (1) “commercial speech,” (2) speech that can and should be limited by reasonable “time, place, and manner” restrictions, or (3) obscene speech.\n\nBecause of its higher level of protection, political speech can be false, malicious, mean-spirited, or even a pack of lies. A public official in the United States must be prepared to withstand all kinds of false accusations and cannot succeed in an action for defamation unless the defendant has acted with “malice” and “reckless disregard” of the truth."
+            },
+            {
+              "rank": 2,
+              "chunk_id": "07d4a230226e",
+              "doc_name": "cali_campbell_constitutional_rights_2e.pdf",
+              "source": "chunk",
+              "score": 0.20946380496025085,
+              "text": "454 | C a m p a i g n  F i n a n c e  \n \n \n \nPremised on mistrust of governmental power, the First Amendment stands against attempts to \ndisfavor certain subjects or viewpoints. Prohibited, too, are restrictions distinguishing among different \nspeakers, allowing speech by some but not others. See First National Bank of Boston v. Bellotti (1978). \nAs instruments to censor, these categories are interrelated: Speech restrictions based on the identity of \nthe speaker are all too often simply a means to control content. \nQuite apart from the purpose or effect of regulating content, moreover, the Government may \ncommit a constitutional wrong when by law it identifies certain preferred speakers. By taking the right \nto speak from some and giving it to others, the Government deprives the disadvantaged person or class \nof the right to use speech to strive to establish worth, standing, and respect for the speaker’s voice. The \nGovernment may not by these means deprive the public of the right and privilege to determine for \nitself what speech and speakers are worthy of consideration. . . . \nWe find no basis for the proposition that, in the context of political speech, the Government may \nimpose restrictions on certain disfavored speakers. Both history and logic lead us to this conclusion. \nA \nThe Court has recognized that First Amendment protection extends to corporations. [The Court \nthen cited 23 cases.] . . . \n[P]olitical speech does not lose First Amendment protection “simply because its source is a \ncorporation.” Bellotti. The Court has thus rejected the argument that political speech of corporations \nor other associations should be treated differently under the First Amendment simply because such \nassociations are not “natural persons.” Id. \nAt least since the latter part of the 19th century, the laws of some States and of the United States \nimposed a ban on corporate direct contributions to candidates. Yet not until 1947 did Congress first \nprohibit independent expenditures by corporations and labor unions in § 304 of the Labor Management \nRelations Act 1947."
+            },
+            {
+              "rank": 3,
+              "chunk_id": "0857bc6a7eac",
+              "doc_name": "archive_us_constitution_annotated.pdf",
+              "source": "chunk",
+              "score": 0.2077631801366806,
+              "text": "5 Additionally , the rule applies not only to outright\nbans or restrictions on speech but also to financial or other regulatory burdens on speech. 6\nAlthough this essay focuses on when a law is content based or content neutral and the legal\n33 Id. at 150 (Douglas, J., concurring in the judgment); id. at 172–73 (Brennan and Marshall, JJ., dissenting).\n34 See id. at 171 (Brennan, J., dissenting) (noting that Justices Byron White, Harry Blackmun, and Lewis Powell\nwould not have reached the state action question).\n35 Id. at 129 (majority opinion).\n1 See Police Dep’t of Chi. v . Mosley, 408 U .S. 92, 95 (1972) (explaining that “above all else, the First Amendment\nmeans that government has no power to restrict expression because of its message, its ideas, its subject matter , or its\ncontent”); W . Va. State Bd. of Educ. v . Barnette, 319 U .S. 624, 642 (1943) (opining that under the First Amendment, the\ngovernment may not “prescribe what shall be orthodox in politics, nationalism, religion, or other matters of opinion or\nforce citizens to confess by word or act their faith therein”).\n2 Reed v . Town of Gilbert, 576 U .S. 155, 163–64 (2015); see also Citizens United v . FEC, 558 U .S. 310, 340 (2010)\n(“Premised on mistrust of governmental power , the First Amendment stands against attempts to disfavor certain\nsubjects or viewpoints.”); Ashcroft v . ACLU, 542 U .S. 656, 660 (2004) (to guard against content-based prohibitions as a\n“repressive force in the lives and thoughts of a free people,” the Constitution “demands that content-based restrictions\non speech be presumed invalid and that the Government bear the burden of showing their constitutionality” (internal\ncitations omitted)).\n3 E.g., Reed, 576 U .S."
+            }
+          ],
+          "n_chunks": 3,
+          "AR": 1.0,
+          "CR": 1.0,
+          "G": 0.8888888888888888,
+          "gen_time_s": 3.9693989753723145,
+          "judge_time_s": 21.089633226394653,
+          "query_id": "v2_smoke_002",
+          "relation_type": "REFERENCES_STATUTE",
+          "gold_chunk_id": "f02a0eb39f56",
+          "hit_gold_top3": false
+        },
+        {
+          "query": "What does the source material say about the securities act of 1933?",
+          "response": "The Securities Act of 1933 is the first federal law enacted to regulate the securities market, focusing on public offerings of new securities. Its primary objectives are to ensure full and fair disclosure of securities and to prevent fraudulent practices in their sale. The act mandates that issuers file a registration statement and prospectus with the SEC before offering securities to the public. Thanks for asking!",
+          "raw_response": "The Securities Act of 1933 is the first federal law enacted to regulate the securities market, focusing on public offerings of new securities. Its primary objectives are to ensure full and fair disclosure of securities and to prevent fraudulent practices in their sale. The act mandates that issuers file a registration statement and prospectus with the SEC before offering securities to the public. Thanks for asking!",
+          "was_cleaned": false,
+          "generator_model": "gpt-4o-mini",
+          "judge_model": "gpt-4o-mini",
+          "context_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "109d7e92cc36",
+              "doc_name": "saylor_business_law_legal_environment.txt",
+              "source": "chunk",
+              "score": 0.727139949798584,
+              "text": "The prospectus went on to list specific risks. Despite this daunting compilation of troublesome details, the SEC permitted the offering because all disclosures were made (_Wall Street Journal_ , December 29, 1981). It is the business of the marketplace, not the SEC, to determine whether the risk is worth taking.\n\nThe SEC enforces securities laws through two primary federal acts: The Securities Act of 1933 and The Securities Exchange Act of 1934.\n\n## Securities Act of 1933\n\n## Goals\n\nThe Securities Act of 1933The first law enacted by Congress to regulate the securities market. This act regulates the public offering of new securities and provides for securities registration requirements, and prevention of fraudulent conduct. is the fundamental “truth in securities” law. Its two basic objectives, which are written in its preamble, are “to provide full and fair disclosure of the character of securities sold in interstate and foreign commerce and through the mails, and to prevent frauds in the sale thereof.”\n\n## Registration\n\nThe primary means for realizing these goals is the requirement of registration. Before securities subject to the act can be offered to the public, the issuer must file a registration statementA set of documents that a company must file with the SEC before it proceeds with an initial public offering. and prospectusA document that provides details about an investment offering for sale to the public—the facts an investor needs to make an informed decision. with the SEC, laying out in detail relevant and material information about the offering as set forth in various schedules to the act. If the SEC approves the registration statement, the issuer must then provide any prospective purchaser with the prospectus. Since the SEC does not pass on the fairness of price or other terms of the offering, it is unlawful to state or imply in the prospectus that the commission has the power to disapprove securities for lack of merit, thereby suggesting that the offering is meritorious.\n\nThe SEC has prepared special forms for registering different types of issuing companies. All call for a description of the registrant’s business and properties and of the significant provisions of the security to be offered, facts about how the issuing company is managed, and detailed financial statements certified by independent public accountants.\n\nOnce filed, the registration and prospectus become public and are open for public inspection. Ordinarily, the effective date of the registration statement is twenty days after filing."
+            },
+            {
+              "rank": 2,
+              "chunk_id": "c7e6d81a9197",
+              "doc_name": "saylor_business_law_legal_environment.txt",
+              "source": "chunk",
+              "score": 0.6710147261619568,
+              "text": "Importantly, the amendment ended the exemption for investment advisors who previously were not required to register with the SEC because they had fewer than fifteen clients during the previous twelve months and did not hold out to the public as investment advisors. This means that in practice, numerous investment advisors, as well as hedge funds and private equity firms, are now subject to registration requirements.For more information on the Dodd-Frank Wall Street Reform and Consumer Protection Act (Pub.L. 111-203, H.R. 4173), see Thomas, “Major Actions,” Bill Summary & Status 111th Congress (2009–2010) H.R.4173, http://thomas.loc.gov/cgi-bin/bdquery/z?d111:HR04173:@@@L&summ2=m&#major%20actions.\n\n### Key Takeaway\n\nThe SEC administers securities laws to prevent the fraudulent practices in the sales of securities. The definition of _security_ is intentionally broad to protect the public from fraudulent investments that otherwise would escape regulation. The Securities Act of 1933 focuses on the issuance of securities, and the Securities Exchange Act of 1934 deals predominantly with trading in issued securities. Numerous federal and state securities laws are continuously created to combat securities fraud, with penalties becoming increasingly severe.\n\n### Exercises\n\n    1. What differentiates an ordinary investment from a security? List all the factors.\n    2. What is the main objective of the SEC?\n    3. What are the three courses of action that the SEC may take against one who violates a securities law?\n    4. What is the difference between the Securities Act of 1933 and the Securities Exchange Act of 1934?\n    5. What do blue sky laws seek to protect?\n\n##  46.2 Liability under Securities Law\n\n### Learning Objectives\n\n    1. Understand how the Foreign Corrupt Practices Act prevents American companies from using bribes to enter into contracts or gain licenses from foreign governments.\n    2. Understand the liability for insider trading for corporate insiders, “tippees,” and secondary actors under Sections 16(b) and 10(b) of the 1934 Securities Exchange Act.\n    3. Recognize how the Sarbanes-Oxley Act has amended the 1934 act to increase corporate regulation, transparency, and penalties."
+            },
+            {
+              "rank": 3,
+              "chunk_id": "6d5882912472",
+              "doc_name": "saylor_business_law_legal_environment.txt",
+              "source": "chunk",
+              "score": 0.648204505443573,
+              "text": "Violations of any provision and the making of false statements in any of the required disclosures subject the defendant to a maximum fine of $5 million and a maximum twenty-year prison sentence, but a defendant who can show that he had no knowledge of the particular rule he was convicted of violating may not be imprisoned. The maximum fine for a violation of the act by a person other than a natural person is $25 million. Any issuer omitting to file requisite documents and reports is liable to pay a fine of $100 for each day the failure continues.\n\n## Blue Sky Laws\n\nLong before congressional enactment of the securities laws in the 1930s, the states had legislated securities regulations. Today, every state has enacted a blue sky lawA state law that regulates the offering and sale of securities to protect the public from fraud., so called because its purpose is to prevent “speculative schemes which have no more basis than so many feet of ‘blue sky.’” _Hall v. Geiger-Jones Co._ , 242 U.S. 539 (1917). The federal Securities Act of 1933, discussed in Section 46.1.3 \"Securities Act of 1933\", specifically preserves the jurisdiction of states over securities.\n\nBlue sky laws are divided into three basic types of regulation. The simplest is that which prohibits fraud in the sale of securities. Thus at a minimum, issuers cannot mislead investors about the purpose of the investment. All blue sky laws have antifraud provisions; some have no other provisions. The second type calls for registration of broker-dealers, and the third type for registration of securities. Some state laws parallel the federal laws in intent and form of proceeding, so that they overlap; other blue sky laws empower state officials (unlike the SEC) to judge the merits of the offerings, often referred to as merit review lawsLaws that regulate the disclosure and the substantive merits and fairness of the securities offerings to investors.. As part of a movement toward deregulation, several states have recently modified or eliminated merit provisions.\n\nMany of the blue sky laws are inconsistent with each other, making national uniformity difficult. In 1956, the National Conference of Commissioners on Uniform State Laws approved the Uniform Securities Act."
+            }
+          ],
+          "n_chunks": 3,
+          "AR": 1.0,
+          "CR": 0.7777777777777777,
+          "G": 0.6666666666666666,
+          "gen_time_s": 4.552045822143555,
+          "judge_time_s": 27.275511741638184,
+          "query_id": "v2_smoke_003",
+          "relation_type": "REFERENCES_STATUTE",
+          "gold_chunk_id": "41084ae0230b",
+          "hit_gold_top3": false
+        }
+      ],
+      "failures": []
+    },
+    "B_plus_kg": {
+      "name": "B_plus_kg",
+      "n": 3,
+      "n_ok": 3,
+      "n_failures": 0,
+      "elapsed_s": 88.30503273010254,
+      "avg": {
+        "AR": 1.0,
+        "CR": 0.8888888888888888,
+        "G": 0.7407407407407406
+      },
+      "hit_gold_top3": 0.0,
+      "rows": [
+        {
+          "query": "What does the source material say about administrative procedure act?",
+          "response": "The Administrative Procedure Act (APA), enacted in 1946, governs the procedures of federal administrative agencies in both hearings and rulemaking. It establishes the framework for how agencies must operate when deciding cases or issuing regulations, ensuring transparency and public participation. The APA is essential for maintaining checks and balances on agency power, as it outlines the rights of individuals and entities affected by agency actions. Thanks for asking!",
+          "raw_response": "The Administrative Procedure Act (APA), enacted in 1946, governs the procedures of federal administrative agencies in both hearings and rulemaking. It establishes the framework for how agencies must operate when deciding cases or issuing regulations, ensuring transparency and public participation. The APA is essential for maintaining checks and balances on agency power, as it outlines the rights of individuals and entities affected by agency actions. Thanks for asking!",
+          "was_cleaned": false,
+          "generator_model": "gpt-4o-mini",
+          "judge_model": "gpt-4o-mini",
+          "context_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "96ccc61425c7",
+              "doc_name": "saylor_advanced_business_law_legal_environment.txt",
+              "source": "chunk",
+              "score": 0.663358747959137,
+              "text": "### Key Takeaway\n\nAgencies make rules that have the same effect as laws passed by Congress and the president. But such rules (regulations) must allow for full participation by interested parties. The Administrative Procedure Act (APA) governs both rulemaking and the agency enforcement of regulations, and it provides a process for fair hearings.\n\n### Exercises\n\n    1. Go to http://www.regulations.gov/search/Regs/home.html#home. Browse the site. Find a topic that interests you, and then find a proposed regulation. Notice how comments on the proposed rule are invited.\n    2. Why would there be a trial by an administrative agency? Describe the process.\n\n##  5.4 Administrative Burdens on Business Operations\n\n### Learning Objectives\n\n    1. Describe the paperwork burden imposed by administrative agencies.\n    2. Explain why agencies have the power of investigation, and what limits there are to that power.\n    3. Explain the need for the Freedom of Information Act and how it works in the US legal system.\n\n## The Paperwork Burden\n\nThe administrative process is not frictionless. The interplay between government agency and private enterprise can burden business operations in a number of ways. Several of these are noted in this section.\n\nDeciding whether and how to act are not decisions that government agencies reach out of the blue. They rely heavily on information garnered from business itself. Dozens of federal agencies require corporations to keep hundreds of types of records and to file numerous periodic reports. The Commission on Federal Paperwork, established during the Ford administration to consider ways of reducing the paperwork burden, estimated in its final report in 1977 that the total annual cost of federal paperwork amounted to $50 billion and that the 10,000 largest business enterprises spent $10 billion annually on paperwork alone. The paperwork involved in licensing a single nuclear power plant, the commission said, costs upward of $15 million.\n\nNot surprisingly, therefore, businesses have sought ways of avoiding requests for data. Since the 1940s, the Federal Trade Commission (FTC) has collected economic data on corporate performance from individual companies for statistical purposes. As long as each company engages in a single line of business, data are comparable."
+            },
+            {
+              "rank": 2,
+              "chunk_id": "08f5419875e3",
+              "doc_name": "saylor_advanced_business_law_legal_environment.txt",
+              "source": "chunk",
+              "score": 0.6061433553695679,
+              "text": "The courts have jurisdiction to hear claims that the agencies have overstepped their legal authority or have acted in some unlawful manner.\n\nCourts are unlikely to overturn administrative actions, believing in general that the agencies are better situated to judge their own jurisdiction and are experts in rulemaking for those matters delegated to them by Congress. Some agency activities are not reviewable, for a number of reasons. However, after a business (or some other interested party) has exhausted all administrative remedies, it may seek judicial review of a final agency decision. The reviewing court is often asked to strike down or modify agency actions on several possible bases (see Section 5.5.2 \"Strategies for Obtaining Judicial Review\" on “Strategies for Obtaining Judicial Review”).\n\n### Key Takeaway\n\nAdministrative agencies are given unusual powers: to legislate, investigate, and adjudicate. But these powers are limited by executive and legislative controls and by judicial review.\n\n### Exercises\n\n    1. Find the website of the Consumer Product Safety Commission (CPSC). Identify from that site a product that has been banned by the CPSC for sale in the United States. What reasons were given for its exclusion from the US market?\n    2. What has Congress told the CPSC to do in its enabling act? Is this a clear enough mandate to guide the agency? What could Congress do if the CPSC does something that may be outside of the scope of its powers? What can an affected business do?\n\n##  5.3 The Administrative Procedure Act\n\n### Learning Objectives\n\n    1. Understand why the Administrative Procedure Act was needed.\n    2. Understand how hearings are conducted under the act.\n    3. Understand how the act affects rulemaking by agencies.\n\nIn 1946, Congress enacted the Administrative Procedure Act (APA)The federal act that governs all agency procedures in both hearings and rulemaking.. This fundamental statute detailed for all federal administrative agencies how they must function when they are deciding cases or issuing regulations, the two basic tasks of administration. At the state level, the Model State Administrative Procedure Act, issued in 1946 and revised in 1961, has been adopted in twenty-eight states and the District of Columbia; three states have adopted the 1981 revision."
+            },
+            {
+              "rank": 3,
+              "chunk_id": "6a28682c7fa3",
+              "doc_name": "saylor_business_law_legal_environment.txt",
+              "source": "chunk",
+              "score": 0.5875073075294495,
+              "text": "### Key Takeaway\n\nAdministrative agencies are given unusual powers: to legislate, investigate, and adjudicate. But these powers are limited by executive and legislative controls and by judicial review.\n\n### Exercises\n\n    1. Find the website of the Consumer Product Safety Commission (CPSC). Identify from that site a product that has been banned by the CPSC for sale in the United States. What reasons were given for its exclusion from the US market?\n    2. What has Congress told the CPSC to do in its enabling act? Is this a clear enough mandate to guide the agency? What could Congress do if the CPSC does something that may be outside of the scope of its powers? What can an affected business do?\n\n##  5.3 The Administrative Procedure Act\n\n### Learning Objectives\n\n    1. Understand why the Administrative Procedure Act was needed.\n    2. Understand how hearings are conducted under the act.\n    3. Understand how the act affects rulemaking by agencies.\n\nIn 1946, Congress enacted the Administrative Procedure Act (APA)The federal act that governs all agency procedures in both hearings and rulemaking.. This fundamental statute detailed for all federal administrative agencies how they must function when they are deciding cases or issuing regulations, the two basic tasks of administration. At the state level, the Model State Administrative Procedure Act, issued in 1946 and revised in 1961, has been adopted in twenty-eight states and the District of Columbia; three states have adopted the 1981 revision. The other states have statutes that resemble the model state act to some degree.\n\n## Trial-Type Hearings\n\nDeciding cases is a major task of many agencies. For example, the Federal Trade Commission (FTC) is empowered to charge a company with having violated the Federal Trade Commission Act. Perhaps a seller is accused of making deceptive claims in its advertising. Proceeding in a manner similar to a court, staff counsel will prepare a case against the company, which can defend itself through its lawyers. The case is tried before an administrative law judgeThe primary hearing officer in an administrative agency, who provides the initial ruling of the agency (often called an order) in any contested proceeding. (ALJ), formerly known as an administrative hearing examiner."
+            }
+          ],
+          "n_chunks": 3,
+          "AR": 1.0,
+          "CR": 1.0,
+          "G": 0.7777777777777777,
+          "gen_time_s": 4.625561714172363,
+          "judge_time_s": 25.131155252456665,
+          "query_id": "v2_smoke_001",
+          "relation_type": "REFERENCES_STATUTE",
+          "gold_chunk_id": "66d1cc8fde6b",
+          "hit_gold_top3": false
+        },
+        {
+          "query": "What does the source material say about first amendment?",
+          "response": "The First Amendment protects the freedom of speech and press, ensuring that individuals can express themselves without government interference. However, this right is not absolute; certain forms of speech, such as defamation or obscenity, can be regulated. Political speech receives the highest level of protection, even if it is false or malicious, as long as it does not violate standards of malice and reckless disregard for the truth. Thanks for asking!",
+          "raw_response": "The First Amendment protects the freedom of speech and press, ensuring that individuals can express themselves without government interference. However, this right is not absolute; certain forms of speech, such as defamation or obscenity, can be regulated. Political speech receives the highest level of protection, even if it is false or malicious, as long as it does not violate standards of malice and reckless disregard for the truth. Thanks for asking!",
+          "was_cleaned": false,
+          "generator_model": "gpt-4o-mini",
+          "judge_model": "gpt-4o-mini",
+          "context_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "0df9a2c55cf9",
+              "doc_name": "saylor_business_law_legal_environment.txt",
+              "source": "chunk",
+              "score": 0.3100622296333313,
+              "text": "It has even been argued that public regulation of private activity is sufficient to convert the private into public activity, thus subjecting it to the requirements of due process. But the Supreme Court rejected this extreme view in 1974 when it refused to require private power companies, regulated by the state, to give customers a hearing before cutting off electricity for failure to pay the bill._Jackson v. Metropolitan Edison Co._ , 419 US 345 (1974).\n    3. States have rights, too. While “states rights” was a battle cry of Southern states before the Civil War, the question of what balance to strike between state sovereignty and federal union has never been simple. In _Kimel v. Florida_ , for example, the Supreme Court found in the words of the Eleventh Amendment a basis for declaring that states may not have to obey certain federal statutes.\n\n## First Amendment\n\nIn part, the First Amendment states that “Congress shall make no law…abridging the freedom of speech, or of the press.” The Founding Fathers believed that democracy would work best if people (and the press) could talk or write freely, without governmental interference. But the First Amendment was also not intended to be as absolute as it sounded. Oliver Wendell Holmes’s famous dictum that the law does not permit you to shout “Fire!” in a crowded theater has seldom been answered, “But why not?” And no one in 1789 thought that defamation laws (torts for slander and libel) had been made unconstitutional. Moreover, because the apparent purpose of the First Amendment was to make sure that the nation had a continuing, vigorous debate over matters political, political speech has been given the highest level of protection over such other forms of speech as (1) “commercial speech,” (2) speech that can and should be limited by reasonable “time, place, and manner” restrictions, or (3) obscene speech.\n\nBecause of its higher level of protection, political speech can be false, malicious, mean-spirited, or even a pack of lies. A public official in the United States must be prepared to withstand all kinds of false accusations and cannot succeed in an action for defamation unless the defendant has acted with “malice” and “reckless disregard” of the truth."
+            },
+            {
+              "rank": 2,
+              "chunk_id": "0857bc6a7eac",
+              "doc_name": "archive_us_constitution_annotated.pdf",
+              "source": "chunk",
+              "score": 0.2077631801366806,
+              "text": "5 Additionally , the rule applies not only to outright\nbans or restrictions on speech but also to financial or other regulatory burdens on speech. 6\nAlthough this essay focuses on when a law is content based or content neutral and the legal\n33 Id. at 150 (Douglas, J., concurring in the judgment); id. at 172–73 (Brennan and Marshall, JJ., dissenting).\n34 See id. at 171 (Brennan, J., dissenting) (noting that Justices Byron White, Harry Blackmun, and Lewis Powell\nwould not have reached the state action question).\n35 Id. at 129 (majority opinion).\n1 See Police Dep’t of Chi. v . Mosley, 408 U .S. 92, 95 (1972) (explaining that “above all else, the First Amendment\nmeans that government has no power to restrict expression because of its message, its ideas, its subject matter , or its\ncontent”); W . Va. State Bd. of Educ. v . Barnette, 319 U .S. 624, 642 (1943) (opining that under the First Amendment, the\ngovernment may not “prescribe what shall be orthodox in politics, nationalism, religion, or other matters of opinion or\nforce citizens to confess by word or act their faith therein”).\n2 Reed v . Town of Gilbert, 576 U .S. 155, 163–64 (2015); see also Citizens United v . FEC, 558 U .S. 310, 340 (2010)\n(“Premised on mistrust of governmental power , the First Amendment stands against attempts to disfavor certain\nsubjects or viewpoints.”); Ashcroft v . ACLU, 542 U .S. 656, 660 (2004) (to guard against content-based prohibitions as a\n“repressive force in the lives and thoughts of a free people,” the Constitution “demands that content-based restrictions\non speech be presumed invalid and that the Government bear the burden of showing their constitutionality” (internal\ncitations omitted)).\n3 E.g., Reed, 576 U .S."
+            },
+            {
+              "rank": 3,
+              "chunk_id": "0d25ae3234a5",
+              "doc_name": "saylor_business_law_legal_environment.txt",
+              "source": "chunk",
+              "score": 0.17742520570755005,
+              "text": "### Case Questions\n\n    1. What does the case say about disclosure? Corporations have a right of free speech under the First Amendment and may exercise that right through unrestricted contributions of money to political parties and candidates. Can the government condition that right by requiring that the parties and candidates disclose to the public the amount and origin of the contribution? What would justify such a disclosure requirement?\n    2. Are a corporation’s contributions to political parties and candidates tax deductible as a business expense? Should they be?\n    3. How is the donation of money equivalent to speech? Is this a strict construction of the Constitution to hold that it is?\n    4. Based on the Court’s description of the _Austin_ case, what purpose do you think the _Austin_ court was trying to achieve by limiting corporate campaign contributions? Was that purpose consistent (or inconsistent) with anything in the Constitution, or is the Constitution essentially silent on this issue?\n\n##  4.7 Summary and Exercises\n\n### Summary\n\nThe US. Constitution sets the framework for all other laws of the United States, at both the federal and the state level. It creates a shared balance of power between states and the federal government (federalism) and shared power among the branches of government (separation of powers), establishes individual rights against governmental action (Bill of Rights), and provides for federal oversight of matters affecting interstate commerce and commerce with foreign nations. Knowing the contours of the US legal system is not possible without understanding the role of the US Constitution.\n\nThe Constitution is difficult to amend. Thus when the Supreme Court uses its power of judicial review to determine that a law is unconstitutional, it actually shapes what the Constitution means. New meanings that emerge must do so by the process of amendment or by the passage of time and new appointments to the court. Because justices serve for life, the court changes its philosophical outlook slowly.\n\nThe Bill of Rights is an especially important piece of the Constitutional framework. It provides legal causes of action for infringements of individual rights by government, state or federal. Through the due process clause of the Fifth Amendment and the Fourteenth Amendment, both procedural and (to some extent) substantive due process rights are given to individuals.\n\n### Exercises\n\n    1."
+            }
+          ],
+          "n_chunks": 3,
+          "AR": 1.0,
+          "CR": 0.8888888888888888,
+          "G": 0.6666666666666666,
+          "gen_time_s": 4.79788613319397,
+          "judge_time_s": 25.40085244178772,
+          "query_id": "v2_smoke_002",
+          "relation_type": "REFERENCES_STATUTE",
+          "gold_chunk_id": "f02a0eb39f56",
+          "hit_gold_top3": false
+        },
+        {
+          "query": "What does the source material say about the securities act of 1933?",
+          "response": "The Securities Act of 1933 is the first federal law enacted to regulate the securities market, focusing on public offerings of new securities. Its primary objectives are to ensure full and fair disclosure of securities and to prevent fraudulent practices in their sale. The act mandates that issuers file a registration statement and prospectus with the SEC before offering securities to the public. Thanks for asking!",
+          "raw_response": "The Securities Act of 1933 is the first federal law enacted to regulate the securities market, focusing on public offerings of new securities. Its primary objectives are to ensure full and fair disclosure of securities and to prevent fraudulent practices in their sale. The act mandates that issuers file a registration statement and prospectus with the SEC before offering securities to the public. Thanks for asking!",
+          "was_cleaned": false,
+          "generator_model": "gpt-4o-mini",
+          "judge_model": "gpt-4o-mini",
+          "context_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "109d7e92cc36",
+              "doc_name": "saylor_business_law_legal_environment.txt",
+              "source": "chunk",
+              "score": 0.727139949798584,
+              "text": "The prospectus went on to list specific risks. Despite this daunting compilation of troublesome details, the SEC permitted the offering because all disclosures were made (_Wall Street Journal_ , December 29, 1981). It is the business of the marketplace, not the SEC, to determine whether the risk is worth taking.\n\nThe SEC enforces securities laws through two primary federal acts: The Securities Act of 1933 and The Securities Exchange Act of 1934.\n\n## Securities Act of 1933\n\n## Goals\n\nThe Securities Act of 1933The first law enacted by Congress to regulate the securities market. This act regulates the public offering of new securities and provides for securities registration requirements, and prevention of fraudulent conduct. is the fundamental “truth in securities” law. Its two basic objectives, which are written in its preamble, are “to provide full and fair disclosure of the character of securities sold in interstate and foreign commerce and through the mails, and to prevent frauds in the sale thereof.”\n\n## Registration\n\nThe primary means for realizing these goals is the requirement of registration. Before securities subject to the act can be offered to the public, the issuer must file a registration statementA set of documents that a company must file with the SEC before it proceeds with an initial public offering. and prospectusA document that provides details about an investment offering for sale to the public—the facts an investor needs to make an informed decision. with the SEC, laying out in detail relevant and material information about the offering as set forth in various schedules to the act. If the SEC approves the registration statement, the issuer must then provide any prospective purchaser with the prospectus. Since the SEC does not pass on the fairness of price or other terms of the offering, it is unlawful to state or imply in the prospectus that the commission has the power to disapprove securities for lack of merit, thereby suggesting that the offering is meritorious.\n\nThe SEC has prepared special forms for registering different types of issuing companies. All call for a description of the registrant’s business and properties and of the significant provisions of the security to be offered, facts about how the issuing company is managed, and detailed financial statements certified by independent public accountants.\n\nOnce filed, the registration and prospectus become public and are open for public inspection. Ordinarily, the effective date of the registration statement is twenty days after filing."
+            },
+            {
+              "rank": 2,
+              "chunk_id": "c7e6d81a9197",
+              "doc_name": "saylor_business_law_legal_environment.txt",
+              "source": "chunk",
+              "score": 0.6710147261619568,
+              "text": "Importantly, the amendment ended the exemption for investment advisors who previously were not required to register with the SEC because they had fewer than fifteen clients during the previous twelve months and did not hold out to the public as investment advisors. This means that in practice, numerous investment advisors, as well as hedge funds and private equity firms, are now subject to registration requirements.For more information on the Dodd-Frank Wall Street Reform and Consumer Protection Act (Pub.L. 111-203, H.R. 4173), see Thomas, “Major Actions,” Bill Summary & Status 111th Congress (2009–2010) H.R.4173, http://thomas.loc.gov/cgi-bin/bdquery/z?d111:HR04173:@@@L&summ2=m&#major%20actions.\n\n### Key Takeaway\n\nThe SEC administers securities laws to prevent the fraudulent practices in the sales of securities. The definition of _security_ is intentionally broad to protect the public from fraudulent investments that otherwise would escape regulation. The Securities Act of 1933 focuses on the issuance of securities, and the Securities Exchange Act of 1934 deals predominantly with trading in issued securities. Numerous federal and state securities laws are continuously created to combat securities fraud, with penalties becoming increasingly severe.\n\n### Exercises\n\n    1. What differentiates an ordinary investment from a security? List all the factors.\n    2. What is the main objective of the SEC?\n    3. What are the three courses of action that the SEC may take against one who violates a securities law?\n    4. What is the difference between the Securities Act of 1933 and the Securities Exchange Act of 1934?\n    5. What do blue sky laws seek to protect?\n\n##  46.2 Liability under Securities Law\n\n### Learning Objectives\n\n    1. Understand how the Foreign Corrupt Practices Act prevents American companies from using bribes to enter into contracts or gain licenses from foreign governments.\n    2. Understand the liability for insider trading for corporate insiders, “tippees,” and secondary actors under Sections 16(b) and 10(b) of the 1934 Securities Exchange Act.\n    3. Recognize how the Sarbanes-Oxley Act has amended the 1934 act to increase corporate regulation, transparency, and penalties."
+            },
+            {
+              "rank": 3,
+              "chunk_id": "6d5882912472",
+              "doc_name": "saylor_business_law_legal_environment.txt",
+              "source": "chunk",
+              "score": 0.648204505443573,
+              "text": "Violations of any provision and the making of false statements in any of the required disclosures subject the defendant to a maximum fine of $5 million and a maximum twenty-year prison sentence, but a defendant who can show that he had no knowledge of the particular rule he was convicted of violating may not be imprisoned. The maximum fine for a violation of the act by a person other than a natural person is $25 million. Any issuer omitting to file requisite documents and reports is liable to pay a fine of $100 for each day the failure continues.\n\n## Blue Sky Laws\n\nLong before congressional enactment of the securities laws in the 1930s, the states had legislated securities regulations. Today, every state has enacted a blue sky lawA state law that regulates the offering and sale of securities to protect the public from fraud., so called because its purpose is to prevent “speculative schemes which have no more basis than so many feet of ‘blue sky.’” _Hall v. Geiger-Jones Co._ , 242 U.S. 539 (1917). The federal Securities Act of 1933, discussed in Section 46.1.3 \"Securities Act of 1933\", specifically preserves the jurisdiction of states over securities.\n\nBlue sky laws are divided into three basic types of regulation. The simplest is that which prohibits fraud in the sale of securities. Thus at a minimum, issuers cannot mislead investors about the purpose of the investment. All blue sky laws have antifraud provisions; some have no other provisions. The second type calls for registration of broker-dealers, and the third type for registration of securities. Some state laws parallel the federal laws in intent and form of proceeding, so that they overlap; other blue sky laws empower state officials (unlike the SEC) to judge the merits of the offerings, often referred to as merit review lawsLaws that regulate the disclosure and the substantive merits and fairness of the securities offerings to investors.. As part of a movement toward deregulation, several states have recently modified or eliminated merit provisions.\n\nMany of the blue sky laws are inconsistent with each other, making national uniformity difficult. In 1956, the National Conference of Commissioners on Uniform State Laws approved the Uniform Securities Act."
+            }
+          ],
+          "n_chunks": 3,
+          "AR": 1.0,
+          "CR": 0.7777777777777777,
+          "G": 0.7777777777777777,
+          "gen_time_s": 4.439974784851074,
+          "judge_time_s": 23.90880584716797,
+          "query_id": "v2_smoke_003",
+          "relation_type": "REFERENCES_STATUTE",
+          "gold_chunk_id": "41084ae0230b",
+          "hit_gold_top3": false
+        }
+      ],
+      "failures": []
+    }
+  }
+}

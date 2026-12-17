@@ -1,0 +1,4546 @@
+{
+  "build_timestamp_utc": "2026-04-27T17:46:28.809740+00:00",
+  "n_queries": 200,
+  "v0_status_distribution": {
+    "miss_form": 31,
+    "miss_paraphrase": 41,
+    "absent": 54,
+    "ok": 74
+  },
+  "new_status_distribution": {
+    "miss_form": 23,
+    "ok": 93,
+    "miss_paraphrase": 29,
+    "absent": 55
+  },
+  "n_recovered_from_v0_to_new": 20,
+  "n_lost_from_v0_to_new": 1,
+  "confusion_v0_vs_new": {
+    "miss_form__miss_form": 20,
+    "miss_form__ok": 11,
+    "miss_paraphrase__miss_paraphrase": 29,
+    "miss_paraphrase__ok": 9,
+    "absent__absent": 54,
+    "ok__ok": 73,
+    "miss_paraphrase__miss_form": 3,
+    "ok__absent": 1
+  },
+  "by_v0_status": {
+    "miss_form": {
+      "miss_form": 20,
+      "ok": 11
+    },
+    "miss_paraphrase": {
+      "miss_paraphrase": 29,
+      "ok": 9,
+      "miss_form": 3
+    },
+    "absent": {
+      "absent": 54
+    },
+    "ok": {
+      "ok": 73,
+      "absent": 1
+    }
+  },
+  "rows": [
+    {
+      "query_id": "gq_4b702821e6",
+      "query": "How do the principles of democracy conflict with those furthering unity and protecting diversity?",
+      "gold_entity_id_inferred": "LegalPrinciple:principles furthering unity and protecting diversity",
+      "v0_status": "miss_form",
+      "new_status": "miss_form",
+      "n_seeds_found": 4,
+      "seeds": [
+        "LegalPrinciple:principles",
+        "LegalPrinciple:democracy",
+        "LegalPrinciple:diversity",
+        "LegalConcept:unity"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "principles",
+          "start": 11,
+          "end": 21,
+          "canonical_id": "LegalPrinciple:principles"
+        },
+        {
+          "name": "democracy",
+          "start": 25,
+          "end": 34,
+          "canonical_id": "LegalPrinciple:democracy"
+        },
+        {
+          "name": "diversity",
+          "start": 87,
+          "end": 96,
+          "canonical_id": "LegalPrinciple:diversity"
+        },
+        {
+          "name": "unity",
+          "start": 66,
+          "end": 71,
+          "canonical_id": "LegalConcept:unity"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_5e65404246",
+      "query": "What does Article 249 of the EC address in terms of its legal implications?",
+      "gold_entity_id_inferred": "Statute:art 249 ec",
+      "v0_status": "miss_form",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Statute:art 249 ec"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "art 249 ec",
+          "start": 10,
+          "end": 20,
+          "canonical_id": "Statute:art 249 ec"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_0684a3d613",
+      "query": "What legislation is referenced in discussions about economic opportunities for disadvantaged communities?",
+      "gold_entity_id_inferred": "Statute:economic opportunity act",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_a2343b5ff2",
+      "query": "What constitutional amendment addresses issues related to citizenship and equal protection under the law?",
+      "gold_entity_id_inferred": "Statute:fourteenth amendment",
+      "v0_status": "miss_form",
+      "new_status": "miss_form",
+      "n_seeds_found": 3,
+      "seeds": [
+        "LegalConcept:constitutional amendment",
+        "LegalRight:equal protection",
+        "LegalRight:citizenship"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "constitutional amendment",
+          "start": 5,
+          "end": 29,
+          "canonical_id": "LegalConcept:constitutional amendment"
+        },
+        {
+          "name": "equal protection",
+          "start": 74,
+          "end": 90,
+          "canonical_id": "LegalRight:equal protection"
+        },
+        {
+          "name": "citizenship",
+          "start": 58,
+          "end": 69,
+          "canonical_id": "LegalRight:citizenship"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_2279fe7c7b",
+      "query": "What significant legal document is referenced in the context of European integration following the Maastricht Treaty?",
+      "gold_entity_id_inferred": "Statute:treaty of amsterdam",
+      "v0_status": "miss_form",
+      "new_status": "miss_form",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:european integration",
+        "LegalDoctrine:maastricht treaty"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "european integration",
+          "start": 64,
+          "end": 84,
+          "canonical_id": "LegalConcept:european integration"
+        },
+        {
+          "name": "maastricht treaty",
+          "start": 99,
+          "end": 116,
+          "canonical_id": "LegalDoctrine:maastricht treaty"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_72dce1aca2",
+      "query": "What does Article 4 of the EU address regarding member states' obligations?",
+      "gold_entity_id_inferred": "Statute:art 4 eu",
+      "v0_status": "miss_paraphrase",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:obligations",
+        "Statute:art 4 eu"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "obligations",
+          "start": 52,
+          "end": 63,
+          "canonical_id": "LegalConcept:obligations"
+        },
+        {
+          "name": "art 4 eu",
+          "start": 10,
+          "end": 18,
+          "canonical_id": "Statute:art 4 eu"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_3b65ed0e07",
+      "query": "What legislation governs the procedures for seeking asylum in the United States?",
+      "gold_entity_id_inferred": "Statute:the asylum procedure act",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalConcept:united states"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "united states",
+          "start": 66,
+          "end": 79,
+          "canonical_id": "LegalConcept:united states"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_01f235b55d",
+      "query": "What does Article 1 of the ECHR address?",
+      "gold_entity_id_inferred": "Statute:art 1 echr",
+      "v0_status": "miss_form",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Statute:art 1 echr"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "art 1 echr",
+          "start": 10,
+          "end": 20,
+          "canonical_id": "Statute:art 1 echr"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_ee9fd23b1d",
+      "query": "What does Article 141 EC address in relation to legal statutes?",
+      "gold_entity_id_inferred": "Statute:art 141 ec",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Statute:art 141 ec"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "art 141 ec",
+          "start": 10,
+          "end": 20,
+          "canonical_id": "Statute:art 141 ec"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_11ce8ecc2d",
+      "query": "What does the Hindu Marriage Act govern in relation to marriage practices for Hindus in India?",
+      "gold_entity_id_inferred": "Statute:hindu marriage act",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Statute:hindu marriage act"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "hindu marriage act",
+          "start": 14,
+          "end": 32,
+          "canonical_id": "Statute:hindu marriage act"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_f38d273bf6",
+      "query": "What legislation governs the procedures for federal elections in Canada?",
+      "gold_entity_id_inferred": "Statute:canada elections act",
+      "v0_status": "miss_form",
+      "new_status": "miss_form",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_eab271e545",
+      "query": "What does Article 48 of the EU address?",
+      "gold_entity_id_inferred": "Statute:art 48 eu",
+      "v0_status": "miss_paraphrase",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Statute:art 48 eu"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "art 48 eu",
+          "start": 10,
+          "end": 19,
+          "canonical_id": "Statute:art 48 eu"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_4d162743ca",
+      "query": "What legal provision defines the parameters of public service within the context of European Community law?",
+      "gold_entity_id_inferred": "LegalConcept:public service",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalDoctrine:european community",
+        "LegalConcept:public service"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "european community",
+          "start": 84,
+          "end": 102,
+          "canonical_id": "LegalDoctrine:european community"
+        },
+        {
+          "name": "public service",
+          "start": 47,
+          "end": 61,
+          "canonical_id": "LegalConcept:public service"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_898c4c4619",
+      "query": "What legal agreement is referred to as the \"Treaty of Amity\"?",
+      "gold_entity_id_inferred": "Statute:treaty of amity",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalConcept:treaty"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "treaty",
+          "start": 44,
+          "end": 50,
+          "canonical_id": "LegalConcept:treaty"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_1e7a476965",
+      "query": "What does Article 16 of the CT-IGC pertain to in legal terms?",
+      "gold_entity_id_inferred": "Statute:art 16 ct igc",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalRight:art. 16",
+        "LegalConcept:igc"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "art 16",
+          "start": 10,
+          "end": 16,
+          "canonical_id": "LegalRight:art. 16"
+        },
+        {
+          "name": "igc",
+          "start": 20,
+          "end": 23,
+          "canonical_id": "LegalConcept:igc"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_151acf2d7e",
+      "query": "What does Article 86(3) of the EC address in relation to legal regulations?",
+      "gold_entity_id_inferred": "Statute:art 86(3) ec",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalConcept:regulations"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "regulations",
+          "start": 52,
+          "end": 63,
+          "canonical_id": "LegalConcept:regulations"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_f199cf02ce",
+      "query": "What does Article 292 of the EC address in terms of legal obligations?",
+      "gold_entity_id_inferred": "Statute:art 292 ec",
+      "v0_status": "miss_form",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:obligations",
+        "Statute:art 292 ec"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "obligations",
+          "start": 47,
+          "end": 58,
+          "canonical_id": "LegalConcept:obligations"
+        },
+        {
+          "name": "art 292 ec",
+          "start": 10,
+          "end": 20,
+          "canonical_id": "Statute:art 292 ec"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_bc3597ecdf",
+      "query": "What legal document is commonly referenced in relation to the EC Treaty?",
+      "gold_entity_id_inferred": "Statute:ec treaty",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Statute:ec treaty"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "ec treaty",
+          "start": 62,
+          "end": 71,
+          "canonical_id": "Statute:ec treaty"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_7f7ce7f45f",
+      "query": "What is the significance of the Single European Act in the context of European Union law?",
+      "gold_entity_id_inferred": "Statute:single european act",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "Statute:single european act",
+        "LegalConcept:european union"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "single european act",
+          "start": 32,
+          "end": 51,
+          "canonical_id": "Statute:single european act"
+        },
+        {
+          "name": "european union",
+          "start": 70,
+          "end": 84,
+          "canonical_id": "LegalConcept:european union"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_45008e8b04",
+      "query": "What does Article 10 EC address regarding legal relations?",
+      "gold_entity_id_inferred": "Statute:art 10 ec",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Statute:art 10 ec"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "art 10 ec",
+          "start": 10,
+          "end": 19,
+          "canonical_id": "Statute:art 10 ec"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_672802a28c",
+      "query": "What does Article 8 of the European Convention on Human Rights (ECHR) address?",
+      "gold_entity_id_inferred": "Statute:art 8 echr",
+      "v0_status": "miss_form",
+      "new_status": "miss_form",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalRight:article 8 of the european convention on human rights",
+        "LegalDoctrine:echr"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "art 8 european convention on human rights",
+          "start": 10,
+          "end": 51,
+          "canonical_id": "LegalRight:article 8 of the european convention on human rights"
+        },
+        {
+          "name": "echr",
+          "start": 53,
+          "end": 57,
+          "canonical_id": "LegalDoctrine:echr"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_966c3c15bc",
+      "query": "What legislation is referenced by the Single European Act in the context of European integration?",
+      "gold_entity_id_inferred": "Statute:single european act",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:european integration",
+        "Statute:single european act"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "european integration",
+          "start": 76,
+          "end": 96,
+          "canonical_id": "LegalConcept:european integration"
+        },
+        {
+          "name": "single european act",
+          "start": 38,
+          "end": 57,
+          "canonical_id": "Statute:single european act"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_1c0e5c0fbc",
+      "query": "What does Article 98 of the EC address or reference?",
+      "gold_entity_id_inferred": "Statute:art 98 ec",
+      "v0_status": "miss_paraphrase",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Statute:art 98 ec"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "art 98 ec",
+          "start": 10,
+          "end": 19,
+          "canonical_id": "Statute:art 98 ec"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_e98dc362d6",
+      "query": "What does Article 60 EC address in terms of legal provisions?",
+      "gold_entity_id_inferred": "Statute:art 60 ec",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:provisions",
+        "Statute:art 60 ec"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "provisions",
+          "start": 46,
+          "end": 56,
+          "canonical_id": "LegalConcept:provisions"
+        },
+        {
+          "name": "art 60 ec",
+          "start": 10,
+          "end": 19,
+          "canonical_id": "Statute:art 60 ec"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_ac1b15c470",
+      "query": "What legislation addresses the issue of church disestablishment in Wales?",
+      "gold_entity_id_inferred": "Statute:welsh church act",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_f59589fe57",
+      "query": "What constitutional protections are provided under the Fifth Amendment?",
+      "gold_entity_id_inferred": "Statute:fifth amendment",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:constitutional protections",
+        "Statute:fifth amendment"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "constitutional protections",
+          "start": 5,
+          "end": 31,
+          "canonical_id": "LegalConcept:constitutional protections"
+        },
+        {
+          "name": "fifth amendment",
+          "start": 55,
+          "end": 70,
+          "canonical_id": "Statute:fifth amendment"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_73903784c1",
+      "query": "What legal principle is outlined in Article 12 of the Treaty on European Union?",
+      "gold_entity_id_inferred": "Statute:art 12 teu",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_form",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalConcept:treaty on european union"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "treaty on european union",
+          "start": 43,
+          "end": 67,
+          "canonical_id": "LegalConcept:treaty on european union"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_e59d7e6fe8",
+      "query": "What does Article 300(6) of the EC address regarding legal principles?",
+      "gold_entity_id_inferred": "Statute:art 300(6) ec",
+      "v0_status": "miss_form",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalPrinciple:legal principles",
+        "Statute:art 300(6) ec"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "legal principles",
+          "start": 42,
+          "end": 58,
+          "canonical_id": "LegalPrinciple:legal principles"
+        },
+        {
+          "name": "art 300(6) ec",
+          "start": 10,
+          "end": 23,
+          "canonical_id": "Statute:art 300(6) ec"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_fe3ac0aa53",
+      "query": "What does Article 35 TEU address in the context of EU law?",
+      "gold_entity_id_inferred": "Statute:art 35 teu",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "Statute:art 35 teu",
+        "LegalDoctrine:eu law"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "art 35 teu",
+          "start": 10,
+          "end": 20,
+          "canonical_id": "Statute:art 35 teu"
+        },
+        {
+          "name": "eu law",
+          "start": 47,
+          "end": 53,
+          "canonical_id": "LegalDoctrine:eu law"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_0f43427d8c",
+      "query": "What does Article 295 of the EC address in relation to legal statutes?",
+      "gold_entity_id_inferred": "Statute:art 295 ec",
+      "v0_status": "miss_form",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Statute:art 295 ec"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "art 295 ec",
+          "start": 10,
+          "end": 20,
+          "canonical_id": "Statute:art 295 ec"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_e9ff031589",
+      "query": "What legal document is commonly referred to as the EEC Treaty?",
+      "gold_entity_id_inferred": "Statute:eec treaty",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Statute:eec treaty"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "eec treaty",
+          "start": 51,
+          "end": 61,
+          "canonical_id": "Statute:eec treaty"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_36c29d08b4",
+      "query": "What rights are protected under the First Amendment?",
+      "gold_entity_id_inferred": "Statute:first amendment",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Statute:first amendment"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "first amendment",
+          "start": 36,
+          "end": 51,
+          "canonical_id": "Statute:first amendment"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_894fd59046",
+      "query": "What is the significance of Article 86(3) EC in the context of competition law?",
+      "gold_entity_id_inferred": "Statute:art 86(3) ec",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalElement:competition law"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "competition law",
+          "start": 59,
+          "end": 74,
+          "canonical_id": "LegalElement:competition law"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_db14fb9db8",
+      "query": "What is the significance of the Fourteenth Amendment in the context of constitutional law?",
+      "gold_entity_id_inferred": "Statute:fourteenth amendment",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "Statute:fourteenth amendment",
+        "LegalPrinciple:constitutional law"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "fourteenth amendment",
+          "start": 32,
+          "end": 52,
+          "canonical_id": "Statute:fourteenth amendment"
+        },
+        {
+          "name": "constitutional law",
+          "start": 71,
+          "end": 89,
+          "canonical_id": "LegalPrinciple:constitutional law"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_79bc9be7df",
+      "query": "What does Article 308 of the EC address?",
+      "gold_entity_id_inferred": "Statute:art 308 ec",
+      "v0_status": "miss_form",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Statute:art 308 ec"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "art 308 ec",
+          "start": 10,
+          "end": 20,
+          "canonical_id": "Statute:art 308 ec"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_b554b1079c",
+      "query": "What does Article 28 of the EC address regarding its legal implications?",
+      "gold_entity_id_inferred": "Statute:art 28 ec",
+      "v0_status": "miss_paraphrase",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Statute:art 28 ec"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "art 28 ec",
+          "start": 10,
+          "end": 19,
+          "canonical_id": "Statute:art 28 ec"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_fcb5d19845",
+      "query": "What does Article 234 of the European Community (EC) address?",
+      "gold_entity_id_inferred": "Statute:art 234 ec",
+      "v0_status": "miss_form",
+      "new_status": "miss_form",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalDoctrine:european community"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "european community",
+          "start": 18,
+          "end": 36,
+          "canonical_id": "LegalDoctrine:european community"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_17158bde0b",
+      "query": "What legislation governs the provision of legal services in this jurisdiction?",
+      "gold_entity_id_inferred": "Statute:legal services act",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalConcept:jurisdiction"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "jurisdiction",
+          "start": 65,
+          "end": 77,
+          "canonical_id": "LegalConcept:jurisdiction"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_748371e4c5",
+      "query": "What does Article 3 of the Treaty on European Union address?",
+      "gold_entity_id_inferred": "Statute:art 3 teu",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_form",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:treaty on european union",
+        "LegalPrinciple:article 3"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "treaty on european union",
+          "start": 16,
+          "end": 40,
+          "canonical_id": "LegalConcept:treaty on european union"
+        },
+        {
+          "name": "art 3",
+          "start": 10,
+          "end": 15,
+          "canonical_id": "LegalPrinciple:article 3"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_90f89ae788",
+      "query": "What does Article 14 of the European Community (EC) address?",
+      "gold_entity_id_inferred": "Statute:art 14 ec",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_form",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalDoctrine:european community",
+        "LegalPrinciple:article 14"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "european community",
+          "start": 17,
+          "end": 35,
+          "canonical_id": "LegalDoctrine:european community"
+        },
+        {
+          "name": "art 14",
+          "start": 10,
+          "end": 16,
+          "canonical_id": "LegalPrinciple:article 14"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_527a97741c",
+      "query": "What does Article 5 of the EC discuss in relation to legal obligations?",
+      "gold_entity_id_inferred": "Statute:art 5 ec",
+      "v0_status": "miss_paraphrase",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:obligations",
+        "Statute:art 5 ec"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "obligations",
+          "start": 48,
+          "end": 59,
+          "canonical_id": "LegalConcept:obligations"
+        },
+        {
+          "name": "art 5 ec",
+          "start": 10,
+          "end": 18,
+          "canonical_id": "Statute:art 5 ec"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_be2d81da9f",
+      "query": "What does Article 10 of the EC discuss in relation to legal obligations?",
+      "gold_entity_id_inferred": "Statute:art 10 ec",
+      "v0_status": "miss_paraphrase",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:obligations",
+        "Statute:art 10 ec"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "obligations",
+          "start": 49,
+          "end": 60,
+          "canonical_id": "LegalConcept:obligations"
+        },
+        {
+          "name": "art 10 ec",
+          "start": 10,
+          "end": 19,
+          "canonical_id": "Statute:art 10 ec"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_880825d5af",
+      "query": "What does the Religious Freedom Restoration Act pertain to in the context of legal protections for individuals' religious practices?",
+      "gold_entity_id_inferred": "Statute:religious freedom restoration act",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 3,
+      "seeds": [
+        "Statute:religious freedom restoration act",
+        "LegalRight:protections",
+        "LegalConcept:religious"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "religious freedom restoration act",
+          "start": 14,
+          "end": 47,
+          "canonical_id": "Statute:religious freedom restoration act"
+        },
+        {
+          "name": "protections",
+          "start": 83,
+          "end": 94,
+          "canonical_id": "LegalRight:protections"
+        },
+        {
+          "name": "religious",
+          "start": 112,
+          "end": 121,
+          "canonical_id": "LegalConcept:religious"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_3d5b6d40bd",
+      "query": "What does Article 6 of the EU legislation address?",
+      "gold_entity_id_inferred": "Statute:art 6 eu",
+      "v0_status": "miss_paraphrase",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalDoctrine:eu legislation"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "eu legislation",
+          "start": 16,
+          "end": 30,
+          "canonical_id": "LegalDoctrine:eu legislation"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_3a722e788a",
+      "query": "What does Article 26(6) of the CT-IGC address regarding legal obligations?",
+      "gold_entity_id_inferred": "Statute:art 26(6) ct igc",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:obligations",
+        "LegalConcept:igc"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "obligations",
+          "start": 51,
+          "end": 62,
+          "canonical_id": "LegalConcept:obligations"
+        },
+        {
+          "name": "igc",
+          "start": 23,
+          "end": 26,
+          "canonical_id": "LegalConcept:igc"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_58ae0c03d7",
+      "query": "What does Article 28 of the EC address regarding legal matters?",
+      "gold_entity_id_inferred": "Statute:art 28 ec",
+      "v0_status": "miss_paraphrase",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Statute:art 28 ec"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "art 28 ec",
+          "start": 10,
+          "end": 19,
+          "canonical_id": "Statute:art 28 ec"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_78fa56b947",
+      "query": "What is the nature of constitutionalisation in relation to social processes?",
+      "gold_entity_id_inferred": "LegalConcept:spontaneous social process",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:constitutionalisation",
+        "LegalConcept:social"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "constitutionalisation",
+          "start": 22,
+          "end": 43,
+          "canonical_id": "LegalConcept:constitutionalisation"
+        },
+        {
+          "name": "social",
+          "start": 59,
+          "end": 65,
+          "canonical_id": "LegalConcept:social"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_34ac789469",
+      "query": "What legal doctrine addresses issues related to the first use in nuisance law?",
+      "gold_entity_id_inferred": "LegalPrinciple:nuisance law",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 3,
+      "seeds": [
+        "LegalDoctrine:legal doctrine",
+        "LegalPrinciple:nuisance law",
+        "LegalDoctrine:first use"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "legal doctrine",
+          "start": 5,
+          "end": 19,
+          "canonical_id": "LegalDoctrine:legal doctrine"
+        },
+        {
+          "name": "nuisance law",
+          "start": 65,
+          "end": 77,
+          "canonical_id": "LegalPrinciple:nuisance law"
+        },
+        {
+          "name": "first use",
+          "start": 52,
+          "end": 61,
+          "canonical_id": "LegalDoctrine:first use"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_d2bfbe5d93",
+      "query": "What is a competence requirement in the context of the principle of attributed powers?",
+      "gold_entity_id_inferred": "LegalConcept:competence requirement",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalPrinciple:principle of attributed powers",
+        "LegalConcept:competence requirement"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "principle of attributed powers",
+          "start": 55,
+          "end": 85,
+          "canonical_id": "LegalPrinciple:principle of attributed powers"
+        },
+        {
+          "name": "competence requirement",
+          "start": 10,
+          "end": 32,
+          "canonical_id": "LegalConcept:competence requirement"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_7cd06be5fc",
+      "query": "What are fundamental rights categorized as within the broader context of legal rights?",
+      "gold_entity_id_inferred": "LegalRight:human rights",
+      "v0_status": "miss_form",
+      "new_status": "miss_form",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalRight:fundamental rights",
+        "LegalRight:legal rights"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "fundamental rights",
+          "start": 9,
+          "end": 27,
+          "canonical_id": "LegalRight:fundamental rights"
+        },
+        {
+          "name": "legal rights",
+          "start": 73,
+          "end": 85,
+          "canonical_id": "LegalRight:legal rights"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_8b3989e226",
+      "query": "What type of democracy is associated with the concept of a living democracy?",
+      "gold_entity_id_inferred": "LegalPrinciple:democracy",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:living democracy",
+        "LegalPrinciple:democracy"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "living democracy",
+          "start": 59,
+          "end": 75,
+          "canonical_id": "LegalConcept:living democracy"
+        },
+        {
+          "name": "democracy",
+          "start": 13,
+          "end": 22,
+          "canonical_id": "LegalPrinciple:democracy"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_9900c1ea9b",
+      "query": "What are some essential legal rights that fall under the category of civil liberties?",
+      "gold_entity_id_inferred": "LegalRight:civil liberties",
+      "v0_status": "ok",
+      "new_status": "absent",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalRight:legal rights"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "legal rights",
+          "start": 24,
+          "end": 36,
+          "canonical_id": "LegalRight:legal rights"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_4f12c03341",
+      "query": "Which court decided the case loving v. virginia?",
+      "gold_entity_id_inferred": "Court:supreme court of the united states",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Case:loving v. virginia"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "loving v. virginia",
+          "start": 29,
+          "end": 47,
+          "canonical_id": "Case:loving v. virginia"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_5d00bd7f9d",
+      "query": "Which court decided the case Kieffer?",
+      "gold_entity_id_inferred": "Court:court of justice of the european union",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Case:kieffer"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "kieffer",
+          "start": 29,
+          "end": 36,
+          "canonical_id": "Case:kieffer"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_b833df1a73",
+      "query": "What legal concept was the European Court of Justice involved in deciding?",
+      "gold_entity_id_inferred": "Court:court of justice of the european union",
+      "v0_status": "miss_form",
+      "new_status": "miss_form",
+      "n_seeds_found": 3,
+      "seeds": [
+        "LegalConcept:legal concept",
+        "Case:european",
+        "LegalRight:justice"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "legal concept",
+          "start": 5,
+          "end": 18,
+          "canonical_id": "LegalConcept:legal concept"
+        },
+        {
+          "name": "european",
+          "start": 27,
+          "end": 35,
+          "canonical_id": "Case:european"
+        },
+        {
+          "name": "justice",
+          "start": 45,
+          "end": 52,
+          "canonical_id": "LegalRight:justice"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_ee05d02f41",
+      "query": "What concept is modified by the proportionality test in relation to the ECHR?",
+      "gold_entity_id_inferred": "LegalTest:proportionality test",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalTest:proportionality test",
+        "LegalDoctrine:echr"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "proportionality test",
+          "start": 32,
+          "end": 52,
+          "canonical_id": "LegalTest:proportionality test"
+        },
+        {
+          "name": "echr",
+          "start": 72,
+          "end": 76,
+          "canonical_id": "LegalDoctrine:echr"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_1017a0cb0b",
+      "query": "What legal principle is defined by the Due Process Clauses of the Fourteenth Amendment?",
+      "gold_entity_id_inferred": "LegalRight:due process",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "Statute:fourteenth amendment",
+        "LegalRight:due process"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "fourteenth amendment",
+          "start": 66,
+          "end": 86,
+          "canonical_id": "Statute:fourteenth amendment"
+        },
+        {
+          "name": "due process",
+          "start": 39,
+          "end": 50,
+          "canonical_id": "LegalRight:due process"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_95101ca494",
+      "query": "What is considered a fundamental constitutional decision in the context of the objective order of values?",
+      "gold_entity_id_inferred": "LegalPrinciple:fundamental constitutional decision",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalPrinciple:fundamental constitutional decision",
+        "LegalConcept:objective order of values"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "fundamental constitutional decision",
+          "start": 21,
+          "end": 56,
+          "canonical_id": "LegalPrinciple:fundamental constitutional decision"
+        },
+        {
+          "name": "objective order of values",
+          "start": 79,
+          "end": 104,
+          "canonical_id": "LegalConcept:objective order of values"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_c6d7364aa4",
+      "query": "What are fighting words as defined by the First Amendment?",
+      "gold_entity_id_inferred": "LegalTest:fighting words",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "Statute:first amendment",
+        "LegalTest:fighting words"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "first amendment",
+          "start": 42,
+          "end": 57,
+          "canonical_id": "Statute:first amendment"
+        },
+        {
+          "name": "fighting words",
+          "start": 9,
+          "end": 23,
+          "canonical_id": "LegalTest:fighting words"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_12fdfae54c",
+      "query": "What does trafficking encompass when it is specifically defined for the purposes of debt servitude?",
+      "gold_entity_id_inferred": "LegalConcept:trafficking for the purposes of debt servitude",
+      "v0_status": "miss_form",
+      "new_status": "miss_form",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalConcept:trafficking"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "trafficking",
+          "start": 10,
+          "end": 21,
+          "canonical_id": "LegalConcept:trafficking"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_a78ba51fe6",
+      "query": "What is the legal definition of exclusion in relation to access rights?",
+      "gold_entity_id_inferred": "LegalElement:right to determine access rights",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalRight:exclusion",
+        "LegalRight:access"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "exclusion",
+          "start": 32,
+          "end": 41,
+          "canonical_id": "LegalRight:exclusion"
+        },
+        {
+          "name": "access",
+          "start": 57,
+          "end": 63,
+          "canonical_id": "LegalRight:access"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_a032a1b9e6",
+      "query": "What are autonomous legal orders in the context of European law?",
+      "gold_entity_id_inferred": "LegalConcept:autonomous legal orders",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:autonomous legal orders",
+        "LegalPrinciple:european law"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "autonomous legal orders",
+          "start": 9,
+          "end": 32,
+          "canonical_id": "LegalConcept:autonomous legal orders"
+        },
+        {
+          "name": "european law",
+          "start": 51,
+          "end": 63,
+          "canonical_id": "LegalPrinciple:european law"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_4501bbfeb0",
+      "query": "What is the legal right granted to individuals regarding their voluntary departure from Germany?",
+      "gold_entity_id_inferred": "LegalRight:legal right",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalRight:legal right",
+        "LegalConcept:germany"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "legal right",
+          "start": 12,
+          "end": 23,
+          "canonical_id": "LegalRight:legal right"
+        },
+        {
+          "name": "germany",
+          "start": 88,
+          "end": 95,
+          "canonical_id": "LegalConcept:germany"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_bdfa92763e",
+      "query": "What legal doctrine do Articles 355 and 356 define in relation to constitutional governance?",
+      "gold_entity_id_inferred": "LegalDoctrine:president’s rule",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:articles 355 and 356",
+        "LegalDoctrine:legal doctrine"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "art 355 and 356",
+          "start": 23,
+          "end": 38,
+          "canonical_id": "LegalConcept:articles 355 and 356"
+        },
+        {
+          "name": "legal doctrine",
+          "start": 5,
+          "end": 19,
+          "canonical_id": "LegalDoctrine:legal doctrine"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_add0cfa435",
+      "query": "What legal right does a citizen have when witnessing a breach of the peace?",
+      "gold_entity_id_inferred": "LegalRight:right to use reasonable force",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalRight:legal right",
+        "LegalRight:peace"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "legal right",
+          "start": 5,
+          "end": 16,
+          "canonical_id": "LegalRight:legal right"
+        },
+        {
+          "name": "peace",
+          "start": 69,
+          "end": 74,
+          "canonical_id": "LegalRight:peace"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_1d84af817d",
+      "query": "What role does a bicameral legislature play in determining control over administration in government?",
+      "gold_entity_id_inferred": "LegalConcept:control over administration",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:control over administration",
+        "LegalConcept:bicameral legislature"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "control over administration",
+          "start": 59,
+          "end": 86,
+          "canonical_id": "LegalConcept:control over administration"
+        },
+        {
+          "name": "bicameral legislature",
+          "start": 17,
+          "end": 38,
+          "canonical_id": "LegalConcept:bicameral legislature"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_a9b1fc62db",
+      "query": "What does American federalism imply about the policy choices that are reserved for state lawmakers?",
+      "gold_entity_id_inferred": "LegalConcept:policy choices reserved for state lawmakers",
+      "v0_status": "miss_form",
+      "new_status": "miss_form",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalElement:federalism"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "federalism",
+          "start": 19,
+          "end": 29,
+          "canonical_id": "LegalElement:federalism"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_a177d8c6ac",
+      "query": "What legal rights do victims have under the witness protection act regarding legal assistance?",
+      "gold_entity_id_inferred": "LegalRight:legal assistance",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 4,
+      "seeds": [
+        "Statute:witness protection act",
+        "LegalRight:legal assistance",
+        "LegalRight:legal rights",
+        "LegalConcept:victims"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "witness protection act",
+          "start": 44,
+          "end": 66,
+          "canonical_id": "Statute:witness protection act"
+        },
+        {
+          "name": "legal assistance",
+          "start": 77,
+          "end": 93,
+          "canonical_id": "LegalRight:legal assistance"
+        },
+        {
+          "name": "legal rights",
+          "start": 5,
+          "end": 17,
+          "canonical_id": "LegalRight:legal rights"
+        },
+        {
+          "name": "victims",
+          "start": 21,
+          "end": 28,
+          "canonical_id": "LegalConcept:victims"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_12b37a591e",
+      "query": "Under what conditions does the Coase theorem hold true in relation to externalities?",
+      "gold_entity_id_inferred": "LegalConcept:externalities",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalPrinciple:coase theorem",
+        "LegalConcept:externalities"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "coase theorem",
+          "start": 31,
+          "end": 44,
+          "canonical_id": "LegalPrinciple:coase theorem"
+        },
+        {
+          "name": "externalities",
+          "start": 70,
+          "end": 83,
+          "canonical_id": "LegalConcept:externalities"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_e723bde94f",
+      "query": "What does article 101 ct-igc define concerning the principles of good administration?",
+      "gold_entity_id_inferred": "LegalRight:good administration",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 3,
+      "seeds": [
+        "LegalRight:good administration",
+        "Statute:art 101 ct igc",
+        "LegalPrinciple:principles"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "good administration",
+          "start": 61,
+          "end": 80,
+          "canonical_id": "LegalRight:good administration"
+        },
+        {
+          "name": "art 101 ct igc",
+          "start": 10,
+          "end": 24,
+          "canonical_id": "Statute:art 101 ct igc"
+        },
+        {
+          "name": "principles",
+          "start": 47,
+          "end": 57,
+          "canonical_id": "LegalPrinciple:principles"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_265c983fa2",
+      "query": "What is the relationship between pollution taxes and pollution charges?",
+      "gold_entity_id_inferred": "LegalConcept:pollution charges",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:pollution charges",
+        "LegalConcept:pollution taxes"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "pollution charges",
+          "start": 53,
+          "end": 70,
+          "canonical_id": "LegalConcept:pollution charges"
+        },
+        {
+          "name": "pollution taxes",
+          "start": 33,
+          "end": 48,
+          "canonical_id": "LegalConcept:pollution taxes"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_28f4740337",
+      "query": "What limitations does judicial review have regarding the regulation of decisions made by consensual bodies?",
+      "gold_entity_id_inferred": "LegalPrinciple:cannot regulate decisions of consensual bodies",
+      "v0_status": "miss_form",
+      "new_status": "miss_form",
+      "n_seeds_found": 3,
+      "seeds": [
+        "LegalPrinciple:judicial review",
+        "LegalElement:limitations",
+        "LegalConcept:regulation"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "judicial review",
+          "start": 22,
+          "end": 37,
+          "canonical_id": "LegalPrinciple:judicial review"
+        },
+        {
+          "name": "limitations",
+          "start": 5,
+          "end": 16,
+          "canonical_id": "LegalElement:limitations"
+        },
+        {
+          "name": "regulation",
+          "start": 57,
+          "end": 67,
+          "canonical_id": "LegalConcept:regulation"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_94a4dd61c8",
+      "query": "What does Article 28(3) TEU state about operating expenditure?",
+      "gold_entity_id_inferred": "LegalConcept:operating expenditure",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:operating expenditure",
+        "Statute:art 28(3) teu"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "operating expenditure",
+          "start": 36,
+          "end": 57,
+          "canonical_id": "LegalConcept:operating expenditure"
+        },
+        {
+          "name": "art 28(3) teu",
+          "start": 10,
+          "end": 23,
+          "canonical_id": "Statute:art 28(3) teu"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_ff337c31f3",
+      "query": "What does Holfeld's analysis illustrate about the difference in approach in legal doctrines?",
+      "gold_entity_id_inferred": "LegalConcept:difference in approach",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:difference in approach",
+        "LegalDoctrine:holfeld's analysis"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "difference in approach",
+          "start": 50,
+          "end": 72,
+          "canonical_id": "LegalConcept:difference in approach"
+        },
+        {
+          "name": "holfeld's analysis",
+          "start": 10,
+          "end": 28,
+          "canonical_id": "LegalDoctrine:holfeld's analysis"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_1c77cbaebd",
+      "query": "What does Article 234 EC define regarding judicial procedures within the European Union?",
+      "gold_entity_id_inferred": "LegalConcept:preliminary reference procedure",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:european union",
+        "Statute:art 234 ec"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "european union",
+          "start": 69,
+          "end": 83,
+          "canonical_id": "LegalConcept:european union"
+        },
+        {
+          "name": "art 234 ec",
+          "start": 10,
+          "end": 20,
+          "canonical_id": "Statute:art 234 ec"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_e771a5c2e7",
+      "query": "What are the general principles of Community law that define fundamental rights?",
+      "gold_entity_id_inferred": "LegalPrinciple:general principles of community law",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalPrinciple:general principles of community law",
+        "LegalRight:fundamental rights"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "general principles of community law",
+          "start": 13,
+          "end": 48,
+          "canonical_id": "LegalPrinciple:general principles of community law"
+        },
+        {
+          "name": "fundamental rights",
+          "start": 61,
+          "end": 79,
+          "canonical_id": "LegalRight:fundamental rights"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_98c6b65fcb",
+      "query": "What does the cost-benefit test define in the context of legal standards?",
+      "gold_entity_id_inferred": "LegalTest:due care",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalTest:cost benefit test"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "cost benefit test",
+          "start": 14,
+          "end": 31,
+          "canonical_id": "LegalTest:cost benefit test"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_478c5be1b5",
+      "query": "What type of group can potential victims of environmental pollution be classified as?",
+      "gold_entity_id_inferred": "LegalConcept:latent group",
+      "v0_status": "miss_form",
+      "new_status": "miss_form",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:pollution",
+        "LegalConcept:victims"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "pollution",
+          "start": 58,
+          "end": 67,
+          "canonical_id": "LegalConcept:pollution"
+        },
+        {
+          "name": "victims",
+          "start": 33,
+          "end": 40,
+          "canonical_id": "LegalConcept:victims"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_72e091eaa0",
+      "query": "What preventive effect do tort rules have in the context of accident law economics?",
+      "gold_entity_id_inferred": "LegalConcept:preventive effect",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalConcept:rules"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "rules",
+          "start": 31,
+          "end": 36,
+          "canonical_id": "LegalConcept:rules"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_c86f526561",
+      "query": "What legal concept is defined by terms such as 'noxious' or 'offensive'?",
+      "gold_entity_id_inferred": "LegalElement:offensive",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalConcept:legal concept"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "legal concept",
+          "start": 5,
+          "end": 18,
+          "canonical_id": "LegalConcept:legal concept"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_1030708682",
+      "query": "What rights do communal proprietorships allow their members to exercise?",
+      "gold_entity_id_inferred": "LegalRight:de facto property rights",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalConcept:communal proprietorships"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "communal proprietorships",
+          "start": 15,
+          "end": 39,
+          "canonical_id": "LegalConcept:communal proprietorships"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_b119b855bf",
+      "query": "What legal basis does Article 24 TEU provide regarding the Union's treaty-making power?",
+      "gold_entity_id_inferred": "LegalConcept:union’s treaty making power",
+      "v0_status": "miss_form",
+      "new_status": "miss_form",
+      "n_seeds_found": 3,
+      "seeds": [
+        "LegalConcept:treaty making power",
+        "LegalElement:legal basis",
+        "Statute:art 24 teu"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "treaty making power",
+          "start": 63,
+          "end": 82,
+          "canonical_id": "LegalConcept:treaty making power"
+        },
+        {
+          "name": "legal basis",
+          "start": 5,
+          "end": 16,
+          "canonical_id": "LegalElement:legal basis"
+        },
+        {
+          "name": "art 24 teu",
+          "start": 22,
+          "end": 32,
+          "canonical_id": "Statute:art 24 teu"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_1e90718591",
+      "query": "What are the general principles of community law as defined in legal doctrine?",
+      "gold_entity_id_inferred": "LegalPrinciple:general principles of community law",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalPrinciple:general principles of community law",
+        "LegalDoctrine:legal doctrine"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "general principles of community law",
+          "start": 13,
+          "end": 48,
+          "canonical_id": "LegalPrinciple:general principles of community law"
+        },
+        {
+          "name": "legal doctrine",
+          "start": 63,
+          "end": 77,
+          "canonical_id": "LegalDoctrine:legal doctrine"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_53c18d25e8",
+      "query": "What is the statutory basis for the ban on discrimination in the Equal Treatment Act?",
+      "gold_entity_id_inferred": "LegalConcept:ban on discrimination",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:ban on discrimination",
+        "Statute:equal treatment act"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "ban on discrimination",
+          "start": 36,
+          "end": 57,
+          "canonical_id": "LegalConcept:ban on discrimination"
+        },
+        {
+          "name": "equal treatment act",
+          "start": 65,
+          "end": 84,
+          "canonical_id": "Statute:equal treatment act"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_e53fe7cca2",
+      "query": "What does Article 48 EU define regarding the process of treaty amendment in Union law?",
+      "gold_entity_id_inferred": "LegalConcept:treaty amendment in union law",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:treaty amendment in union law",
+        "Statute:art 48 eu"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "treaty amendment in union law",
+          "start": 52,
+          "end": 81,
+          "canonical_id": "LegalConcept:treaty amendment in union law"
+        },
+        {
+          "name": "art 48 eu",
+          "start": 10,
+          "end": 19,
+          "canonical_id": "Statute:art 48 eu"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_a67f69a874",
+      "query": "What is the purpose of the \"solidarity clause\" defined in Article 43 of the CT-IGC?",
+      "gold_entity_id_inferred": "LegalDoctrine:legaldoctrine",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 2,
+      "seeds": [
+        "Statute:art 43 ct igc",
+        "LegalPrinciple:solidarity"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "art 43 ct igc",
+          "start": 58,
+          "end": 71,
+          "canonical_id": "Statute:art 43 ct igc"
+        },
+        {
+          "name": "solidarity",
+          "start": 28,
+          "end": 38,
+          "canonical_id": "LegalPrinciple:solidarity"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_5e8183b1a6",
+      "query": "What does the bridge theory define in relation to community law?",
+      "gold_entity_id_inferred": "LegalConcept:community law flow",
+      "v0_status": "miss_form",
+      "new_status": "miss_form",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalDoctrine:bridge theory",
+        "LegalPrinciple:community law"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "bridge theory",
+          "start": 14,
+          "end": 27,
+          "canonical_id": "LegalDoctrine:bridge theory"
+        },
+        {
+          "name": "community law",
+          "start": 50,
+          "end": 63,
+          "canonical_id": "LegalPrinciple:community law"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_e2393761f2",
+      "query": "What does constitutional overload define in terms of legislative authority?",
+      "gold_entity_id_inferred": "LegalElement:accumulation of matters entrenched at the constitutional level",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:constitutional overload",
+        "LegalConcept:legislative"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "constitutional overload",
+          "start": 10,
+          "end": 33,
+          "canonical_id": "LegalConcept:constitutional overload"
+        },
+        {
+          "name": "legislative",
+          "start": 53,
+          "end": 64,
+          "canonical_id": "LegalConcept:legislative"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_19b750a657",
+      "query": "What does illegal entry in legal terms refer to regarding state authorization?",
+      "gold_entity_id_inferred": "LegalElement:lack of authorisation of entry by the state",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalElement:illegal entry"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "illegal entry",
+          "start": 10,
+          "end": 23,
+          "canonical_id": "LegalElement:illegal entry"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_2705b2f182",
+      "query": "What principle is associated with improving the conditions of the worst off in society?",
+      "gold_entity_id_inferred": "LegalElement:amelioration of the lot of the worst off",
+      "v0_status": "miss_form",
+      "new_status": "miss_form",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalConcept:society"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "society",
+          "start": 79,
+          "end": 86,
+          "canonical_id": "LegalConcept:society"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_e3def3ad7f",
+      "query": "What must be shown regarding the elements of a crime in order to secure a conviction?",
+      "gold_entity_id_inferred": "LegalPrinciple:proved beyond a reasonable doubt",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalConcept:elements of a crime"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "elements of a crime",
+          "start": 33,
+          "end": 52,
+          "canonical_id": "LegalConcept:elements of a crime"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_56427d885c",
+      "query": "What is the purely procedural meaning of the failure of constitutional machinery?",
+      "gold_entity_id_inferred": "LegalConcept:purely procedural meaning",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:failure of constitutional machinery",
+        "LegalConcept:purely procedural meaning"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "failure of constitutional machinery",
+          "start": 45,
+          "end": 80,
+          "canonical_id": "LegalConcept:failure of constitutional machinery"
+        },
+        {
+          "name": "purely procedural meaning",
+          "start": 12,
+          "end": 37,
+          "canonical_id": "LegalConcept:purely procedural meaning"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_a424c82c31",
+      "query": "What does the Coase theorem suggest about bargaining when legal rules are considered inefficient?",
+      "gold_entity_id_inferred": "LegalConcept:bargaining around legal rules",
+      "v0_status": "miss_form",
+      "new_status": "miss_form",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalPrinciple:coase theorem",
+        "LegalConcept:rules"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "coase theorem",
+          "start": 14,
+          "end": 27,
+          "canonical_id": "LegalPrinciple:coase theorem"
+        },
+        {
+          "name": "rules",
+          "start": 64,
+          "end": 69,
+          "canonical_id": "LegalConcept:rules"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_62fcf0d5db",
+      "query": "What role does secularism play in defining the fundamental law and basic structure of governance?",
+      "gold_entity_id_inferred": "LegalConcept:fundamental law and basic structure",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:fundamental law and basic structure",
+        "LegalElement:secularism"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "fundamental law and basic structure",
+          "start": 47,
+          "end": 82,
+          "canonical_id": "LegalConcept:fundamental law and basic structure"
+        },
+        {
+          "name": "secularism",
+          "start": 15,
+          "end": 25,
+          "canonical_id": "LegalElement:secularism"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_a922e26208",
+      "query": "What does the Court of Appeal of England and Wales define in relation to reasonableness and fairness?",
+      "gold_entity_id_inferred": "LegalPrinciple:reasonableness and fairness",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "Court:court of appeal of england and wales",
+        "LegalPrinciple:reasonableness and fairness"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "court of appeal of england and wales",
+          "start": 14,
+          "end": 50,
+          "canonical_id": "Court:court of appeal of england and wales"
+        },
+        {
+          "name": "reasonableness and fairness",
+          "start": 73,
+          "end": 100,
+          "canonical_id": "LegalPrinciple:reasonableness and fairness"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_b0c6b459b8",
+      "query": "What does the principle denying autonomy of the private person suggest about fundamental rights?",
+      "gold_entity_id_inferred": "LegalConcept:autonomy of the private person",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:autonomy of the private person",
+        "LegalRight:fundamental rights"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "autonomy of the private person",
+          "start": 32,
+          "end": 62,
+          "canonical_id": "LegalConcept:autonomy of the private person"
+        },
+        {
+          "name": "fundamental rights",
+          "start": 77,
+          "end": 95,
+          "canonical_id": "LegalRight:fundamental rights"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_21ae8cef68",
+      "query": "What is the citation for the case Fisher v. McGirr?",
+      "gold_entity_id_inferred": "Case:fisher v. mcgirr",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_db5d6f67eb",
+      "query": "What significant legal principle is established in cases C–266/03?",
+      "gold_entity_id_inferred": "Case:",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_9ccf52a6f5",
+      "query": "What is the citation for the case related to Daimler?",
+      "gold_entity_id_inferred": "Case:daimler",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Case:daimler"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "daimler",
+          "start": 45,
+          "end": 52,
+          "canonical_id": "Case:daimler"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_0a079af63f",
+      "query": "Which case is cited as 481 U.S. 1060?",
+      "gold_entity_id_inferred": "Case:481 u.s. 1060",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_daf3a56955",
+      "query": "What is the citation for the case decided in 1999 that corresponds to 512 S.E.2d 720?",
+      "gold_entity_id_inferred": "Case:512 s.e.2d 720",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_6d1971545b",
+      "query": "What is the citation for the case involving Lehtonen?",
+      "gold_entity_id_inferred": "Case:lehtonen",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_a09a8abb4f",
+      "query": "What is the citation for the case decided in 1998 that is relevant to this subject?",
+      "gold_entity_id_inferred": "Case:963 s.w.2d 19",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_6139510adb",
+      "query": "What is the citation for the case that involves Luxembourg in the European Court of Justice?",
+      "gold_entity_id_inferred": "Case:luxembourg",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 3,
+      "seeds": [
+        "Case:luxembourg",
+        "Case:european",
+        "LegalRight:justice"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "luxembourg",
+          "start": 48,
+          "end": 58,
+          "canonical_id": "Case:luxembourg"
+        },
+        {
+          "name": "european",
+          "start": 66,
+          "end": 74,
+          "canonical_id": "Case:european"
+        },
+        {
+          "name": "justice",
+          "start": 84,
+          "end": 91,
+          "canonical_id": "LegalRight:justice"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_11b33d9872",
+      "query": "Which case is referenced as 230/78 Eridania in legal discussions?",
+      "gold_entity_id_inferred": "Case:eridania",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Case:eridania"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "eridania",
+          "start": 35,
+          "end": 43,
+          "canonical_id": "Case:eridania"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_e6e2a2bb9e",
+      "query": "What is the citation for the case Scott v. Sanford?",
+      "gold_entity_id_inferred": "Case:scott v. sanford",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_8490753988",
+      "query": "Which statute is cited in the case of Smits?",
+      "gold_entity_id_inferred": "Statute:art 141 ec",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Case:smits"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "smits",
+          "start": 38,
+          "end": 43,
+          "canonical_id": "Case:smits"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_184b4df207",
+      "query": "What is the citation for the case referenced as 53 Conn.App. 507 from 1998?",
+      "gold_entity_id_inferred": "Case:53 conn.app. 507",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_4dfcf0b1ae",
+      "query": "What is the citation for the case summarized in 653 N.E.2d 271?",
+      "gold_entity_id_inferred": "Case:653 n.e.2d 271",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_d412cc8f51",
+      "query": "What is the citation for the case of United States v. Velasquez decided in 1995?",
+      "gold_entity_id_inferred": "Case:united states v. velasquez",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalConcept:united states"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "united states",
+          "start": 37,
+          "end": 50,
+          "canonical_id": "LegalConcept:united states"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_72bd494210",
+      "query": "What is the citation for the case State v. East?",
+      "gold_entity_id_inferred": "Case:state v. east",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_ea66a28220",
+      "query": "What is the citation for the legal case referenced as 1999 WL 1078733?",
+      "gold_entity_id_inferred": "Case:1999 wl 1078733",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_0faa6a8cc6",
+      "query": "What is the citation for the case decided in 1905 that is referenced in legal discussions?",
+      "gold_entity_id_inferred": "Case:198 u.s. 45",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_2af6c50629",
+      "query": "What is the citation for the case state v. lyons in the Washington Court of Appeals?",
+      "gold_entity_id_inferred": "Case:state v. lyons",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_164c066f75",
+      "query": "What is the citation for the case Regents of the University of California v. Bakke?",
+      "gold_entity_id_inferred": "Case:regents university california v. bakke",
+      "v0_status": "miss_form",
+      "new_status": "miss_form",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_55e9caebb6",
+      "query": "What is the citation for the case of State v. O'Dell?",
+      "gold_entity_id_inferred": "Case:state v. o’dell",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_f27b6a184c",
+      "query": "What is the citation for the case decided in 1995 that is referenced in this legal text?",
+      "gold_entity_id_inferred": "Case:1995 wl 29526",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_a95191e34f",
+      "query": "What is the citation for the case commonly referred to as Royal?",
+      "gold_entity_id_inferred": "Case:royal",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Case:royal"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "royal",
+          "start": 58,
+          "end": 63,
+          "canonical_id": "Case:royal"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_633d0d630b",
+      "query": "What is the citation for the case of Martin v. Texas?",
+      "gold_entity_id_inferred": "Case:martin v. texas",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_c45cf91ad8",
+      "query": "What is the citation for the case that discusses the legal principles established in 62 L.Ed.2d 84?",
+      "gold_entity_id_inferred": "Case:62 l.ed.2d 84",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalPrinciple:legal principles"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "legal principles",
+          "start": 53,
+          "end": 69,
+          "canonical_id": "LegalPrinciple:legal principles"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_1258b20f26",
+      "query": "What case is cited for the protection of student speech in schools?",
+      "gold_entity_id_inferred": "Case:tinker v. des moines independent community school district",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:protection",
+        "LegalConcept:speech"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "protection",
+          "start": 27,
+          "end": 37,
+          "canonical_id": "LegalConcept:protection"
+        },
+        {
+          "name": "speech",
+          "start": 49,
+          "end": 55,
+          "canonical_id": "LegalConcept:speech"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_7da9b80836",
+      "query": "What is the citation for the case of Smith v. Allwright?",
+      "gold_entity_id_inferred": "Case:smith v. allwright",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_85ad95bdeb",
+      "query": "Which case is cited as precedent in relation to the legal principles discussed in the provided excerpt?",
+      "gold_entity_id_inferred": "Case:3 s.c.r. 569",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalPrinciple:legal principles"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "legal principles",
+          "start": 52,
+          "end": 68,
+          "canonical_id": "LegalPrinciple:legal principles"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_66aa7eda1d",
+      "query": "What case is cited as 158 U.S. 601?",
+      "gold_entity_id_inferred": "Case:158 u.s. 601",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_d29203a501",
+      "query": "What is the designation of the case cited as C–94/03 involving the Commission?",
+      "gold_entity_id_inferred": "LegalConcept:commission",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_3fd37ee4f3",
+      "query": "What is the citation for the case \"People v. Sutherland\"?",
+      "gold_entity_id_inferred": "Case:people v. sutherland",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Case:people v. sutherland"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "people v. sutherland",
+          "start": 35,
+          "end": 55,
+          "canonical_id": "Case:people v. sutherland"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_dada37654e",
+      "query": "What is the citation for the case People v. Donahue?",
+      "gold_entity_id_inferred": "Case:people v. donahue",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_1411cf02f4",
+      "query": "What is the citation for the case People v. Diaz?",
+      "gold_entity_id_inferred": "Case:people v. diaz",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_168338ae09",
+      "query": "What is the citation for the case of Thames v. State?",
+      "gold_entity_id_inferred": "Case:thames v. state",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_965b1ed785",
+      "query": "What is the citation for the case of State v. Kortbein?",
+      "gold_entity_id_inferred": "Case:state v. kortbein",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_b68a840837",
+      "query": "What case references article 81 of the EC Treaty?",
+      "gold_entity_id_inferred": "Statute:art 81 ec",
+      "v0_status": "miss_paraphrase",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "Statute:art 81 ec",
+        "LegalConcept:treaty"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "art 81 ec",
+          "start": 21,
+          "end": 30,
+          "canonical_id": "Statute:art 81 ec"
+        },
+        {
+          "name": "treaty",
+          "start": 31,
+          "end": 37,
+          "canonical_id": "LegalConcept:treaty"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_b4376b2eb3",
+      "query": "What is the citation for the case commonly referred to as Pupino?",
+      "gold_entity_id_inferred": "Case:pupino",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_2cc597dad2",
+      "query": "What significant legal issue is addressed in Case 138/78 Stölting?",
+      "gold_entity_id_inferred": "Case:stölting",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_c590dc179f",
+      "query": "What citation corresponds to the case Eason v. United States?",
+      "gold_entity_id_inferred": "Case:eason v. united states",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalConcept:united states"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "united states",
+          "start": 47,
+          "end": 60,
+          "canonical_id": "LegalConcept:united states"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_1d075555b8",
+      "query": "What is the citation for the case relevant to this legal principle?",
+      "gold_entity_id_inferred": "Case:",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_4eb37e2a8c",
+      "query": "What is the citation for the case involving the European Parliament referenced in legal discussions?",
+      "gold_entity_id_inferred": "LegalConcept:parliament",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalConcept:european parliament"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "european parliament",
+          "start": 48,
+          "end": 67,
+          "canonical_id": "LegalConcept:european parliament"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_4a78c0d4e9",
+      "query": "Under what conditions does the Coase theorem suggest that parties can reach efficient outcomes?",
+      "gold_entity_id_inferred": "LegalElement:zero transaction costs",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalPrinciple:coase theorem"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "coase theorem",
+          "start": 31,
+          "end": 44,
+          "canonical_id": "LegalPrinciple:coase theorem"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_18be7706e6",
+      "query": "How does the theory of property rights address the externality problem?",
+      "gold_entity_id_inferred": "LegalConcept:externality problem",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalRight:property rights",
+        "LegalConcept:externality"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "property rights",
+          "start": 23,
+          "end": 38,
+          "canonical_id": "LegalRight:property rights"
+        },
+        {
+          "name": "externality",
+          "start": 51,
+          "end": 62,
+          "canonical_id": "LegalConcept:externality"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_e533e0fa29",
+      "query": "In what scenarios does the Bayesian approach apply to analyze transfer traces?",
+      "gold_entity_id_inferred": "LegalConcept:transfer traces",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_7c01966106",
+      "query": "How does Article 17 of the EC interpret the concept of legal personality in relation to Union citizenship?",
+      "gold_entity_id_inferred": "LegalConcept:legal personality",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 3,
+      "seeds": [
+        "LegalConcept:legal personality",
+        "LegalConcept:union citizenship",
+        "Statute:art 17 ec"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "legal personality",
+          "start": 44,
+          "end": 61,
+          "canonical_id": "LegalConcept:legal personality"
+        },
+        {
+          "name": "union citizenship",
+          "start": 77,
+          "end": 94,
+          "canonical_id": "LegalConcept:union citizenship"
+        },
+        {
+          "name": "art 17 ec",
+          "start": 9,
+          "end": 18,
+          "canonical_id": "Statute:art 17 ec"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_e67b1ce610",
+      "query": "What is the significance of Article 300 EC in relation to the Treaty of Maastricht?",
+      "gold_entity_id_inferred": "Statute:treaty of maastricht",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "Statute:treaty of maastricht",
+        "Statute:art 300 ec"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "treaty of maastricht",
+          "start": 58,
+          "end": 78,
+          "canonical_id": "Statute:treaty of maastricht"
+        },
+        {
+          "name": "art 300 ec",
+          "start": 28,
+          "end": 38,
+          "canonical_id": "Statute:art 300 ec"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_d7b12a2a4c",
+      "query": "What constitutional considerations did the case Munn v. Illinois address regarding the Granger Laws?",
+      "gold_entity_id_inferred": "LegalConcept:granger laws",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "Case:munn v. illinois",
+        "LegalConcept:granger laws"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "munn v. illinois",
+          "start": 48,
+          "end": 64,
+          "canonical_id": "Case:munn v. illinois"
+        },
+        {
+          "name": "granger laws",
+          "start": 87,
+          "end": 99,
+          "canonical_id": "LegalConcept:granger laws"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_27e7f03c24",
+      "query": "What does the European Court of Human Rights interpret regarding Article 45 of the CT-IGC?",
+      "gold_entity_id_inferred": "Statute:art 45 ct igc",
+      "v0_status": "miss_form",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "Court:european court of human rights",
+        "Statute:art 45 ct igc"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "european court of human rights",
+          "start": 14,
+          "end": 44,
+          "canonical_id": "Court:european court of human rights"
+        },
+        {
+          "name": "art 45 ct igc",
+          "start": 65,
+          "end": 78,
+          "canonical_id": "Statute:art 45 ct igc"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_5878adb0ca",
+      "query": "How does the indirect effect of human rights influence the interpretation of due care standards in legal contexts?",
+      "gold_entity_id_inferred": "LegalTest:due care",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:indirect effect of human rights",
+        "LegalTest:due care"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "indirect effect of human rights",
+          "start": 13,
+          "end": 44,
+          "canonical_id": "LegalConcept:indirect effect of human rights"
+        },
+        {
+          "name": "due care",
+          "start": 77,
+          "end": 85,
+          "canonical_id": "LegalTest:due care"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_72a34b236a",
+      "query": "What element emphasizes the importance of functional co-operation among member states in the framework decision on trafficking?",
+      "gold_entity_id_inferred": "LegalElement:functional co operation among member states",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 3,
+      "seeds": [
+        "LegalElement:functional co operation among member states",
+        "LegalDoctrine:framework decision on trafficking",
+        "LegalConcept:importance"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "functional co operation among member states",
+          "start": 42,
+          "end": 85,
+          "canonical_id": "LegalElement:functional co operation among member states"
+        },
+        {
+          "name": "framework decision on trafficking",
+          "start": 93,
+          "end": 126,
+          "canonical_id": "LegalDoctrine:framework decision on trafficking"
+        },
+        {
+          "name": "importance",
+          "start": 28,
+          "end": 38,
+          "canonical_id": "LegalConcept:importance"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_fe88f0fbbf",
+      "query": "What fundamental rights are associated with the inviolable dignity of a human being?",
+      "gold_entity_id_inferred": "LegalRight:inviolable dignity of a human being",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalRight:inviolable dignity of a human being",
+        "LegalRight:fundamental rights"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "inviolable dignity of a human being",
+          "start": 48,
+          "end": 83,
+          "canonical_id": "LegalRight:inviolable dignity of a human being"
+        },
+        {
+          "name": "fundamental rights",
+          "start": 5,
+          "end": 23,
+          "canonical_id": "LegalRight:fundamental rights"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_ebf5460cae",
+      "query": "What element must be present for an act to qualify as putting lives, health, or integrity in danger?",
+      "gold_entity_id_inferred": "LegalElement:intent to harm",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalPrinciple:integrity"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "integrity",
+          "start": 80,
+          "end": 89,
+          "canonical_id": "LegalPrinciple:integrity"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_663e274141",
+      "query": "What elements constitute the definition of an illegal entrant regarding their interactions with immigration officers?",
+      "gold_entity_id_inferred": "LegalElement:deceit of immigration officers",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalConcept:illegal entrant"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "illegal entrant",
+          "start": 46,
+          "end": 61,
+          "canonical_id": "LegalConcept:illegal entrant"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_61f8038060",
+      "query": "What elements of coercion are recognized in the framework decision?",
+      "gold_entity_id_inferred": "LegalElement:coercion",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:framework decision",
+        "LegalElement:coercion"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "framework decision",
+          "start": 48,
+          "end": 66,
+          "canonical_id": "LegalConcept:framework decision"
+        },
+        {
+          "name": "coercion",
+          "start": 17,
+          "end": 25,
+          "canonical_id": "LegalElement:coercion"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_c50f71d199",
+      "query": "What legal right is considered a key element of civil liberties?",
+      "gold_entity_id_inferred": "LegalRight:freedom of information",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalRight:legal right"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "legal right",
+          "start": 5,
+          "end": 16,
+          "canonical_id": "LegalRight:legal right"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_2182041e30",
+      "query": "What is the key element of the Daubert standard for determining the admissibility of expert testimony?",
+      "gold_entity_id_inferred": "LegalElement:admissibility",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:admissibility of expert testimony",
+        "StandardOfReview:daubert standard"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "admissibility of expert testimony",
+          "start": 68,
+          "end": 101,
+          "canonical_id": "LegalConcept:admissibility of expert testimony"
+        },
+        {
+          "name": "daubert standard",
+          "start": 31,
+          "end": 47,
+          "canonical_id": "StandardOfReview:daubert standard"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_62b35b1425",
+      "query": "What is the minimum imprisonment term established for certain crimes under § 12 (1) StGB?",
+      "gold_entity_id_inferred": "LegalElement:minimum of one year imprisonment",
+      "v0_status": "miss_form",
+      "new_status": "miss_form",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_88bbad1753",
+      "query": "What are the key characteristics of the relationship between national and supranational constitutions regarding their distance?",
+      "gold_entity_id_inferred": "LegalElement:distance",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalElement:distance"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "distance",
+          "start": 118,
+          "end": 126,
+          "canonical_id": "LegalElement:distance"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_66fb26efb2",
+      "query": "What are the key elements of the proportionality principle in legal evaluation?",
+      "gold_entity_id_inferred": "LegalElement:necessity",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalPrinciple:proportionality principle"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "proportionality principle",
+          "start": 33,
+          "end": 58,
+          "canonical_id": "LegalPrinciple:proportionality principle"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_fe89d49bba",
+      "query": "What qualifications does Wilson have to administer the luminol test?",
+      "gold_entity_id_inferred": "LegalConcept:qualified to administer the luminol",
+      "v0_status": "miss_form",
+      "new_status": "miss_form",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalTest:luminol test",
+        "LegalDoctrine:wilson"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "luminol test",
+          "start": 55,
+          "end": 67,
+          "canonical_id": "LegalTest:luminol test"
+        },
+        {
+          "name": "wilson",
+          "start": 25,
+          "end": 31,
+          "canonical_id": "LegalDoctrine:wilson"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_ea3448ce7c",
+      "query": "How is Hindutva fundamentally different from Hinduism?",
+      "gold_entity_id_inferred": "LegalConcept:hinduism",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:hindutva",
+        "LegalConcept:hinduism"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "hindutva",
+          "start": 7,
+          "end": 15,
+          "canonical_id": "LegalConcept:hindutva"
+        },
+        {
+          "name": "hinduism",
+          "start": 45,
+          "end": 53,
+          "canonical_id": "LegalConcept:hinduism"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_de6f7a35b7",
+      "query": "What triggers the need for tighter surveillance in the context of generalised suspicion?",
+      "gold_entity_id_inferred": "StandardOfReview:tighter surveillance",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "SuspectClassification:generalised suspicion",
+        "StandardOfReview:tighter surveillance"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "generalised suspicion",
+          "start": 66,
+          "end": 87,
+          "canonical_id": "SuspectClassification:generalised suspicion"
+        },
+        {
+          "name": "tighter surveillance",
+          "start": 27,
+          "end": 47,
+          "canonical_id": "StandardOfReview:tighter surveillance"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_e185555f81",
+      "query": "Which case is recognized for having introduced fundamental rights in the context of ECJ jurisprudence?",
+      "gold_entity_id_inferred": "LegalRight:fundamental rights",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalRight:fundamental rights"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "fundamental rights",
+          "start": 47,
+          "end": 65,
+          "canonical_id": "LegalRight:fundamental rights"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_32b0f75a01",
+      "query": "How do judicial activism and judicial restraint differ in their approaches to constitutional interpretation?",
+      "gold_entity_id_inferred": "LegalPrinciple:judicial restraint",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalPrinciple:judicial restraint",
+        "LegalConcept:judicial activism"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "judicial restraint",
+          "start": 29,
+          "end": 47,
+          "canonical_id": "LegalPrinciple:judicial restraint"
+        },
+        {
+          "name": "judicial activism",
+          "start": 7,
+          "end": 24,
+          "canonical_id": "LegalConcept:judicial activism"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_3f6e858968",
+      "query": "How does Article 300 EC contrast with the possible interpretations of Article 216 TFEU?",
+      "gold_entity_id_inferred": "Statute:art 216 tfeu",
+      "v0_status": "miss_form",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "Statute:art 216 tfeu",
+        "Statute:art 300 ec"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "art 216 tfeu",
+          "start": 66,
+          "end": 78,
+          "canonical_id": "Statute:art 216 tfeu"
+        },
+        {
+          "name": "art 300 ec",
+          "start": 9,
+          "end": 19,
+          "canonical_id": "Statute:art 300 ec"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_0bc67e9da7",
+      "query": "How does judicial review differ from the concept of constitutional reality in legal interpretations?",
+      "gold_entity_id_inferred": "LegalConcept:constitutional reality",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:constitutional reality",
+        "LegalPrinciple:judicial review"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "constitutional reality",
+          "start": 52,
+          "end": 74,
+          "canonical_id": "LegalConcept:constitutional reality"
+        },
+        {
+          "name": "judicial review",
+          "start": 9,
+          "end": 24,
+          "canonical_id": "LegalPrinciple:judicial review"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_ed3b3e17a0",
+      "query": "How does originalism differ from Dworkin's method of constitutional interpretation in terms of its relationship to judicial power?",
+      "gold_entity_id_inferred": "LegalDoctrine:dworkin's method of constitutional interpretation",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalDoctrine:dworkin's method of constitutional interpretation",
+        "LegalPrinciple:originalism"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "dworkin's method of constitutional interpretation",
+          "start": 33,
+          "end": 82,
+          "canonical_id": "LegalDoctrine:dworkin's method of constitutional interpretation"
+        },
+        {
+          "name": "originalism",
+          "start": 9,
+          "end": 20,
+          "canonical_id": "LegalPrinciple:originalism"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_ac4351e848",
+      "query": "How do advertising limits contrast with the right to free expression in legal discussions?",
+      "gold_entity_id_inferred": "LegalRight:free expression",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalRight:right to free expression",
+        "LegalConcept:advertising limits"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "right to free expression",
+          "start": 44,
+          "end": 68,
+          "canonical_id": "LegalRight:right to free expression"
+        },
+        {
+          "name": "advertising limits",
+          "start": 7,
+          "end": 25,
+          "canonical_id": "LegalConcept:advertising limits"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_437c7e568a",
+      "query": "How does the court of justice of the European Union compare to the European Court of Human Rights in terms of binding authority?",
+      "gold_entity_id_inferred": "Court:european court of human rights",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "Court:court of justice of the european union",
+        "Court:european court of human rights"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "court of justice of the european union",
+          "start": 13,
+          "end": 51,
+          "canonical_id": "Court:court of justice of the european union"
+        },
+        {
+          "name": "european court of human rights",
+          "start": 67,
+          "end": 97,
+          "canonical_id": "Court:european court of human rights"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_ab949e811e",
+      "query": "How does article 8 of the TEU relate to article 47 of the TEU in terms of their effects on the TEC?",
+      "gold_entity_id_inferred": "Statute:art 47 teu",
+      "v0_status": "miss_form",
+      "new_status": "ok",
+      "n_seeds_found": 3,
+      "seeds": [
+        "Statute:art 47 teu",
+        "Statute:art 8 teu",
+        "LegalConcept:tec"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "art 47 teu",
+          "start": 29,
+          "end": 39,
+          "canonical_id": "Statute:art 47 teu"
+        },
+        {
+          "name": "art 8 teu",
+          "start": 9,
+          "end": 18,
+          "canonical_id": "Statute:art 8 teu"
+        },
+        {
+          "name": "tec",
+          "start": 73,
+          "end": 76,
+          "canonical_id": "LegalConcept:tec"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_4694f76f65",
+      "query": "Which case did the Court of Justice cite in relation to the international context in Case C–344/04?",
+      "gold_entity_id_inferred": "Case:haegeman",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 2,
+      "seeds": [
+        "Case:international",
+        "LegalRight:justice"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "international",
+          "start": 60,
+          "end": 73,
+          "canonical_id": "Case:international"
+        },
+        {
+          "name": "justice",
+          "start": 28,
+          "end": 35,
+          "canonical_id": "LegalRight:justice"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_a1bee61e01",
+      "query": "What are the exceptional cases involving private law rights that modify the general rule of [LegalConcept]?",
+      "gold_entity_id_inferred": "LegalException:exceptional cases involving private law rights",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 3,
+      "seeds": [
+        "LegalException:exceptional cases involving private law rights",
+        "LegalConcept:general rule",
+        "LegalPrinciple:legalconcept"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "exceptional cases involving private law rights",
+          "start": 13,
+          "end": 59,
+          "canonical_id": "LegalException:exceptional cases involving private law rights"
+        },
+        {
+          "name": "general rule",
+          "start": 76,
+          "end": 88,
+          "canonical_id": "LegalConcept:general rule"
+        },
+        {
+          "name": "legalconcept",
+          "start": 93,
+          "end": 105,
+          "canonical_id": "LegalPrinciple:legalconcept"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_06202bb650",
+      "query": "What impact do state constitutions have on local authorities in relation to state legislative infringements?",
+      "gold_entity_id_inferred": "LegalConcept:state constitutions",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalConcept:legislative"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "legislative",
+          "start": 82,
+          "end": 93,
+          "canonical_id": "LegalConcept:legislative"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_2f5f845d12",
+      "query": "What standard does the universal declaration of human rights establish for the progressive development of modern customary international law?",
+      "gold_entity_id_inferred": "LegalConcept:progressive development",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 3,
+      "seeds": [
+        "LegalPrinciple:universal declaration of human rights",
+        "LegalDoctrine:customary international law",
+        "LegalConcept:progressive development"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "universal declaration of human rights",
+          "start": 23,
+          "end": 60,
+          "canonical_id": "LegalPrinciple:universal declaration of human rights"
+        },
+        {
+          "name": "customary international law",
+          "start": 113,
+          "end": 140,
+          "canonical_id": "LegalDoctrine:customary international law"
+        },
+        {
+          "name": "progressive development",
+          "start": 79,
+          "end": 102,
+          "canonical_id": "LegalConcept:progressive development"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_730fe7e818",
+      "query": "Which court upheld the right to refrain from participating in a public school flag salute?",
+      "gold_entity_id_inferred": "Court:supreme court of the united states",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalRight:right to refrain from participating in a public school flag salute"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "right to refrain from participating in a public school flag salute",
+          "start": 23,
+          "end": 89,
+          "canonical_id": "LegalRight:right to refrain from participating in a public school flag salute"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_a4df701fc8",
+      "query": "What does Article 300(2) of the EC address?",
+      "gold_entity_id_inferred": "Statute:art 300(2) ec",
+      "v0_status": "miss_form",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Statute:art 300(2) ec"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "art 300(2) ec",
+          "start": 10,
+          "end": 23,
+          "canonical_id": "Statute:art 300(2) ec"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_8a6505822d",
+      "query": "What does Article 175 of the EC address?",
+      "gold_entity_id_inferred": "Statute:art 175 ec",
+      "v0_status": "miss_form",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Statute:art 175 ec"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "art 175 ec",
+          "start": 10,
+          "end": 20,
+          "canonical_id": "Statute:art 175 ec"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_bb8123f1e7",
+      "query": "What legal doctrine justifies the federal government's authority under the ocean dumping control act?",
+      "gold_entity_id_inferred": "LegalDoctrine:peace, order, and good government",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 2,
+      "seeds": [
+        "Statute:ocean dumping control act",
+        "LegalDoctrine:legal doctrine"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "ocean dumping control act",
+          "start": 75,
+          "end": 100,
+          "canonical_id": "Statute:ocean dumping control act"
+        },
+        {
+          "name": "legal doctrine",
+          "start": 5,
+          "end": 19,
+          "canonical_id": "LegalDoctrine:legal doctrine"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_0f8e4d25c3",
+      "query": "What does Article 292(1) of the CT-IGC address?",
+      "gold_entity_id_inferred": "Statute:art 292(1) ct igc",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalConcept:igc"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "igc",
+          "start": 24,
+          "end": 27,
+          "canonical_id": "LegalConcept:igc"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_c785077298",
+      "query": "What is the content of Article 85(2) of the EC?",
+      "gold_entity_id_inferred": "Statute:art 85(2) ec",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_da35498c12",
+      "query": "What does Article 93 EC address in relation to statutory law?",
+      "gold_entity_id_inferred": "Statute:art 93 ec",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_6d51d48e61",
+      "query": "What constitutional provision addresses issues related to equal protection and due process?",
+      "gold_entity_id_inferred": "Statute:fourteenth amendment",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 3,
+      "seeds": [
+        "LegalRight:constitutional provision",
+        "LegalRight:equal protection",
+        "LegalRight:due process"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "constitutional provision",
+          "start": 5,
+          "end": 29,
+          "canonical_id": "LegalRight:constitutional provision"
+        },
+        {
+          "name": "equal protection",
+          "start": 58,
+          "end": 74,
+          "canonical_id": "LegalRight:equal protection"
+        },
+        {
+          "name": "due process",
+          "start": 79,
+          "end": 90,
+          "canonical_id": "LegalRight:due process"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_954c748e11",
+      "query": "What type of risk is typically associated with environmental liability?",
+      "gold_entity_id_inferred": "LegalConcept:environmental liability",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalConcept:environmental liability"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "environmental liability",
+          "start": 47,
+          "end": 70,
+          "canonical_id": "LegalConcept:environmental liability"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_5a0f70069f",
+      "query": "What legal doctrine was affirmed by the Supreme Court of the United States regarding the power of judicial review?",
+      "gold_entity_id_inferred": "LegalPrinciple:judicial review",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 3,
+      "seeds": [
+        "Court:supreme court of the united states",
+        "LegalPrinciple:judicial review",
+        "LegalDoctrine:legal doctrine"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "supreme court of the united states",
+          "start": 40,
+          "end": 74,
+          "canonical_id": "Court:supreme court of the united states"
+        },
+        {
+          "name": "judicial review",
+          "start": 98,
+          "end": 113,
+          "canonical_id": "LegalPrinciple:judicial review"
+        },
+        {
+          "name": "legal doctrine",
+          "start": 5,
+          "end": 19,
+          "canonical_id": "LegalDoctrine:legal doctrine"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_76c3c9b7db",
+      "query": "What does \"good cause\" define in legal terms?",
+      "gold_entity_id_inferred": "LegalConcept:substantial reason amounting in law to a legal excuse",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalException:good cause"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "good cause",
+          "start": 11,
+          "end": 21,
+          "canonical_id": "LegalException:good cause"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_9afd624d6c",
+      "query": "What is the term used to describe the third party effect of constitutional guarantees in legal doctrine?",
+      "gold_entity_id_inferred": "LegalConcept:third party effect",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:third party effect",
+        "LegalDoctrine:legal doctrine"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "third party effect",
+          "start": 38,
+          "end": 56,
+          "canonical_id": "LegalConcept:third party effect"
+        },
+        {
+          "name": "legal doctrine",
+          "start": 89,
+          "end": 103,
+          "canonical_id": "LegalDoctrine:legal doctrine"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_625425ac49",
+      "query": "How does the initial distribution of property rights influence allocative efficiency in positive transaction costs?",
+      "gold_entity_id_inferred": "LegalConcept:initial distribution of property rights affects allocative efficiency",
+      "v0_status": "miss_form",
+      "new_status": "miss_form",
+      "n_seeds_found": 3,
+      "seeds": [
+        "LegalConcept:positive transaction costs",
+        "LegalElement:allocative efficiency",
+        "LegalRight:property rights"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "positive transaction costs",
+          "start": 88,
+          "end": 114,
+          "canonical_id": "LegalConcept:positive transaction costs"
+        },
+        {
+          "name": "allocative efficiency",
+          "start": 63,
+          "end": 84,
+          "canonical_id": "LegalElement:allocative efficiency"
+        },
+        {
+          "name": "property rights",
+          "start": 37,
+          "end": 52,
+          "canonical_id": "LegalRight:property rights"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_a9d698e24a",
+      "query": "What does the standard of review clarify regarding the horizontal and vertical scope of fundamental rights?",
+      "gold_entity_id_inferred": "LegalConcept:horizontal and vertical scope of fundamental rights",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:horizontal and vertical scope of fundamental rights",
+        "StandardOfReview:standard of review"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "horizontal and vertical scope of fundamental rights",
+          "start": 55,
+          "end": 106,
+          "canonical_id": "LegalConcept:horizontal and vertical scope of fundamental rights"
+        },
+        {
+          "name": "standard of review",
+          "start": 14,
+          "end": 32,
+          "canonical_id": "StandardOfReview:standard of review"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_f6387f92bb",
+      "query": "What is considered an integral part of section 9 in relation to the right to equality?",
+      "gold_entity_id_inferred": "LegalConcept:integral part of section 9",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:integral part of section 9",
+        "LegalRight:right to equality"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "integral part of §9",
+          "start": 22,
+          "end": 41,
+          "canonical_id": "LegalConcept:integral part of section 9"
+        },
+        {
+          "name": "right to equality",
+          "start": 61,
+          "end": 78,
+          "canonical_id": "LegalRight:right to equality"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_a3cfb34295",
+      "query": "What constitutional principles are fundamental to the concept of equal rights?",
+      "gold_entity_id_inferred": "LegalPrinciple:constitutional principles",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalPrinciple:constitutional principles",
+        "LegalRight:equal rights"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "constitutional principles",
+          "start": 5,
+          "end": 30,
+          "canonical_id": "LegalPrinciple:constitutional principles"
+        },
+        {
+          "name": "equal rights",
+          "start": 65,
+          "end": 77,
+          "canonical_id": "LegalRight:equal rights"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_c35b35e924",
+      "query": "What is the relationship between a property right and enforceable authority?",
+      "gold_entity_id_inferred": "LegalConcept:enforceable authority",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:enforceable authority",
+        "LegalRight:property right"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "enforceable authority",
+          "start": 54,
+          "end": 75,
+          "canonical_id": "LegalConcept:enforceable authority"
+        },
+        {
+          "name": "property right",
+          "start": 35,
+          "end": 49,
+          "canonical_id": "LegalRight:property right"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_406a21cf04",
+      "query": "Which case is referenced as 12/86 Demirel in discussions of legal precedent?",
+      "gold_entity_id_inferred": "Case:demirel",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Case:demirel"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "demirel",
+          "start": 34,
+          "end": 41,
+          "canonical_id": "Case:demirel"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_c1631cef69",
+      "query": "What is the citation for the Supreme Court case decided in 1973 that is referenced in this context?",
+      "gold_entity_id_inferred": "Case:413 u.s. 189",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalConcept:supreme court"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "supreme court",
+          "start": 29,
+          "end": 42,
+          "canonical_id": "LegalConcept:supreme court"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_556ab8a09d",
+      "query": "What is the case cited as C–235/99 in legal references?",
+      "gold_entity_id_inferred": "Case:kondova",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_2997063655",
+      "query": "Which statute is cited in the case C–470/93 Mars?",
+      "gold_entity_id_inferred": "Statute:art 28 ec",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 1,
+      "seeds": [
+        "Case:mars"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "mars",
+          "start": 44,
+          "end": 48,
+          "canonical_id": "Case:mars"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_39a4adffd1",
+      "query": "What is the citation for the case National Labor Relations Board v. Jones and Laughlin Steel?",
+      "gold_entity_id_inferred": "Case:national labor relations board v. jones and laughlin steel",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_4d14a9a4c6",
+      "query": "What is the citation for the case that is relevant in this context?",
+      "gold_entity_id_inferred": "Case:43 cal.app.4th 666",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_bc1b849ca9",
+      "query": "What is the citation for the case reported in 50 Cal.Rptr.2d 837?",
+      "gold_entity_id_inferred": "Case:50 cal.rptr.2d 837",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 0,
+      "seeds": [],
+      "gold_in_seeds": false,
+      "matched_spans": []
+    },
+    {
+      "query_id": "gq_2c0fb1e860",
+      "query": "When is the use of JAs necessary for exercising legal competence?",
+      "gold_entity_id_inferred": "LegalConcept:operational action is called for",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 3,
+      "seeds": [
+        "LegalConcept:competence",
+        "LegalElement:necessary",
+        "LegalConcept:jas"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "competence",
+          "start": 54,
+          "end": 64,
+          "canonical_id": "LegalConcept:competence"
+        },
+        {
+          "name": "necessary",
+          "start": 23,
+          "end": 32,
+          "canonical_id": "LegalElement:necessary"
+        },
+        {
+          "name": "jas",
+          "start": 19,
+          "end": 22,
+          "canonical_id": "LegalConcept:jas"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_5325a8bc73",
+      "query": "What does Article 308 EC convey about the residual nature of the powers under the EC Treaty?",
+      "gold_entity_id_inferred": "Statute:ec treaty",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "Statute:art 308 ec",
+        "Statute:ec treaty"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "art 308 ec",
+          "start": 10,
+          "end": 20,
+          "canonical_id": "Statute:art 308 ec"
+        },
+        {
+          "name": "ec treaty",
+          "start": 78,
+          "end": 87,
+          "canonical_id": "Statute:ec treaty"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_69cafb8882",
+      "query": "What elements are included in the sm protocol that relate to inhuman or degrading treatment?",
+      "gold_entity_id_inferred": "LegalElement:inhuman or degrading treatment",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalElement:inhuman or degrading treatment",
+        "LegalDoctrine:sm protocol"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "inhuman or degrading treatment",
+          "start": 61,
+          "end": 91,
+          "canonical_id": "LegalElement:inhuman or degrading treatment"
+        },
+        {
+          "name": "sm protocol",
+          "start": 34,
+          "end": 45,
+          "canonical_id": "LegalDoctrine:sm protocol"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_6299d2ee01",
+      "query": "What standard must scientific evidence meet to be considered reliable in court?",
+      "gold_entity_id_inferred": "LegalPrinciple:reliability",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalConcept:scientific evidence"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "scientific evidence",
+          "start": 19,
+          "end": 38,
+          "canonical_id": "LegalConcept:scientific evidence"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_822169a775",
+      "query": "Which case is known for establishing authority based on the doll studies?",
+      "gold_entity_id_inferred": "Case:brown v. board of education",
+      "v0_status": "miss_paraphrase",
+      "new_status": "miss_paraphrase",
+      "n_seeds_found": 1,
+      "seeds": [
+        "LegalConcept:doll studies"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "doll studies",
+          "start": 60,
+          "end": 72,
+          "canonical_id": "LegalConcept:doll studies"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_79b4495141",
+      "query": "How does originalist jurisprudence differ from the concept of framer’s intent in legal interpretation?",
+      "gold_entity_id_inferred": "LegalConcept:framer’s intent",
+      "v0_status": "ok",
+      "new_status": "ok",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalDoctrine:originalist jurisprudence",
+        "LegalConcept:framer’s intent"
+      ],
+      "gold_in_seeds": true,
+      "matched_spans": [
+        {
+          "name": "originalist jurisprudence",
+          "start": 9,
+          "end": 34,
+          "canonical_id": "LegalDoctrine:originalist jurisprudence"
+        },
+        {
+          "name": "framer’s intent",
+          "start": 62,
+          "end": 77,
+          "canonical_id": "LegalConcept:framer’s intent"
+        }
+      ]
+    },
+    {
+      "query_id": "gq_5177e9ed08",
+      "query": "What exception exists for individuals providing disinterested assistance in the context of the offence of solidarity?",
+      "gold_entity_id_inferred": "LegalException:disinterested assistance",
+      "v0_status": "absent",
+      "new_status": "absent",
+      "n_seeds_found": 2,
+      "seeds": [
+        "LegalConcept:offence of solidarity",
+        "LegalConcept:assistance"
+      ],
+      "gold_in_seeds": false,
+      "matched_spans": [
+        {
+          "name": "offence of solidarity",
+          "start": 95,
+          "end": 116,
+          "canonical_id": "LegalConcept:offence of solidarity"
+        },
+        {
+          "name": "assistance",
+          "start": 62,
+          "end": 72,
+          "canonical_id": "LegalConcept:assistance"
+        }
+      ]
+    }
+  ]
+}

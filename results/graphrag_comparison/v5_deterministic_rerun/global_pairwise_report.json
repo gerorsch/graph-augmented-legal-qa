@@ -1,0 +1,208 @@
+{
+  "full_answer": {
+    "label": "Full answer",
+    "label_a": "A1_global",
+    "label_b": "D_global",
+    "judge_model": "gpt-4o-mini",
+    "n_reps_per_judgment": 5,
+    "randomize_order": true,
+    "length_control_chars": null,
+    "rows": [
+      {
+        "criterion": "comprehensiveness",
+        "n": 100,
+        "wins_a": 0,
+        "wins_b": 100,
+        "ties": 0,
+        "win_rate_a": 0.0,
+        "win_rate_b": 1.0,
+        "wilson_ci95_b": [
+          0.963,
+          1.0
+        ]
+      },
+      {
+        "criterion": "diversity",
+        "n": 100,
+        "wins_a": 0,
+        "wins_b": 100,
+        "ties": 0,
+        "win_rate_a": 0.0,
+        "win_rate_b": 1.0,
+        "wilson_ci95_b": [
+          0.963,
+          1.0
+        ]
+      },
+      {
+        "criterion": "empowerment",
+        "n": 100,
+        "wins_a": 0,
+        "wins_b": 100,
+        "ties": 0,
+        "win_rate_a": 0.0,
+        "win_rate_b": 1.0,
+        "wilson_ci95_b": [
+          0.963,
+          1.0
+        ]
+      },
+      {
+        "criterion": "directness",
+        "n": 100,
+        "wins_a": 14,
+        "wins_b": 86,
+        "ties": 0,
+        "win_rate_a": 0.14,
+        "win_rate_b": 0.86,
+        "wilson_ci95_b": [
+          0.7786,
+          0.9147
+        ]
+      }
+    ]
+  },
+  "length_controlled": {
+    "label": "Length-controlled (≤1500 chars)",
+    "label_a": "A1_global",
+    "label_b": "D_global",
+    "judge_model": "gpt-4o-mini",
+    "n_reps_per_judgment": 5,
+    "randomize_order": true,
+    "length_control_chars": 1500,
+    "rows": [
+      {
+        "criterion": "comprehensiveness",
+        "n": 100,
+        "wins_a": 37,
+        "wins_b": 63,
+        "ties": 0,
+        "win_rate_a": 0.37,
+        "win_rate_b": 0.63,
+        "wilson_ci95_b": [
+          0.5322,
+          0.7182
+        ]
+      },
+      {
+        "criterion": "diversity",
+        "n": 100,
+        "wins_a": 35,
+        "wins_b": 65,
+        "ties": 0,
+        "win_rate_a": 0.35,
+        "win_rate_b": 0.65,
+        "wilson_ci95_b": [
+          0.5525,
+          0.7364
+        ]
+      },
+      {
+        "criterion": "empowerment",
+        "n": 100,
+        "wins_a": 49,
+        "wins_b": 51,
+        "ties": 0,
+        "win_rate_a": 0.49,
+        "win_rate_b": 0.51,
+        "wilson_ci95_b": [
+          0.4135,
+          0.6058
+        ]
+      },
+      {
+        "criterion": "directness",
+        "n": 100,
+        "wins_a": 89,
+        "wins_b": 11,
+        "ties": 0,
+        "win_rate_a": 0.89,
+        "win_rate_b": 0.11,
+        "wilson_ci95_b": [
+          0.0625,
+          0.1863
+        ]
+      }
+    ]
+  },
+  "examples": {
+    "D wins comprehensiveness — full setting": [
+      {
+        "query_id": "glq_0007",
+        "query": "How have historical interpretations of equal protection evolved in response to societal changes and legal precedents?",
+        "len_a_chars": 501,
+        "len_b_chars": 4560,
+        "agreement_ratio": 1.0,
+        "reasoning_sample": "Answer 1 is better because it provides a detailed and comprehensive overview of the evolution of equal protection interpretations, including specific landmark cases, societal changes, and the expansion of the concept to include various forms of discrimination. It thoroughly addre"
+      },
+      {
+        "query_id": "glq_0006",
+        "query": "What are the key doctrinal tensions identified in equal protection jurisprudence across different jurisdictions?",
+        "len_a_chars": 665,
+        "len_b_chars": 3765,
+        "agreement_ratio": 1.0,
+        "reasoning_sample": "Answer 2 is better because it provides a more detailed and comprehensive exploration of the key doctrinal tensions in equal protection jurisprudence. It covers multiple aspects such as the balance between individual rights and state interests, differing standards of review, the a"
+      },
+      {
+        "query_id": "glq_0011",
+        "query": "What overarching themes emerge regarding the relationship between fundamental rights and the varying levels of judicial scrutiny in constitutional law?",
+        "len_a_chars": 651,
+        "len_b_chars": 4083,
+        "agreement_ratio": 1.0,
+        "reasoning_sample": "Answer 1 is better because it provides a comprehensive exploration of multiple themes related to the relationship between fundamental rights and judicial scrutiny, including the balance between individual rights and state interests, judicial independence, the principle of proport"
+      }
+    ],
+    "D wins comprehensiveness — length-controlled": [
+      {
+        "query_id": "glq_0007",
+        "query": "How have historical interpretations of equal protection evolved in response to societal changes and legal precedents?",
+        "len_a_chars": 501,
+        "len_b_chars": 4560,
+        "agreement_ratio": 0.6,
+        "reasoning_sample": "Answer 2 is better because it provides a clear overview of the evolution of equal protection, mentioning the initial limited context, the impact of societal values, and the inclusion of marginalized groups. It addresses the question comprehensively without leaving out important p"
+      },
+      {
+        "query_id": "glq_0006",
+        "query": "What are the key doctrinal tensions identified in equal protection jurisprudence across different jurisdictions?",
+        "len_a_chars": 665,
+        "len_b_chars": 3765,
+        "agreement_ratio": 0.6,
+        "reasoning_sample": "Answer 2 is better because it provides a more detailed exploration of the key doctrinal tensions in equal protection jurisprudence, including the balance between individual rights and state interests, and it begins to address the interpretation of equality principles. It also set"
+      },
+      {
+        "query_id": "glq_0016",
+        "query": "What are the key differences in the application of due process standards between criminal and civil law contexts as reflected in the corpus?",
+        "len_a_chars": 519,
+        "len_b_chars": 3282,
+        "agreement_ratio": 0.6,
+        "reasoning_sample": "Answer 2 is better because it provides a more detailed and structured exploration of the differences in due process standards between criminal and civil law. It introduces the topic with a clear heading and emphasizes the importance of understanding these distinctions, which sugg"
+      }
+    ],
+    "A1 wins directness — length-controlled": [
+      {
+        "query_id": "glq_0006",
+        "query": "What are the key doctrinal tensions identified in equal protection jurisprudence across different jurisdictions?",
+        "len_a_chars": 665,
+        "len_b_chars": 3765,
+        "agreement_ratio": 1.0,
+        "reasoning_sample": "Answer 1 is better because it directly identifies key doctrinal tensions in equal protection jurisprudence, providing specific examples and comparisons between jurisdictions. It clearly addresses the question without unnecessary elaboration, while Answer 2, although informative, "
+      },
+      {
+        "query_id": "glq_0011",
+        "query": "What overarching themes emerge regarding the relationship between fundamental rights and the varying levels of judicial scrutiny in constitutional law?",
+        "len_a_chars": 651,
+        "len_b_chars": 4083,
+        "agreement_ratio": 1.0,
+        "reasoning_sample": "Answer 2 is better because it directly addresses the overarching themes related to the relationship between fundamental rights and judicial scrutiny, providing specific examples such as the indirect applicability of rights in private law and the tension between national and EU la"
+      },
+      {
+        "query_id": "glq_0016",
+        "query": "What are the key differences in the application of due process standards between criminal and civil law contexts as reflected in the corpus?",
+        "len_a_chars": 519,
+        "len_b_chars": 3282,
+        "agreement_ratio": 1.0,
+        "reasoning_sample": "Answer 1 is better because it directly addresses the key differences in due process standards between criminal and civil law, clearly stating the burden of proof and the consequences involved. It is concise and focused on the question without unnecessary elaboration."
+      }
+    ]
+  }
+}

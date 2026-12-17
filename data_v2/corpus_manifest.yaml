@@ -1,0 +1,462 @@
+# corpus_manifest.yaml
+#
+# Manifesto de livros para o corpus GraphRAG legal.
+#
+# Convenções:
+#   - tier "A" = CC-licensed (CALI eLangdell, H2O, Open Textbook Library)
+#   - tier "B" = domínio público (Gutenberg, Internet Archive, Wikimedia Commons)
+#   - tier "C" NÃO entra aqui — copyright comercial.
+#   - skip: true        -> o downloader ignora a entrada (use para rascunhos
+#                          sem URL final ainda)
+#   - expected_sha256   -> opcional. Quando preenchido, o downloader valida.
+#
+# URLs marcadas com (#VERIFIED) foram confirmadas via web search no momento
+# da geração deste arquivo (2026-05-03). As demais (skip: true) têm pistas
+# nas notas para você completar — geralmente busca direta no archive.org
+# ou no catálogo da editora.
+
+books:
+
+# =====================================================================
+# TIER A — CC-licensed (CALI eLangdell)
+# =====================================================================
+
+  - id: cali_verkerke_contract_doctrine_v1
+    title: "Contract Doctrine, Theory & Practice — Vol. 1"
+    authors: ["J. H. Verkerke"]
+    url: "https://www.cali.org/sites/default/files/ContractDoctrineTheoryPractice1_Verkerke_Dec2014.pdf"
+    fmt: pdf
+    license: "CC-BY-NC-SA-3.0"
+    tier: A
+    area: [contracts]
+    source: cali
+    notes: "VERIFIED. 1ª edição, dez/2014. A 2ª ed. (2024) está em https://www.cali.org/books/contract-doctrine-theory-practice-2d mas o PDF passa por gating (email)."
+
+  - id: cali_verkerke_contract_doctrine_v2
+    title: "Contract Doctrine, Theory & Practice — Vol. 2"
+    authors: ["J. H. Verkerke"]
+    url: "https://www.cali.org/sites/default/files/ContractDoctrineTheoryPractice2_Verkerke_Dec2014.pdf"
+    fmt: pdf
+    license: "CC-BY-NC-SA-3.0"
+    tier: A
+    area: [contracts]
+    source: cali
+    notes: "VERIFIED."
+
+  - id: cali_verkerke_contract_principal_cases_2e
+    title: "Contract Doctrine, Theory & Practice — Principal Cases (2nd ed.)"
+    authors: ["J. H. Verkerke"]
+    url: "https://www.cali.org/sites/default/files/ContractDoctrinePrincipalCasesVerkerke2nd-EPUB_Kindle-2024Oct25.epub"
+    fmt: epub
+    license: "CC-BY-NC-SA-4.0"
+    tier: A
+    area: [contracts]
+    source: cali
+    notes: "VERIFIED. EPUB do compilado de casos principais."
+
+  # ---- CALI: entradas a completar (URL precisa ser buscada manualmente)
+  # No site do CALI, abra https://www.cali.org/the-elangdell-bookstore,
+  # procure o livro e copie o link direto do PDF (clique-direito > copiar
+  # endereço no botão Download). Cole abaixo e marque skip: false.
+
+  - id: cali_snyder_burge_american_contract_law
+    title: "American Contract Law for a Global Age"
+    authors: ["Franklin G. Snyder", "Mark Edwin Burge"]
+    url: "https://www.cali.org/books/american-contract-law-global-age"
+    fmt: pdf
+    license: "CC-BY-NC-SA"
+    tier: A
+    area: [contracts]
+    source: cali
+    skip: true
+    notes: "Localizar PDF direto no site CALI; pode estar com gating de email."
+
+  - id: cali_said_tort_law_2e
+    title: "Tort Law: A 21st-Century Approach (2nd ed.)"
+    authors: ["Zahr K. Said"]
+    url: "https://www.cali.org/books/tort-law-21st-century-approach-2d"
+    fmt: pdf
+    license: "CC-BY-NC-SA"
+    tier: A
+    area: [torts]
+    source: cali
+    skip: true
+    notes: "Localizar PDF direto no site CALI."
+
+  - id: cali_campbell_constitutional_rights
+    title: "Constitutional Rights"
+    authors: ["Jud Campbell"]
+    url: "https://www.cali.org/books/constitutional-rights"
+    fmt: pdf
+    license: "CC-BY-NC-SA"
+    tier: A
+    area: [constitutional]
+    source: cali
+    skip: true
+    notes: "Localizar PDF direto."
+
+  - id: cali_robson_liberty_equality_due_process
+    title: "Liberty, Equality, and Due Process"
+    authors: ["Ruthann Robson"]
+    url: "https://www.cali.org/books/liberty-equality-due-process"
+    fmt: pdf
+    license: "CC-BY-NC-SA"
+    tier: A
+    area: [constitutional]
+    source: cali
+    skip: true
+    notes: "Localizar PDF direto."
+
+  - id: cali_klein_constitutional_law_twist
+    title: "Constitutional Law with a Twist: Less Is More"
+    authors: ["Alisa Klein"]
+    url: "https://www.cali.org/books/constitutional-law-twist"
+    fmt: pdf
+    license: "CC-BY-NC-SA"
+    tier: A
+    area: [constitutional]
+    source: cali
+    skip: true
+
+  - id: cali_trachtenberg_alexander_criminal_procedure
+    title: "Criminal Procedure: A Free Law School Casebook"
+    authors: ["Ben Trachtenberg", "Anne Alexander"]
+    url: "https://www.cali.org/books/criminal-procedure-free-law-school-casebook"
+    fmt: pdf
+    license: "CC-BY-NC-SA"
+    tier: A
+    area: [criminal-procedure]
+    source: cali
+    skip: true
+
+  - id: cali_obrien_postconviction_remedies
+    title: "Postconviction Remedies"
+    authors: ["Sean O'Brien", "LaJuana Davis", "Amanda Rogers"]
+    url: "https://www.cali.org/books/postconviction-remedies"
+    fmt: pdf
+    license: "CC-BY-NC-SA"
+    tier: A
+    area: [criminal-procedure, habeas]
+    source: cali
+    skip: true
+
+  - id: cali_johnson_statutory_law
+    title: "Statutory Law: A Course Source"
+    authors: ["Stephen Johnson"]
+    url: "https://www.cali.org/books/statutory-law-course-source"
+    fmt: pdf
+    license: "CC-BY-NC-SA"
+    tier: A
+    area: [statutory-interpretation]
+    source: cali
+    skip: true
+
+  - id: cali_holman_copyright
+    title: "Copyright Law: Cases and Materials"
+    authors: ["Chris Holman"]
+    url: "https://www.cali.org/books/copyright-law-cases-and-materials"
+    fmt: pdf
+    license: "CC-BY-NC-SA"
+    tier: A
+    area: [ip, copyright]
+    source: cali
+    skip: true
+
+  - id: cali_turner_land_use
+    title: "Land Use"
+    authors: ["Christian Turner"]
+    url: "https://www.cali.org/books/land-use"
+    fmt: pdf
+    license: "CC-BY-NC-SA"
+    tier: A
+    area: [property, land-use]
+    source: cali
+    skip: true
+
+  - id: cali_berenson_judicial_ethics
+    title: "Judicial Ethics and Conduct"
+    authors: ["Steven Berenson"]
+    url: "https://www.cali.org/books/judicial-ethics-and-conduct"
+    fmt: pdf
+    license: "CC-BY-NC-SA"
+    tier: A
+    area: [professional-responsibility]
+    source: cali
+    skip: true
+
+  - id: cali_larson_legal_argumentation
+    title: "Legal Argumentation: Reasoning & Writing About the Law"
+    authors: ["Brian Larson"]
+    url: "https://www.cali.org/books/legal-argumentation"
+    fmt: pdf
+    license: "CC-BY-NC-SA"
+    tier: A
+    area: [legal-reasoning]
+    source: cali
+    skip: true
+
+  - id: cali_miller_evidence_best_evidence_rule
+    title: "Evidence: Best Evidence Rule"
+    authors: ["Colin Miller"]
+    url: "https://www.cali.org/books/evidence-best-evidence-rule"
+    fmt: pdf
+    license: "CC-BY-NC-SA"
+    tier: A
+    area: [evidence]
+    source: cali
+    skip: true
+
+  - id: cali_miller_evidence_jury_impeachment
+    title: "Evidence: Jury Impeachment"
+    authors: ["Colin Miller"]
+    url: "https://www.cali.org/books/evidence-jury-impeachment"
+    fmt: pdf
+    license: "CC-BY-NC-SA"
+    tier: A
+    area: [evidence]
+    source: cali
+    skip: true
+
+  - id: cali_miller_evidence_rape_shield_rule
+    title: "Evidence: Rape Shield Rule"
+    authors: ["Colin Miller"]
+    url: "https://www.cali.org/books/evidence-rape-shield-rule"
+    fmt: pdf
+    license: "CC-BY-NC-SA"
+    tier: A
+    area: [evidence]
+    source: cali
+    skip: true
+
+# =====================================================================
+# TIER A — H2O / Open Casebook (Harvard)
+# =====================================================================
+# H2O exporta para .docx via botão "Export" — não há PDF estável.
+# Para automatizar via script, abra cada casebook em opencasebook.org,
+# pegue o ID numérico da URL (ex.: /casebooks/12345), e teste a URL
+# de export. O padrão atual (verificar manualmente, pode mudar) é algo
+# como: https://opencasebook.org/casebooks/{id}/export.docx
+# Recomendo abrir no navegador uma vez para confirmar e então cadastrar
+# aqui com fmt: docx e source: h2o.
+
+  - id: h2o_zittrain_torts
+    title: "Torts!"
+    authors: ["Jonathan Zittrain", "Jordi Weinstock"]
+    url: "https://opencasebook.org/casebooks/<ID>/export.docx"
+    fmt: docx
+    license: "CC-BY-NC-SA"
+    tier: A
+    area: [torts]
+    source: h2o
+    skip: true
+    notes: "Pegue o ID numérico em opencasebook.org e confirme a URL de export."
+
+  - id: h2o_simonson_criminal_law
+    title: "Criminal Law"
+    authors: ["Jocelyn Simonson"]
+    url: "https://opencasebook.org/casebooks/<ID>/export.docx"
+    fmt: docx
+    license: "CC-BY-NC-SA"
+    tier: A
+    area: [criminal]
+    source: h2o
+    skip: true
+
+  - id: h2o_cohen_civil_procedure_2025
+    title: "Civil Procedure 2025"
+    authors: ["I. Glenn Cohen"]
+    url: "https://opencasebook.org/casebooks/<ID>/export.docx"
+    fmt: docx
+    license: "CC-BY-NC-SA"
+    tier: A
+    area: [civil-procedure]
+    source: h2o
+    skip: true
+
+  - id: h2o_quinn_corporations
+    title: "An Introduction to the Law of Corporations"
+    authors: ["Brian Quinn"]
+    url: "https://opencasebook.org/casebooks/<ID>/export.docx"
+    fmt: docx
+    license: "CC-BY-NC-SA"
+    tier: A
+    area: [corporations]
+    source: h2o
+    skip: true
+
+# =====================================================================
+# TIER B — domínio público (Project Gutenberg)
+# =====================================================================
+# Padrão de URL Gutenberg:
+#   EPUB:  https://www.gutenberg.org/ebooks/{id}.epub3.images
+#   TXT:   https://www.gutenberg.org/cache/epub/{id}/pg{id}.txt
+#   HTML:  https://www.gutenberg.org/cache/epub/{id}/pg{id}-images.html
+# Gutenberg pede gentileza com a banda — limite por host está em 2.
+
+  - id: gutenberg_holmes_common_law
+    title: "The Common Law"
+    authors: ["Oliver Wendell Holmes Jr."]
+    url: "https://www.gutenberg.org/cache/epub/2449/pg2449.txt"
+    fmt: txt
+    license: "public-domain"
+    tier: B
+    area: [jurisprudence, common-law]
+    source: gutenberg
+    notes: "VERIFIED. Confirmado no documento de planejamento."
+
+  - id: gutenberg_federalist_papers
+    title: "The Federalist Papers"
+    authors: ["Alexander Hamilton", "James Madison", "John Jay"]
+    url: "https://www.gutenberg.org/cache/epub/1404/pg1404.txt"
+    fmt: txt
+    license: "public-domain"
+    tier: B
+    area: [constitutional, founding]
+    source: gutenberg
+    notes: "Gutenberg ID 1404 — confirmar ao baixar."
+
+# =====================================================================
+# TIER B — Wikimedia Commons (escaneamentos confirmados no doc)
+# =====================================================================
+
+  - id: wikimedia_story_commentaries_constitution_v1
+    title: "Commentaries on the Constitution of the United States — Vol. I (1833)"
+    authors: ["Joseph Story"]
+    url: "https://commons.wikimedia.org/wiki/File:Joseph_Story,_Commentaries_on_the_Constitution_of_the_United_States_(1st_ed,_1833,_vol_I).pdf"
+    fmt: pdf
+    license: "public-domain"
+    tier: B
+    area: [constitutional, historical]
+    source: wikimedia
+    notes: "VERIFIED. Atenção: a URL acima é a página de descrição. Para baixar o PDF direto, troque por https://upload.wikimedia.org/wikipedia/commons/<a>/<ab>/<filename>.pdf — abra a página, clique no link 'Original file' e copie."
+    skip: true  # ative depois de copiar a URL real do upload.wikimedia.org
+
+  - id: wikimedia_cooley_constitutional_limitations
+    title: "A Treatise on the Constitutional Limitations (1st ed., 1868)"
+    authors: ["Thomas M. Cooley"]
+    url: "https://commons.wikimedia.org/wiki/File:Thomas_McIntyre_Cooley,_A_Treatise_on_the_Constitutional_Limitations_which_Rest_upon_the_Legislative_Power_of_the_States_of_the_American_Union_(1st_ed,_1868).pdf"
+    fmt: pdf
+    license: "public-domain"
+    tier: B
+    area: [constitutional, historical]
+    source: wikimedia
+    notes: "VERIFIED. Mesma observação acima sobre upload.wikimedia.org."
+    skip: true
+
+# =====================================================================
+# TIER B — Internet Archive (padrão de download)
+# =====================================================================
+# Padrão Internet Archive:
+#   Página:  https://archive.org/details/{identifier}
+#   PDF:     https://archive.org/download/{identifier}/{identifier}.pdf
+#   TXT:     https://archive.org/download/{identifier}/{identifier}_djvu.txt
+#
+# O identifier aparece na URL da página. Exemplo: para
+# https://archive.org/details/commentariesonam01kentuoft o identifier é
+# "commentariesonam01kentuoft" e o PDF está em
+# https://archive.org/download/commentariesonam01kentuoft/commentariesonam01kentuoft.pdf
+#
+# A maior parte dos tratados públicos (Story, Kent, Cooley, Pollock & Maitland,
+# Greenleaf, Wigmore antigo, Bishop, Wharton, etc.) está no archive.org.
+# Use o helper find_archive_org.py (incluído) para descobrir identifiers.
+
+  - id: archive_kent_commentaries_v1
+    title: "Commentaries on American Law — Vol. I"
+    authors: ["James Kent"]
+    url: "https://archive.org/download/commentariesonam01kent/commentariesonam01kent.pdf"
+    fmt: pdf
+    license: "public-domain"
+    tier: B
+    area: [common-law, historical]
+    source: archive.org
+    skip: true
+    notes: "Confirmar identifier no archive.org. Existem várias edições/scans."
+
+  - id: archive_blackstone_commentaries_v1
+    title: "Commentaries on the Laws of England — Vol. I"
+    authors: ["William Blackstone"]
+    url: "https://archive.org/download/<identifier>/<identifier>.pdf"
+    fmt: pdf
+    license: "public-domain"
+    tier: B
+    area: [common-law, historical]
+    source: archive.org
+    skip: true
+    notes: "Buscar 'Blackstone Commentaries' no archive.org e preencher identifier."
+
+  - id: archive_cardozo_nature_judicial_process
+    title: "The Nature of the Judicial Process"
+    authors: ["Benjamin N. Cardozo"]
+    url: "https://archive.org/download/<identifier>/<identifier>.pdf"
+    fmt: pdf
+    license: "public-domain"
+    tier: B
+    area: [jurisprudence]
+    source: archive.org
+    skip: true
+
+  - id: archive_pollock_maitland_history_english_law_v1
+    title: "The History of English Law Before the Time of Edward I — Vol. I"
+    authors: ["Frederick Pollock", "Frederic William Maitland"]
+    url: "https://archive.org/download/<identifier>/<identifier>.pdf"
+    fmt: pdf
+    license: "public-domain"
+    tier: B
+    area: [common-law, historical]
+    source: archive.org
+    skip: true
+
+  - id: archive_greenleaf_evidence_v1
+    title: "A Treatise on the Law of Evidence — Vol. I"
+    authors: ["Simon Greenleaf"]
+    url: "https://archive.org/download/<identifier>/<identifier>.pdf"
+    fmt: pdf
+    license: "public-domain"
+    tier: B
+    area: [evidence, historical]
+    source: archive.org
+    skip: true
+
+  - id: archive_thayer_preliminary_treatise_evidence
+    title: "A Preliminary Treatise on Evidence at the Common Law"
+    authors: ["James Bradley Thayer"]
+    url: "https://archive.org/download/<identifier>/<identifier>.pdf"
+    fmt: pdf
+    license: "public-domain"
+    tier: B
+    area: [evidence, historical]
+    source: archive.org
+    skip: true
+
+  - id: archive_bishop_criminal_law_v1
+    title: "Commentaries on the Criminal Law — Vol. I"
+    authors: ["Joel Prentiss Bishop"]
+    url: "https://archive.org/download/<identifier>/<identifier>.pdf"
+    fmt: pdf
+    license: "public-domain"
+    tier: B
+    area: [criminal, historical]
+    source: archive.org
+    skip: true
+
+  - id: archive_cooley_torts
+    title: "A Treatise on the Law of Torts"
+    authors: ["Thomas M. Cooley"]
+    url: "https://archive.org/download/<identifier>/<identifier>.pdf"
+    fmt: pdf
+    license: "public-domain"
+    tier: B
+    area: [torts, historical]
+    source: archive.org
+    skip: true
+
+  - id: archive_morawetz_private_corporations
+    title: "A Treatise on the Law of Private Corporations"
+    authors: ["Victor Morawetz"]
+    url: "https://archive.org/download/<identifier>/<identifier>.pdf"
+    fmt: pdf
+    license: "public-domain"
+    tier: B
+    area: [corporations, historical]
+    source: archive.org
+    skip: true

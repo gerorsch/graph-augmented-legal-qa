@@ -1,0 +1,152 @@
+{
+  "split": "dev",
+  "n_total": 64,
+  "n_correct": 44,
+  "accuracy_macro": 0.6875,
+  "per_class": {
+    "local": {
+      "n": 30,
+      "correct": 30,
+      "accuracy": 1.0
+    },
+    "multi_hop": {
+      "n": 9,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "global": {
+      "n": 25,
+      "correct": 14,
+      "accuracy": 0.56
+    }
+  },
+  "confusion_matrix": {
+    "local__local": 30,
+    "multi_hop__local": 9,
+    "global__local": 11,
+    "global__global": 14
+  },
+  "misclassifications": [
+    {
+      "query_id": "mhq_0018",
+      "query": "How does the definition of fundamental freedoms influence the requirement for a discrimination-free environment in econo",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0047",
+      "query": "How does the ruling in Gauff's case influence the interpretation of Article 35 of the Treaty on European Union?",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0025",
+      "query": "How does the ruling involving hauer relate to the interpretation of art 10 ec by the court of justice of the european un",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0031",
+      "query": "How does the ruling in the Bosman case influence the interpretation of European Community law?",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0036",
+      "query": "How does the interpretation of the internal market program relate to the concept of a parliamentary vacuum as defined by",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0020",
+      "query": "How does the interpretation of a significant court case influence the understanding of fundamental legal principles?",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0038",
+      "query": "How does the interpretation of a specific article clarify the conditions under which one can exit the union?",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0005",
+      "query": "How does the protection of a certain monopoly influence the establishment of a specific legal standard by a prominent ju",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "mhq_0006",
+      "query": "How does the conflict involving bverfg influence the understanding of the cross pillar nature as defined by the court of",
+      "true": "multi_hop",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0017",
+      "query": "How do various legal doctrines related to due process evolve across different jurisdictions, particularly in criminal ve",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0038",
+      "query": "In what ways do the cases analyzed in the corpus illustrate conflicts in the application of criminal law principles amon",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0037",
+      "query": "How do the various legal doctrines presented in the corpus reflect differing judicial approaches to balancing individual",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0033",
+      "query": "How do the relationships between various legal principles and statutes inform the understanding of exceptions to constit",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0050",
+      "query": "How does the concept of strict scrutiny interact with other legal doctrines and principles as illustrated in the corpus?",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0073",
+      "query": "In what ways do the statutory interpretations related to suspect classifications reflect broader societal values and ten",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0059",
+      "query": "What conceptual frameworks can be identified in the treatment of judicial review across different areas of law within th",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0074",
+      "query": "How have judicial review processes influenced the development and application of standards for suspect classifications o",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0087",
+      "query": "In what contexts do courts typically apply rational basis review, and what implications does this have for the protectio",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0085",
+      "query": "How do various legal doctrines outlined in the corpus illustrate exceptions to the general principles of judicial review",
+      "true": "global",
+      "pred": "local"
+    },
+    {
+      "query_id": "glq_0095",
+      "query": "How do the concepts of judicial activism and judicial restraint manifest in the corpus, and what implications do they ha",
+      "true": "global",
+      "pred": "local"
+    }
+  ],
+  "build_timestamp_utc": "2026-04-27T17:53:09.258251+00:00"
+}

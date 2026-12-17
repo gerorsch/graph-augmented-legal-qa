@@ -1,0 +1,7 @@
+data/corpus_new/extraction_splits/phase1_current_primary_chunks.jsonl filter=lfs diff=lfs merge=lfs -text
+data/corpus_new/all_chunks.jsonl filter=lfs diff=lfs merge=lfs -text
+data/releases/legal_kg_v3/layer1_raw/chunks.jsonl filter=lfs diff=lfs merge=lfs -text
+data/releases/legal_kg_v3/layer1_raw/raw_triples.jsonl filter=lfs diff=lfs merge=lfs -text
+data/releases/legacy/legal_kg_v2_1/layer1_raw/chunks.jsonl filter=lfs diff=lfs merge=lfs -text
+data/releases/legacy/legal_kg_v2_1_public_safe/layer1_raw/chunks.jsonl filter=lfs diff=lfs merge=lfs -text
+data/releases/legacy/legal_kg_v2_phase1/layer1_raw/chunks.jsonl filter=lfs diff=lfs merge=lfs -text

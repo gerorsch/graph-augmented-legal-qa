@@ -1,0 +1,123 @@
+{
+  "runs": [
+    {
+      "file": "local_test_v1.json",
+      "systems": {
+        "A1_bm25_vector": {
+          "n_rejudged": 28,
+          "n_g_skipped_no_chunks": 28,
+          "avg_v3": {
+            "AR": 0.758824,
+            "CR": 0.647059,
+            "G": 0.650519
+          }
+        },
+        "B_plus_kg_v1": {
+          "n_rejudged": 31,
+          "n_g_skipped_no_chunks": 31,
+          "avg_v3": {
+            "AR": 0.779762,
+            "CR": 0.665344,
+            "G": 0.671254
+          }
+        },
+        "C_plus_kg_prose_facts_v1": {
+          "n_rejudged": 28,
+          "n_g_skipped_no_chunks": 28,
+          "avg_v3": {
+            "AR": 0.784314,
+            "CR": 0.720261,
+            "G": 0.734112
+          }
+        }
+      }
+    },
+    {
+      "file": "local_dev_v1.json",
+      "systems": {
+        "A1_bm25_vector": {
+          "n_rejudged": 4,
+          "n_g_skipped_no_chunks": 4,
+          "avg_v3": {
+            "AR": 0.733333,
+            "CR": 0.62963,
+            "G": 0.675741
+          }
+        },
+        "B_plus_kg_v1": {
+          "n_rejudged": 4,
+          "n_g_skipped_no_chunks": 4,
+          "avg_v3": {
+            "AR": 0.7,
+            "CR": 0.644444,
+            "G": 0.648519
+          }
+        },
+        "C_plus_kg_prose_facts_v1": {
+          "n_rejudged": 5,
+          "n_g_skipped_no_chunks": 5,
+          "avg_v3": {
+            "AR": 0.788889,
+            "CR": 0.718519,
+            "G": 0.756296
+          }
+        }
+      }
+    },
+    {
+      "file": "multihop_test_v1.json",
+      "systems": {
+        "A1_bm25_vector": {
+          "n_rejudged": 6,
+          "n_g_skipped_no_chunks": 6,
+          "avg_v3": {
+            "AR": 0.601626,
+            "CR": 0.563686,
+            "G": 0.644696
+          }
+        },
+        "B_plus_kg_v1": {
+          "n_rejudged": 10,
+          "n_g_skipped_no_chunks": 10,
+          "avg_v3": {
+            "AR": 0.674797,
+            "CR": 0.590786,
+            "G": 0.573562
+          }
+        },
+        "C_plus_kg_prose_facts_v1": {
+          "n_rejudged": 10,
+          "n_g_skipped_no_chunks": 10,
+          "avg_v3": {
+            "AR": 0.691057,
+            "CR": 0.620596,
+            "G": 0.650813
+          }
+        }
+      }
+    },
+    {
+      "file": "global_test_v1.json",
+      "systems": {
+        "A1_global": {
+          "n_rejudged": 20,
+          "n_g_skipped_no_chunks": 20,
+          "avg_v3": {
+            "AR": 0.816667,
+            "CR": 0.0,
+            "G": 0.0
+          }
+        },
+        "D_global": {
+          "n_rejudged": 0,
+          "n_g_skipped_no_chunks": 0,
+          "avg_v3": {
+            "AR": 0.0,
+            "CR": 0.0,
+            "G": 0.0
+          }
+        }
+      }
+    }
+  ]
+}

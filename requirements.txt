@@ -1,0 +1,46 @@
+# Core
+requests>=2.31.0
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+httpx[http2]>=0.28.0
+pyyaml>=6.0.0
+
+# Data
+pandas>=2.1.0
+datasets>=2.16.0           # HuggingFace datasets
+
+# Etapa 2 — Extração de citações
+eyecite>=2.7.0
+# Etapa 3 — Extração de entidades
+spacy>=3.7.0
+
+# Etapa 4 — Grafo de conhecimento
+neo4j>=5.14.0
+
+# Etapa 5 — Pipeline RAG
+sentence-transformers>=2.3.0
+faiss-cpu>=1.7.4
+torch>=2.1.0
+transformers>=4.36.0
+bitsandbytes>=0.43.0       # 4-bit quant para HFM (Llama-3-8B FT)
+accelerate>=0.27.0         # device_map="auto"
+
+# Etapa 6 — RAG end-to-end (LlamaIndex + LQ-RAG baseline)
+llama-index>=0.11.0
+llama-index-llms-huggingface>=0.3.0
+llama-index-llms-groq>=0.2.0
+llama-index-embeddings-huggingface>=0.3.0
+llama-index-retrievers-bm25>=0.4.0
+llama-index-vector-stores-faiss>=0.2.0
+EbookLib>=0.18
+html2text>=2024.2.26
+docx2txt>=0.9
+
+# Etapa 7 — Avaliação TruLens (AR/CR/G via GPT-4 judge)
+trulens-core>=1.0.0
+trulens-apps-llamaindex>=1.0.0
+trulens-providers-openai>=1.0.0
+openai>=1.30.0
+
+# Testes
+pytest>=7.4.0
